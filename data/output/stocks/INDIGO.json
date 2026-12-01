@@ -3,35 +3,30 @@
   "name": "InterGlobe Aviation",
   "sector": "Aviation",
   "indicators": {
-    "date": "2026-11-27",
-    "close": 5659.6,
-    "prev_close": 5625.0,
-    "change_pct": 0.6151111111111176,
-    "ema20": 5427.8539882006335,
-    "ema50": 5208.8193262177065,
-    "ema200": 5055.763579085429,
-    "rsi14": 64.40468911148483,
-    "macd": 182.82765333235147,
-    "macd_signal": 179.19060520752538,
-    "atr14": 140.99247619260603,
-    "adx14": 29.278236629200844,
-    "adx_pos": 28.333460983536224,
-    "adx_neg": 16.342113973099803,
-    "bb_high": 5934.229756445149,
-    "bb_low": 4952.110243554851,
-    "bb_mid": 5443.17,
-    "vwap20": 5424.53231299202,
+    "date": "2026-11-30",
+    "close": 5644.1,
+    "prev_close": 5659.6,
+    "change_pct": -0.2738709449431055,
+    "ema20": 5448.4488464672395,
+    "ema50": 5225.889169527786,
+    "ema200": 5061.701322267176,
+    "rsi14": 63.49237584575931,
+    "macd": 177.46651308718083,
+    "macd_signal": 178.84578678316285,
+    "atr14": 141.82158503560137,
+    "adx14": 28.090111321143986,
+    "adx_pos": 26.15583248878821,
+    "adx_neg": 20.283783463501173,
+    "bb_high": 5905.010229832374,
+    "bb_low": 5057.979770167628,
+    "bb_mid": 5481.495000000001,
+    "vwap20": 5488.624040968588,
     "high_52w": 5970.0,
     "low_52w": 3895.2,
-    "volume": 863174.0,
-    "avg_volume20": 999304.5
+    "volume": 1285205.0,
+    "avg_volume20": 981176.15
   },
   "price_history": [
-    {
-      "date": "2026-06-08",
-      "close": 4359.7,
-      "ema50": 4450.68
-    },
     {
       "date": "2026-06-09",
       "close": 4537.6,
@@ -45,7 +40,7 @@
     {
       "date": "2026-06-11",
       "close": 4502.4,
-      "ema50": 4458.65
+      "ema50": 4458.66
     },
     {
       "date": "2026-06-12",
@@ -100,7 +95,7 @@
     {
       "date": "2026-06-29",
       "close": 5315.2,
-      "ema50": 4669.54
+      "ema50": 4669.55
     },
     {
       "date": "2026-06-30",
@@ -485,7 +480,7 @@
     {
       "date": "2026-10-16",
       "close": 4686.9,
-      "ema50": 4959.29
+      "ema50": 4959.3
     },
     {
       "date": "2026-10-19",
@@ -626,6 +621,11 @@
       "date": "2026-11-27",
       "close": 5659.6,
       "ema50": 5208.82
+    },
+    {
+      "date": "2026-11-30",
+      "close": 5644.1,
+      "ema50": 5225.89
     }
   ],
   "flags": {
@@ -634,37 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 5,659.60 vs EMA20 5,427.85",
-      "ema20_above_ema50": "EMA20 5,427.85 vs EMA50 5,208.82",
-      "ema50_above_ema200": "EMA50 5,208.82 vs EMA200 5,055.76",
-      "rsi_above_50": "RSI(14) 64.40 vs 50",
-      "macd_bullish": "MACD 182.83 vs signal 179.19",
-      "adx_trending_up": "ADX(14) 29.28 vs 20, +DI 28.33 vs -DI 16.34",
-      "price_above_vwap20": "Close 5,659.60 vs 20d VWAP 5,424.53",
-      "price_above_bb_mid": "Close 5,659.60 vs BB mid 5,443.17"
+      "price_above_ema20": "Close 5,644.10 vs EMA20 5,448.45",
+      "ema20_above_ema50": "EMA20 5,448.45 vs EMA50 5,225.89",
+      "ema50_above_ema200": "EMA50 5,225.89 vs EMA200 5,061.70",
+      "rsi_above_50": "RSI(14) 63.49 vs 50",
+      "macd_bullish": "MACD 177.47 vs signal 178.85",
+      "adx_trending_up": "ADX(14) 28.09 vs 20, +DI 26.16 vs -DI 20.28",
+      "price_above_vwap20": "Close 5,644.10 vs 20d VWAP 5,488.62",
+      "price_above_bb_mid": "Close 5,644.10 vs BB mid 5,481.50"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-27T19:54:06.825641+00:00"
+  "updated_at": "2026-11-30T23:49:08.950507+00:00"
 }

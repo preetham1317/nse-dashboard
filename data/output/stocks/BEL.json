@@ -3,35 +3,30 @@
   "name": "Bharat Electronics",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-11-27",
-    "close": 411.45,
-    "prev_close": 404.5,
-    "change_pct": 1.7181705809641505,
-    "ema20": 396.8558504449826,
-    "ema50": 392.87371840180157,
-    "ema200": 402.37222424734915,
-    "rsi14": 64.56953023233882,
-    "macd": 6.051879387424947,
-    "macd_signal": 5.012176374338193,
-    "atr14": 8.181141848862826,
-    "adx14": 18.835767895690278,
-    "adx_pos": 29.261333727457057,
-    "adx_neg": 18.396594230352047,
-    "bb_high": 416.3353011110674,
-    "bb_low": 376.8146988889326,
-    "bb_mid": 396.575,
-    "vwap20": 395.02574468372455,
+    "date": "2026-11-30",
+    "close": 410.65,
+    "prev_close": 411.45,
+    "change_pct": -0.19443431765706923,
+    "ema20": 398.1695789740319,
+    "ema50": 393.57082469620747,
+    "ema200": 402.4266990955175,
+    "rsi14": 63.68774402194874,
+    "macd": 6.380222244559434,
+    "macd_signal": 5.28578554842404,
+    "atr14": 8.525346002521042,
+    "adx14": 19.96199246701794,
+    "adx_pos": 33.74043690967729,
+    "adx_neg": 16.39285716358369,
+    "bb_high": 415.07985786336263,
+    "bb_low": 382.1451421366374,
+    "bb_mid": 398.6125,
+    "vwap20": 399.11835944796195,
     "high_52w": 473.45,
     "low_52w": 354.55,
-    "volume": 15540366.0,
-    "avg_volume20": 10289652.95
+    "volume": 31936528.0,
+    "avg_volume20": 11344117.55
   },
   "price_history": [
-    {
-      "date": "2026-06-08",
-      "close": 412.95,
-      "ema50": 425.34
-    },
     {
       "date": "2026-06-09",
       "close": 412.05,
@@ -626,6 +621,11 @@
       "date": "2026-11-27",
       "close": 411.45,
       "ema50": 392.87
+    },
+    {
+      "date": "2026-11-30",
+      "close": 410.65,
+      "ema50": 393.57
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 411.45 vs EMA20 396.86",
-      "ema20_above_ema50": "EMA20 396.86 vs EMA50 392.87",
-      "ema50_above_ema200": "EMA50 392.87 vs EMA200 402.37",
-      "rsi_above_50": "RSI(14) 64.57 vs 50",
-      "macd_bullish": "MACD 6.05 vs signal 5.01",
-      "adx_trending_up": "ADX(14) 18.84 vs 20, +DI 29.26 vs -DI 18.40",
-      "price_above_vwap20": "Close 411.45 vs 20d VWAP 395.03",
-      "price_above_bb_mid": "Close 411.45 vs BB mid 396.57"
+      "price_above_ema20": "Close 410.65 vs EMA20 398.17",
+      "ema20_above_ema50": "EMA20 398.17 vs EMA50 393.57",
+      "ema50_above_ema200": "EMA50 393.57 vs EMA200 402.43",
+      "rsi_above_50": "RSI(14) 63.69 vs 50",
+      "macd_bullish": "MACD 6.38 vs signal 5.29",
+      "adx_trending_up": "ADX(14) 19.96 vs 20, +DI 33.74 vs -DI 16.39",
+      "price_above_vwap20": "Close 410.65 vs 20d VWAP 399.12",
+      "price_above_bb_mid": "Close 410.65 vs BB mid 398.61"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-27T19:36:07.356100+00:00"
+  "updated_at": "2026-11-30T23:30:31.212718+00:00"
 }
