@@ -3,49 +3,39 @@
   "name": "Bajaj Finserv",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 1884.1,
-    "prev_close": 1849.0,
-    "change_pct": 1.8983234180638136,
-    "ema20": 1845.222052441645,
-    "ema50": 1824.4484731898801,
-    "ema200": 1863.669977072935,
-    "rsi14": 57.76589193889189,
-    "macd": 32.476105961035046,
-    "macd_signal": 30.99828007749475,
-    "atr14": 47.79680988738892,
-    "adx14": 38.80126648249638,
-    "adx_pos": 26.757921576004563,
-    "adx_neg": 13.253159825027158,
-    "bb_high": 1961.2225553526455,
-    "bb_low": 1731.8974446473544,
-    "bb_mid": 1846.56,
-    "vwap20": 1857.5226168062802,
+    "date": "2026-12-02",
+    "close": 1815.0,
+    "prev_close": 1839.1,
+    "change_pct": -1.3104235767494923,
+    "ema20": 1841.8162379397602,
+    "ema50": 1824.6300672405416,
+    "ema200": 1863.7439994006063,
+    "rsi14": 47.529670352716906,
+    "macd": 22.01321084750066,
+    "macd_signal": 28.700027886440274,
+    "atr14": 48.94775954591091,
+    "adx14": 35.97309938067538,
+    "adx_pos": 22.529372892063115,
+    "adx_neg": 18.126836063436166,
+    "bb_high": 1926.9826619833734,
+    "bb_low": 1790.5873380166263,
+    "bb_mid": 1858.7849999999999,
+    "vwap20": 1870.0637657563377,
     "high_52w": 2118.5,
     "low_52w": 1597.0,
-    "volume": 2013370.0,
-    "avg_volume20": 1184798.95
+    "volume": 656792.0,
+    "avg_volume20": 1160351.85
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 1693.1,
-      "ema50": 1779.14
-    },
-    {
-      "date": "2026-06-10",
-      "close": 1664.2,
-      "ema50": 1774.64
-    },
-    {
       "date": "2026-06-11",
       "close": 1645.1,
-      "ema50": 1769.56
+      "ema50": 1769.57
     },
     {
       "date": "2026-06-12",
       "close": 1689.1,
-      "ema50": 1766.4
+      "ema50": 1766.41
     },
     {
       "date": "2026-06-15",
@@ -55,27 +45,27 @@
     {
       "date": "2026-06-16",
       "close": 1787.3,
-      "ema50": 1766.61
+      "ema50": 1766.62
     },
     {
       "date": "2026-06-17",
       "close": 1764.6,
-      "ema50": 1766.53
+      "ema50": 1766.54
     },
     {
       "date": "2026-06-18",
       "close": 1771.7,
-      "ema50": 1766.73
+      "ema50": 1766.74
     },
     {
       "date": "2026-06-19",
       "close": 1769.4,
-      "ema50": 1766.84
+      "ema50": 1766.85
     },
     {
       "date": "2026-06-22",
       "close": 1782.2,
-      "ema50": 1767.44
+      "ema50": 1767.45
     },
     {
       "date": "2026-06-23",
@@ -85,22 +75,22 @@
     {
       "date": "2026-06-24",
       "close": 1780.5,
-      "ema50": 1767.86
+      "ema50": 1767.87
     },
     {
       "date": "2026-06-25",
       "close": 1764.6,
-      "ema50": 1767.73
+      "ema50": 1767.74
     },
     {
       "date": "2026-06-29",
       "close": 1759.3,
-      "ema50": 1767.4
+      "ema50": 1767.41
     },
     {
       "date": "2026-06-30",
       "close": 1780.2,
-      "ema50": 1767.9
+      "ema50": 1767.91
     },
     {
       "date": "2026-07-01",
@@ -135,7 +125,7 @@
     {
       "date": "2026-07-09",
       "close": 1895.0,
-      "ema50": 1791.99
+      "ema50": 1792.0
     },
     {
       "date": "2026-07-10",
@@ -150,7 +140,7 @@
     {
       "date": "2026-07-14",
       "close": 1869.2,
-      "ema50": 1803.88
+      "ema50": 1803.89
     },
     {
       "date": "2026-07-15",
@@ -165,7 +155,7 @@
     {
       "date": "2026-07-17",
       "close": 1854.0,
-      "ema50": 1808.81
+      "ema50": 1808.82
     },
     {
       "date": "2026-07-20",
@@ -195,7 +185,7 @@
     {
       "date": "2026-07-27",
       "close": 1913.0,
-      "ema50": 1825.48
+      "ema50": 1825.49
     },
     {
       "date": "2026-07-28",
@@ -215,12 +205,12 @@
     {
       "date": "2026-07-31",
       "close": 2029.1,
-      "ema50": 1843.77
+      "ema50": 1843.78
     },
     {
       "date": "2026-08-03",
       "close": 2096.0,
-      "ema50": 1853.66
+      "ema50": 1853.67
     },
     {
       "date": "2026-08-04",
@@ -345,7 +335,7 @@
     {
       "date": "2026-09-07",
       "close": 1938.6,
-      "ema50": 1950.9
+      "ema50": 1950.91
     },
     {
       "date": "2026-09-08",
@@ -626,44 +616,49 @@
       "date": "2026-11-30",
       "close": 1884.1,
       "ema50": 1824.45
+    },
+    {
+      "date": "2026-12-01",
+      "close": 1839.1,
+      "ema50": 1825.02
+    },
+    {
+      "date": "2026-12-02",
+      "close": 1815.0,
+      "ema50": 1824.63
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
-      "macd_bullish": true,
+      "rsi_above_50": false,
+      "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,884.10 vs EMA20 1,845.22",
-      "ema20_above_ema50": "EMA20 1,845.22 vs EMA50 1,824.45",
-      "ema50_above_ema200": "EMA50 1,824.45 vs EMA200 1,863.67",
-      "rsi_above_50": "RSI(14) 57.77 vs 50",
-      "macd_bullish": "MACD 32.48 vs signal 31.00",
-      "adx_trending_up": "ADX(14) 38.80 vs 20, +DI 26.76 vs -DI 13.25",
-      "price_above_vwap20": "Close 1,884.10 vs 20d VWAP 1,857.52",
-      "price_above_bb_mid": "Close 1,884.10 vs BB mid 1,846.56"
+      "price_above_ema20": "Close 1,815.00 vs EMA20 1,841.82",
+      "ema20_above_ema50": "EMA20 1,841.82 vs EMA50 1,824.63",
+      "ema50_above_ema200": "EMA50 1,824.63 vs EMA200 1,863.74",
+      "rsi_above_50": "RSI(14) 47.53 vs 50",
+      "macd_bullish": "MACD 22.01 vs signal 28.70",
+      "adx_trending_up": "ADX(14) 35.97 vs 20, +DI 22.53 vs -DI 18.13",
+      "price_above_vwap20": "Close 1,815.00 vs 20d VWAP 1,870.06",
+      "price_above_bb_mid": "Close 1,815.00 vs BB mid 1,858.78"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "rsi_above_50",
-      "macd_bullish",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 7,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:28:16.896829+00:00"
+  "updated_at": "2026-12-02T08:01:37.280436+00:00"
 }

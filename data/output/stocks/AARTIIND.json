@@ -3,44 +3,34 @@
   "name": "Aarti Industries",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 435.9,
-    "prev_close": 438.15,
-    "change_pct": -0.5135227661759671,
-    "ema20": 452.2643798896886,
-    "ema50": 463.5385598138573,
-    "ema200": 460.62770269746505,
-    "rsi14": 38.512305388345645,
-    "macd": -6.424254743611698,
-    "macd_signal": -4.120756944166049,
-    "atr14": 14.92568422953749,
-    "adx14": 15.303921877481633,
-    "adx_pos": 17.169020197831987,
-    "adx_neg": 24.04313690201299,
-    "bb_high": 487.35398826443515,
-    "bb_low": 419.52601173556474,
-    "bb_mid": 453.43999999999994,
-    "vwap20": 453.08600114770155,
+    "date": "2026-12-02",
+    "close": 444.75,
+    "prev_close": 444.3,
+    "change_pct": 0.10128291694800555,
+    "ema20": 450.86245156502844,
+    "ema50": 462.0768793432539,
+    "ema200": 460.24019877171474,
+    "rsi14": 44.40469330779026,
+    "macd": -6.04077756644233,
+    "macd_signal": -4.848548119584088,
+    "atr14": 14.34357466701572,
+    "adx14": 14.718643493412102,
+    "adx_pos": 17.277463145596005,
+    "adx_neg": 21.572407398697692,
+    "bb_high": 486.3580020556743,
+    "bb_low": 422.6319979443257,
+    "bb_mid": 454.495,
+    "vwap20": 457.11187101264846,
     "high_52w": 551.75,
     "low_52w": 338.05,
-    "volume": 404345.0,
-    "avg_volume20": 748975.15
+    "volume": 192400.0,
+    "avg_volume20": 572513.5
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 440.4,
-      "ema50": 459.1
-    },
-    {
-      "date": "2026-06-10",
-      "close": 433.65,
-      "ema50": 458.1
-    },
-    {
       "date": "2026-06-11",
       "close": 427.85,
-      "ema50": 456.92
+      "ema50": 456.91
     },
     {
       "date": "2026-06-12",
@@ -100,17 +90,17 @@
     {
       "date": "2026-06-30",
       "close": 458.3,
-      "ema50": 463.27
+      "ema50": 463.26
     },
     {
       "date": "2026-07-01",
       "close": 467.6,
-      "ema50": 463.44
+      "ema50": 463.43
     },
     {
       "date": "2026-07-02",
       "close": 482.05,
-      "ema50": 464.17
+      "ema50": 464.16
     },
     {
       "date": "2026-07-03",
@@ -130,7 +120,7 @@
     {
       "date": "2026-07-08",
       "close": 465.5,
-      "ema50": 466.46
+      "ema50": 466.45
     },
     {
       "date": "2026-07-09",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 435.9,
       "ema50": 463.54
+    },
+    {
+      "date": "2026-12-01",
+      "close": 444.3,
+      "ema50": 462.78
+    },
+    {
+      "date": "2026-12-02",
+      "close": 444.75,
+      "ema50": 462.08
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 435.90 vs EMA20 452.26",
-      "ema20_above_ema50": "EMA20 452.26 vs EMA50 463.54",
-      "ema50_above_ema200": "EMA50 463.54 vs EMA200 460.63",
-      "rsi_above_50": "RSI(14) 38.51 vs 50",
-      "macd_bullish": "MACD -6.42 vs signal -4.12",
-      "adx_trending_up": "ADX(14) 15.30 vs 20, +DI 17.17 vs -DI 24.04",
-      "price_above_vwap20": "Close 435.90 vs 20d VWAP 453.09",
-      "price_above_bb_mid": "Close 435.90 vs BB mid 453.44"
+      "price_above_ema20": "Close 444.75 vs EMA20 450.86",
+      "ema20_above_ema50": "EMA20 450.86 vs EMA50 462.08",
+      "ema50_above_ema200": "EMA50 462.08 vs EMA200 460.24",
+      "rsi_above_50": "RSI(14) 44.40 vs 50",
+      "macd_bullish": "MACD -6.04 vs signal -4.85",
+      "adx_trending_up": "ADX(14) 14.72 vs 20, +DI 17.28 vs -DI 21.57",
+      "price_above_vwap20": "Close 444.75 vs 20d VWAP 457.11",
+      "price_above_bb_mid": "Close 444.75 vs BB mid 454.50"
     },
     "flags_on": [
       "ema50_above_ema200"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:22:18.012764+00:00"
+  "updated_at": "2026-12-02T07:56:46.040573+00:00"
 }

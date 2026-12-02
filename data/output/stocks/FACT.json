@@ -3,40 +3,30 @@
   "name": "Fertilizers and Chemicals Travancore",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 799.1,
-    "prev_close": 788.5,
-    "change_pct": 1.3443246670894131,
-    "ema20": 765.7871274490215,
-    "ema50": 762.1966761631388,
-    "ema200": 812.0105082696937,
-    "rsi14": 60.374532078159625,
-    "macd": 11.69139278448165,
-    "macd_signal": 9.940431265079994,
-    "atr14": 29.157441192411024,
-    "adx14": 32.82489247354387,
-    "adx_pos": 37.749036129561276,
-    "adx_neg": 14.602080405776716,
-    "bb_high": 825.8680781132448,
-    "bb_low": 711.0219218867551,
-    "bb_mid": 768.4449999999999,
-    "vwap20": 788.5252891807869,
+    "date": "2026-12-02",
+    "close": 785.2,
+    "prev_close": 791.65,
+    "change_pct": -0.814753994820935,
+    "ema20": 769.8645192950034,
+    "ema50": 764.2084642896173,
+    "ema200": 811.1666668836289,
+    "rsi14": 55.91484004559433,
+    "macd": 12.038041902151008,
+    "macd_signal": 10.729892293803388,
+    "atr14": 27.565344701692684,
+    "adx14": 34.0298928800904,
+    "adx_pos": 34.42884717916347,
+    "adx_neg": 15.066855684070573,
+    "bb_high": 818.8228866962945,
+    "bb_low": 733.8721133037056,
+    "bb_mid": 776.3475000000001,
+    "vwap20": 790.1947091608065,
     "high_52w": 1058.6,
     "low_52w": 652.1,
-    "volume": 312655.0,
-    "avg_volume20": 622005.65
+    "volume": 32866.0,
+    "avg_volume20": 615833.15
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 876.05,
-      "ema50": 865.81
-    },
-    {
-      "date": "2026-06-10",
-      "close": 901.35,
-      "ema50": 867.2
-    },
     {
       "date": "2026-06-11",
       "close": 889.2,
@@ -45,7 +35,7 @@
     {
       "date": "2026-06-12",
       "close": 902.35,
-      "ema50": 869.41
+      "ema50": 869.4
     },
     {
       "date": "2026-06-15",
@@ -75,7 +65,7 @@
     {
       "date": "2026-06-22",
       "close": 906.25,
-      "ema50": 883.36
+      "ema50": 883.35
     },
     {
       "date": "2026-06-23",
@@ -85,27 +75,27 @@
     {
       "date": "2026-06-24",
       "close": 900.45,
-      "ema50": 884.39
+      "ema50": 884.38
     },
     {
       "date": "2026-06-25",
       "close": 890.0,
-      "ema50": 884.61
+      "ema50": 884.6
     },
     {
       "date": "2026-06-29",
       "close": 869.6,
-      "ema50": 884.02
+      "ema50": 884.01
     },
     {
       "date": "2026-06-30",
       "close": 872.8,
-      "ema50": 883.58
+      "ema50": 883.57
     },
     {
       "date": "2026-07-01",
       "close": 878.45,
-      "ema50": 883.38
+      "ema50": 883.37
     },
     {
       "date": "2026-07-02",
@@ -125,12 +115,12 @@
     {
       "date": "2026-07-07",
       "close": 864.0,
-      "ema50": 882.2
+      "ema50": 882.19
     },
     {
       "date": "2026-07-08",
       "close": 845.95,
-      "ema50": 880.78
+      "ema50": 880.77
     },
     {
       "date": "2026-07-09",
@@ -145,7 +135,7 @@
     {
       "date": "2026-07-13",
       "close": 855.85,
-      "ema50": 877.74
+      "ema50": 877.73
     },
     {
       "date": "2026-07-14",
@@ -155,7 +145,7 @@
     {
       "date": "2026-07-15",
       "close": 848.6,
-      "ema50": 875.34
+      "ema50": 875.33
     },
     {
       "date": "2026-07-16",
@@ -195,7 +185,7 @@
     {
       "date": "2026-07-27",
       "close": 819.55,
-      "ema50": 861.03
+      "ema50": 861.02
     },
     {
       "date": "2026-07-28",
@@ -235,7 +225,7 @@
     {
       "date": "2026-08-06",
       "close": 843.1,
-      "ema50": 853.28
+      "ema50": 853.27
     },
     {
       "date": "2026-08-07",
@@ -300,7 +290,7 @@
     {
       "date": "2026-08-25",
       "close": 876.1,
-      "ema50": 835.6
+      "ema50": 835.59
     },
     {
       "date": "2026-08-26",
@@ -315,7 +305,7 @@
     {
       "date": "2026-08-28",
       "close": 832.5,
-      "ema50": 836.85
+      "ema50": 836.84
     },
     {
       "date": "2026-08-31",
@@ -350,7 +340,7 @@
     {
       "date": "2026-09-08",
       "close": 791.2,
-      "ema50": 828.6
+      "ema50": 828.59
     },
     {
       "date": "2026-09-09",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 799.1,
       "ema50": 762.2
+    },
+    {
+      "date": "2026-12-01",
+      "close": 791.65,
+      "ema50": 763.35
+    },
+    {
+      "date": "2026-12-02",
+      "close": 785.2,
+      "ema50": 764.21
     }
   ],
   "flags": {
@@ -636,18 +636,18 @@
       "rsi_above_50": true,
       "macd_bullish": true,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
+      "price_above_vwap20": false,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 799.10 vs EMA20 765.79",
-      "ema20_above_ema50": "EMA20 765.79 vs EMA50 762.20",
-      "ema50_above_ema200": "EMA50 762.20 vs EMA200 812.01",
-      "rsi_above_50": "RSI(14) 60.37 vs 50",
-      "macd_bullish": "MACD 11.69 vs signal 9.94",
-      "adx_trending_up": "ADX(14) 32.82 vs 20, +DI 37.75 vs -DI 14.60",
-      "price_above_vwap20": "Close 799.10 vs 20d VWAP 788.53",
-      "price_above_bb_mid": "Close 799.10 vs BB mid 768.44"
+      "price_above_ema20": "Close 785.20 vs EMA20 769.86",
+      "ema20_above_ema50": "EMA20 769.86 vs EMA50 764.21",
+      "ema50_above_ema200": "EMA50 764.21 vs EMA200 811.17",
+      "rsi_above_50": "RSI(14) 55.91 vs 50",
+      "macd_bullish": "MACD 12.04 vs signal 10.73",
+      "adx_trending_up": "ADX(14) 34.03 vs 20, +DI 34.43 vs -DI 15.07",
+      "price_above_vwap20": "Close 785.20 vs 20d VWAP 790.19",
+      "price_above_bb_mid": "Close 785.20 vs BB mid 776.35"
     },
     "flags_on": [
       "price_above_ema20",
@@ -655,15 +655,14 @@
       "rsi_above_50",
       "macd_bullish",
       "adx_trending_up",
-      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:41:41.255257+00:00"
+  "updated_at": "2026-12-02T08:14:43.275918+00:00"
 }

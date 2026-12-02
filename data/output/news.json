@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:33:22.526899+00:00",
+  "updated_at": "2026-12-02T09:04:02.215920+00:00",
   "symbols_covered": [
     "APOLLOHOSP",
     "AXISBANK",
@@ -10,9 +10,9 @@
     "DIVISLAB",
     "DLF",
     "EICHERMOT",
-    "FEDERALBNK",
-    "HCLTECH",
-    "HEROMOTOCO",
+    "HAL",
+    "IDFCFIRSTB",
+    "INDUSINDBK",
     "JIOFIN",
     "JSWINFRA",
     "RCOM",
@@ -25,6 +25,105 @@
   ],
   "source": "google_news_rss",
   "items": [
+    {
+      "symbol": "IDFCFIRSTB",
+      "title": "CNBC-TV18 Exclusive: IDFC First Bank may raise funds to the tune of \u20b98,000 crore",
+      "publisher": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmVTcUZ0eDFnaTBwTlQtbWJkLWFmcUE5aUJOZXhOOEM1M0o3bjhOVV81a3NraHhLU0o1aDZaYmJoREctTHNYZlV4bDd6WDZHUnZnWGNrM3hINEdjbHhNNmpWWkM1UlNFb1NHeG9HWjZtUmt0YTJaVHNaU1RJSnlyakVjRGZoRTZmMEVqR0dPeVFfeWU2OTNSYjdJUXNteGpYLXIyVEhoYl93ekU10gGyAUFVX3lxTE42RTM1bnAtVzVQNy1qbEJlc3lkQUFuQ0VmaUpISk5oT3BHY1RpbFBHR0dCSmxNd1NpbW11S29FTkNDbVRHYm5VeWFzUUtudU1xSUlpVVZMZjJ5N3J5Tl8tcWRwc1FSUDVzbHJDbXNxbTFyekNQTEF2eVB0cFhneVpTRlc0dDViT3VCWlhNN1pqQzR4a1FoTGhSRHF3MW5seGFIaHBXcFJhLVRMLWQ0R0MtNmc?oc=5",
+      "published_at": "2026-12-02T06:41:55+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "YESBANK",
+      "title": "Yes Bank Limited outlook stays cautious with \u20b917.39 target",
+      "publisher": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMDdfWG9IeWFzS2xNbWgyUmU0T2x6UDBDcFJqRGVZc1VudWwxTk5mVmtmX1N0QVZRZ0NUMFcyZTUxZ0dFQjZZLTlyOUlKYkY5T0dsSEhoVEJlN0tlSXc3clppQUZEM3dDMGI3TE1fSVdYMHdpdnpmbjMxZmRGNE95Y29jY2dyUjlVLURnVnBRSzdYVnBqUUNTSzNoN1I3a3N0VV91ZWR0YmE?oc=5",
+      "published_at": "2026-12-02T03:00:44+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "AXISBANK",
+      "title": "Axis Bank flags sharp rise in market rates on non-retail term deposits",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaTFHOVlUUS1keDExWjZQUDB3NkhXRXBsM21ROE9LNy1zUzR5enlqY3I2bmdxR3RtYzRRNG8wVFEtbDRPMXhqa1dnVkQ3RlpiTU9WWkR5emxlbGFuY3JwNjdjNWxSMjBvNGx0NkVJQ1NrWVNZSFJNUUJKbVlleWd4YmJMQmtZMGMxT1pBYjhOcmxWWlFUTkQxZFhpNV9vd1pucVdZT2FpVS0wWmdGM0VMTEtNTHJ1YklvdEltZVp0cUM3ZW1GVnJBTnNOVdIB0AFBVV95cUxNRGxaRllpVzh3MmZKSEl5RjVCNE9jZVI5b1E0ZVNleEhUcUVrVVEzQlNWdUJEMElXYWJNTkM2TXZaUnZ3TS1aT21IVVRBdUF2SW5HblIwVl9kQW9BV1plWThJQVYzRndYRF9LZTZGNGVpcXcyVEpDQzVEVXBSTXBHRUNDTGtmZEZXV0lvT0xVbzNxX3ZLanU5Z2RTRlowSVVEWEtCNzFMTzZucjdHSzhaNGRKZzdkaE5xOG4zX0VnVVNmZGdsM2FOeEpuY1RCVG9s?oc=5",
+      "published_at": "2026-12-02T02:30:31+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "AXISBANK",
+      "title": "REG - Axis Bank Ltd Axis Bank Ltd (AXBA) - Updates",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdVF2dVg4aDdOTWRaaTloLS15TjVZR2syQktrSDlpN3gyZTFweXRFU0RqbnRVbHE2OWhCZ3lSWkY4LVpud3BBcWxqZE5KajRmQ3FZeWRXNVhOalNnTXc1cDBYSFdRRmdqV1NhaDZKcHMzcHFZemYya2pYWDZTQWJoUElqa3BpZV9IamdlYllVb3ZoU1RtdHBvQnBTTjUxQzZaQnVMQzJ3V1FLUTBqQUZZNkItQm9udWYtZGJ0YQ?oc=5",
+      "published_at": "2026-12-01T15:35:59+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "title": "Eicher Motors Nov motorcycle sales up 10%, miss estimates",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQTN4QkJ0bmVLZ09remdvc2IzNzZoMFBabmxlTGtwc2VIMkVFU0hHdGNXbmMzckFRMXVjWE5zZVZJMTVLQVVaMUZHLVlQMTdMcm5IeUdDeXFIbGk5Z1VxU2p2SnRBSTBYdWVsbmZMS2U1TEtoN3BqUGg0N1NJbkdnSGt6X2ZWemtqem10Wjl2UGt0TlRKSmxmSlhOX2FXOUdJcXRDdmdkSmhlbFlqNEF1OE9US2ZwMEFQRWc?oc=5",
+      "published_at": "2026-12-01T14:16:11+00:00",
+      "sentiment": "negative",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "title": "IndusInd Bank rises Tuesday, outperforms competitors",
+      "publisher": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMDl3N2tGcU1SWjE2ekg4YVRia2ZDNEVQSnM0UnZWX3hGT1lrSjF3b1RPUllUX2thaFh5TUVaNlZqUC1BcnZDTWRqczV2SWlvcEc3dWZSRHBoYzZ4bW9Lc1VPZTZJRjJ6SzJmNEtsODZwQW56ak5VU3JWODlRUkZoZGQtYk1NZU5KUXF3alNJY3oyUzdHb1NhY0p6ZS11TlBNU3pjaEdTRGV0dlU?oc=5",
+      "published_at": "2026-12-01T10:32:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SUZLON",
+      "title": "Suzlon Stock Price Trades Nearly 40% Below 52-Week High as Wind Energy Firm Plans \u20b9200 Crore Capacity Expansion",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUVBvTVoxUGVsNTJjcVp6RUU5dk9mNXNCSVdQOWlTMDZLS2Mtd0YxT0lpNl9VZ0NYODgwb2JtTzFqbW5DR3k1QUtiaDBZQk5YOHpfUFQ1UnRhQ1kzUlA1NXpfdXNVSS03c1FQZmpKSHF4Ulo2bGM4S2NmWDR4ZXVvQ2RBcEZEa2dqNUtJR0tETjREWlhjWkNHNnlTeERUUUlaQ05Jd2NmZ1JIeTdMaHVIQkFsalB3M2M3N0JBdXZEV2YtNEpQMDlHc2tyajR5cTNVWEdtM3ZoUWY?oc=5",
+      "published_at": "2026-12-01T10:12:26+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BEL",
+      "title": "Bharat Electronics Ltd. Share Price Rise Streak and analysis",
+      "publisher": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnVDZUJraHYzS2VzUG9oZkMyOUxzS0tyeWhsdF9FY0g2WUJZX21TUTBRSGx3Yy1ROVpZY3BFWEgyeDNYTlp5LW5MUWM4aHo3WkpNTDd2dnN6YVkxa3kzWk5sWGdwMWdBWTFJMUtVRmxJRThtYUdOemY5RHNrSEZpeS12TWF6VkFwcmtRWFNR?oc=5",
+      "published_at": "2026-12-01T08:27:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "HAL",
+      "title": "Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPalVfZDM3bmhhcDVUcTh6WVI4c2hVMlkzck5ibVBReGxobnoxUzZITUlCMmEzTTRHbmo4VTNFQ2ttT1NXeFQ1UGlBNTRqdTNELVEyeUkwYXFuZFBBUF9BSVpPbFNBcTFJYjNkcV9lbXd2YlBTWXpSN0xUcEJzS2NrOXBEeWR6dXVaV01xOFBZcG4tQ29iNTYxVnBEbkJuMnRiQXFOYUp5V1BGaXE5NzBac0E1YXJQamNVSDJRNkdReGpMTG04X3VPZjdTT1dreldzejhGN0xxT3lkUdIB3wFBVV95cUxPc20zc1lWUHR3dTAzY0o0WTZVdkJpS1JwY3JuNld4RE1CcWMyN1pMbUw4VTRZSXd1QUN5V2dVVE00NlpSUF84cU4wbUtfWHAwNXNubDNlb2VsYzczR0VUWjFlVjRtUEV1YXZaa3g1VXBDcldZTmNYN19EX0txdzJQN3hrNjlsUGdyb0tfTktyRHVDaUNhT2lobFd5aU1wZThUamE1dVgxVm5OOHVzNHhkTTRIMnlpd3dfTzNOeUlpNmx3ZHd6QThlUGpnYUVNYXBVcHNuaWVpX2VZN2J5b2xz?oc=5",
+      "published_at": "2026-12-01T06:21:59+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "AXISBANK",
+      "title": "Axis Bank shares rise 2% despite weak market mood; what's driving gains?",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbHNrbE9FOTBudS1iT2Nib2cyR09HSFNWZm1qTFNScHl1c1hiWDhENVZNMFRFcUp1RlE5UUM5VVgzVG44RzJ3WENKR3FOVGp5dmFJS0xWYl9hNm9DWFp5M0FnX2R0MUJiaE1WcXR2ZEQ3VTBkTGlBN1JkN0Q4S3ZwN2JFay13MzlRQUppdjNKUl9PNHp4S3p1LVhoZTl0YjBHMWRiNGxzN2RuSEdOYVhvcmhKck1PU20wMWE5anFha1dnN0diS3NFc2U5WUZUMHZ2RVc0MlpHc1JGb0ZONzBaeV9lUdIB6AFBVV95cUxPbFpydFdzbkhQMTJ1UFFZNmI0YmNIcGxGQ1RTZndjYlZZdEVlWXluTlBpQ2xLaW5vVXhuNGFpbHd0cmxRNzZ3cmNBU01NMGdOcWE5bmY1UW44azR3UFdpZTBEYld3SUd1amFmRGR5Q1dvUGh5cGR5clN1VEJySTVqNTM4V0d6c2RDQUFjLWR0TFFMQXdWLWZNdHJzVTdReWpST202V3RiVXF2Z0IxMW0ta3k5SlQzak5jeG9pNXhmZHB0WTFjdFY5bDhIZ1dZcno3X0EtNHl4aFYtSDhORS1OVkFuN3daOGJY?oc=5",
+      "published_at": "2026-12-01T06:09:11+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "JSWINFRA",
+      "title": "News by CNBC TV18 on TradingView, 2026-12-01 \u2014 cnbctv:ba1daa6c6094b:0",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJRGtQckJwcXJqTDZfMjdzNVM2aXU2R0xFRWdIRE90QnprSHVLQk10NXdRVlJmcl81Z0llZDEzaHBmeFhUcnJsZmlsNExUQXdsRkZYc3llX3JfbWZobUtDVGtuSVAwSFU?oc=5",
+      "published_at": "2026-12-01T04:52:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
     {
       "symbol": "SUZLON",
       "title": "Suzlon Energy Limited Shares Show 44.51% Annualised Volatility",
@@ -53,91 +152,82 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "HEROMOTOCO",
-      "title": "Hero MotoCorp shares decline but Morgan Stanley bullish after management meet",
-      "publisher": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR25ueG1LTS11WVpwbTZhZ0xiUHhPUlZqMXg4b2p3ZjUxQjJQa3ZYVE1OVUZJVlZCVlpvaFNuRHhDRG40aXBXMzh3X2F1RkNkU2dJX29oVjczN2wyOXRnM0JZeVJwUmVydFBTTDZ1a0l3WjgwYnVTR0xXUFZvU0xGZEJLcHZsSVZDeHBSYk1IbUtCRkFIRnhqaUZGTWxOeG43Tm9qV1V3VFU4TlNmN28xZDV3WngxNGczbWI4MkRpcEtLcXhmbXFka0dtUEZPQTVfZ2F4SlUyNG9vWU9UU3NpdHlKY2tZd9IB6wFBVV95cUxNRFg3dTdtc1BDanNGNWY5OWRQSUFMU2RKNU1paDNUZXFpMHJ5Q1dCM0JOdEJHNE5RRDJzU3dDNU5IWm4tYmxuSW1TZlE5QmdNcFpBQ1lSOEpMWTNndWlHZmh2NERRMWhVcnBoc2swZ0xmcFk2QXlmaWJVbXczeGhydnc3ZDVXMXI1cGo1Y2VyS1BodzZ5U0lmVWhleHEtQ3JLTHVtRTRfeTl4YmVURXB4NlpGaHVUaldaVkpWOHdDbHI3ZjBRdFBMVkhKM2JtR0cxV3RHRDhuY3VBZ3lNejB4TXI4WlJjZ3Z1ekhV?oc=5",
-      "published_at": "2026-11-30T09:42:13+00:00",
-      "sentiment": "negative",
+      "symbol": "HAL",
+      "title": "Hindustan Aeronautics director Ajay Kumar Shrivastava ceases office",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZThLLW9FdXdXcGluMHVIcWlOREVONEFyS2Z4blo4V1lWb2xRWkNlYXFuU2tXXzV3MU9HWmdBMl9xSkdNMHA0Q0xTQWNEQ0RHZUx5Nko5eHZVNlZTMGF1WHhnREtaY0JiNkxwQ1NPa09WQldIMHd0MVRZLW5vX25NTVlHYmFUd2p5OXFaTHBsdWpjd1d0YWExRlprOWxEajdQOC1NRHJ1VnNjT3BSZkliTi1TbzM3LWpiMTNZMkxDaVJpQQ?oc=5",
+      "published_at": "2026-11-30T10:44:32+00:00",
+      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "AXISBANK",
-      "title": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
+      "symbol": "BOSCHLTD",
+      "title": "Bosch Ltd. Share Price Rises 2.96% Today",
+      "publisher": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrMy1teEIyOFI5ZmYzWTF6NllGTF9lRURGWTZIWTN1MUMtX1dkZFdfYzhjTDYxUWlJMjVNc202Y0laRmcxV1dlWUN0YzdKSzJmZi1EVUdNcUxKcFMzWXBHcWpKckExUTY2dk53NnRfTXRINnZL?oc=5",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BEML",
+      "title": "BEML shares hit fresh 52-week high for second day after bagging order from Coal India; check details",
+      "publisher": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWWxhWllacUJqWWdTQmtiaVQ3cU44NWtrWDFrdFJudmlEMEhKcS1menc4VjhudldsR3FOelNFY1N5VVU2Y1N4VldqM0VyekFFTjJMZzJmRlVEemY1cjd0blV1WGNyNlJsSk93bHZqdHRTc2pBZ0FGTGUwcWR0Q05VekstaFppdkI4bHZfeFYxYXRWZlFqR3ZTTktzNG1ucnBka2pqUU5ONWlzYktobHRtYUdmQWVIU0VRc0hYZ05GcUlyUE5yOXU0VnVyOGMtd2UtcXhlY1NKeDRlSE9aM25sMzctNnJGUS1sU2toaUNVUQ?oc=5",
+      "published_at": "2026-11-30T06:27:34+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BEML",
+      "title": "BEML Secures \u20b9320 Crore Coal India Order for Mining Dumpers; Shares Rise 2.94%",
       "publisher": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVdUMmRLSTRyQ3RiRWI3aGNsZjRLOFc0Y0huaWNXUUg2eU9WZk9QaGgxTVBJdkk2cUZBbkJXalpQdlZGRmNOVGdmc3ROSURkQ3NGejB1Y1UyY0hWYWNya2h0LW12MWo1cmJQeVYwY0RQemcySXBVYkREYUp1UVlsMmlNcV9uNmRZTk5YTVBuQkFrNXJ1Sk43MTcxMXU0aUhrcjRBLU5kdU5xNTlQRFMzc2lBYnZJUXllVnNBYkFoRGc?oc=5",
-      "published_at": "2026-11-30T07:58:19+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "title": "Hero MotoCorp dispatches rise 23% in Q1 FY27 to 16.8 lakh units",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdEVJRDdmSUNjWktVTHdlSURDT0tqSENSNmJHWWdPRzdkQTItaEVHdUlKWmlpTE0tRzJsb2Z1YXk1T0lyWExTTnlhc0ZzcWtUeGNMdTcxQ1dhVUZ3T1kyVjlIR3c4TGpodjQwT0xONlExVmZXUVRBbzQyNWZ4Wnd2XzNVVWNJaWFiRmxITFVmZ2kxU1FjNW5tdExsWTA5V1JtdjQ0VHdIWHRjaXdkQlJFOFlERklxNFJHWXRYRHhXT05reXh4c0E?oc=5",
-      "published_at": "2026-11-29T14:47:22+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "AXISBANK",
-      "title": "AXISBANK Share Price Today - Axis Bank on NSE/BSE",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnVXUtc1U0cjFQWFcwTXdJeWFBU1JYMWI5dXBRdk1yclJ4b0diRE15WHNGV2FsWUVqUUZYZGpDMWZxYTloaW5oSmREX0Y5NWFkNW9Z?oc=5",
-      "published_at": "2026-11-28T09:00:22+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "UJJIVANSFB",
-      "title": "Ujjivan SFB gets RBI nod for 3-month extension of Carol Furtado as interim CEO",
-      "publisher": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ3hHTGJMdTZjTHVja2U1bFFRNWt1UXB3TTRpSzBIWWdqcmEtUGRaVmFfeWtHZkJoRFBsVTRiSElJLUxXQjZ1NlowSWN6MEt6ZF9hTmR4X3E5dFh5UmUtWmpvNUx4bldNNV9OUHgyUVpXVlI1UzZRVEFxMTVpYW9UZHdDVHNPU294T3VqV2ZwbTdqN25jaXd0SEo0eEVXNjUzWkQ3SDlJQ2RRVEM2M2N3TmxEVXQ3RmhUTE5wdkpNQ1FsTHgzUndKN0tzUG5qUDROTUMzREliZENacmxXSExLSmprcVRBQU1SbjQ2U0x30gHzAUFVX3lxTE1Rc0Z1a2VSRk5DdWJZTE1wSjdnU0g1Q1B2LTFtZy1RM0xhc2o4SGVIbEZiMkFCanRySzdncU4tUzR2LW9DSTE0dUdIMHZxMndjckVsNnhNbUJSd1pBRlBEY2J6MXVfSnRQQWZkNzQ4NS1Wcl9ra19oRFBqM1dXMERRV0FFSTNEWmdvZE00U3FHSnEzVldIRnZ6azhMUHg0R3JjT1o5ZVg4MnJJZ0dnYVl5aDBBZl9YQk1QT0ZXVVlJclB4YllWVUJoNXAxZUZISUFsYWVZQmlMeTZEcFpYMXBKVE82X1d4cFZXYllwRndUMmVKaw?oc=5",
-      "published_at": "2026-11-27T15:50:11+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "SCTL",
-      "title": "Scotland\u2019s start-ups share \u00a31.5m boost in Scottish EDGE funding",
-      "publisher": "Deadline News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdi1tdkdrQWhZLWlObDJUMDVMVUdzNnV3ZVNGUFBpZC1rM3hUdlhLMC1KVnRzSTFDRVhPTWJFWHZfak9kR2pMV0dmeXhNWVEyT281aWstR19TYlFqU1p3TDJqX3h3cEdwbFFSV2Q5ZklSajd4NHBVSDRZWk1Yb3J3bi1Cb1FTSml5U2JmN05qUnl0MHdHM3NEaXJrRG1hNGR1WVhDNHRYUdIB6wFBVV95cUxOMFBRTmtmNHpVY0h0NFdzdVN3a2lNb0NZZ2w1VWVDUTh3WWdYem9vOTRGM0Q5dXB3QlJBb0Q3RmNWZlhsQnFWVDFmcFpoMmhUYWRqNzNDZW9OZzVrVkx1NjQ3UlpqZHE3aFhaRnFLS3hXem5aZjAyMXlTQW1SZnFuOThfRXJuZVdpV3FYTTA4dmozeXlNZ3dteUw0TzRzTDQ5d2FZZTU4d0hqUUl0SEw1dEF4bWNQVllLNmtxRFFDNTNsYjVsVnZZZ2dNUU13Ui1IRndpcU5Sc1phT3NPT2hsLUdTODgySXFQak9j?oc=5",
-      "published_at": "2026-11-27T15:22:59+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "SCTL",
-      "title": "Scotland\u2019s start-ups share \u00a31.5m Scottish EDGE funding",
-      "publisher": "TheBusinessDesk.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeVIzZjRHcUFtZVFBa2lyMWNBb2pGbjFuQ1JPeGxnZlc1TVBDMmdCeFhUcnhlVHExTENONWxja01NUUluYU5PazJhV0ZjVGNPWnlLaWdTYktBQnNFNEVWb2Q1ci1hbW9KbktYYl9BWlQ1Ml9wUER1dXduRXh2VGdONWZxUGtGeGlGbWxmeVRLRTZ5eHVqOEJ6M2NjWlNET3psQzBuWkpwbFowRjRkZmVod3Nn?oc=5",
-      "published_at": "2026-11-27T14:42:45+00:00",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjNHTkJneXk3VnR4LUZpWlUwOGlhSFVVMjh5QnEwZWlRV3JVcUtwQlZDRFJwT0pwYkVwR2NtVGdhRnNWaXJYTGtGVnA1RlNqSmlDZzdqUGR5X01FMG5tMmlHRnkxT1o3YlN5RUkzSDhVd0NpQk9HT3YxcnBaMmFIa2dPSDlVX0ZQanRSc0FsRlVURW1La28wbVFVbi1lSC1vTVVJSXJjVzdIRkJDMUthbg?oc=5",
+      "published_at": "2026-11-30T05:30:11+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
       "symbol": "APOLLOHOSP",
-      "title": "Apollo Hospitals Enterprise (NSEI:APOLLOHOSP) Stock Forecast & Analyst Predictions",
-      "publisher": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGMyQkNfT2lUNWxwU1hOa2pUc05vSVptQUpJeWV4MC1sRmhRX1hKQVBWQ3E5YU14eGQ0MVo4TVllWDVmb3k0SDhZT2d4Z2RNU2JKVGR5WUtYcWZQWnlpWVhydXctdHF4bE5tc0VpZ2YwWFZJbndRQzhaT1pCY3pVU01DRm1vUTJxZlBkV3R2SW5VUnFiM3lLN19HdW5OTC1E?oc=5",
+      "title": "Apollo Hospitals secures creditor nod for composite scheme",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOalZSUHgtZ3pWVXI1SzNJQ3oyaER0NE1EWUZILTF3bVBsc0RzNnNTMHRRaXBvOWdfQ0ZDVlN5UnVIdE5rQ1BYcE9RSVdmcXI2ZXd6OTMzUXBKTTRVQ2o1eXkwNWNwQS0tZjJHOXFuZHFuMUhxZlIzdkJQSFRxUnVkWkhidVJDVE1EM1g1NjNvLV9NemQ1YzNjQXhVYVBlOThqaXNvVDhCaFE3c3ZLQnFzcWN4bzRoeERCSE1oVEpFX2JRcFg4ampUSWVaYXJ5M1FtNTdhUnU4WDhFWTRTV0ZyaXBSbW9RVXJTb05QN082a2hpS2xOeWxGOVJPclBGVjVJLVBCak93?oc=5",
+      "published_at": "2026-11-29T11:25:26+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SCTL",
+      "title": "Rabbi hopes Scotland's national Chanukah celebration will 'challenge misconceptions'",
+      "publisher": "The Herald",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQUZfSW9TSkdIckQtQ05SWWZEYTMwN0dZdjdrWjViSmRHSGppUHBlMkRjcW0zNUN6YU1TTl9nbXBrYkRMRUk2TjF6QWktbzFJYmR2TElhT2VHNmFrTkdKTVkyZi1ZeUdKODZ6MHN0S2RpYlRVeldJWnowcVpzM3YtU2wzaFMxSVlMRG5UVFB2ZDd6dDhxM1p4S1BtQmxqeG9ZUk9BU2dvVQ?oc=5",
+      "published_at": "2026-11-29T08:08:26+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SYMBIOX",
+      "title": "Compare with",
+      "publisher": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTlaYk56QmZrOG9RQ2I1S3Q2TEFjZnV6TGdXV0owMVJjZzNiS0Vjd2VJdHNSd1FZQmJjYWg3bVJCbVZ3TmktNk42REZISzVrdWhBRS05c09oSG9vUVVFSGc2ZGNFQ1hsTGxvdzYxZ1QtUWV5emp2cW94UWRheGV5SU05NlY4SHU3SlNjUFcwT1kwVGVITThydU9kNHk2MHNUNVdpVG84alc2TnFIQXZDYnZwODBEWDFyVWdEZA?oc=5",
+      "published_at": "2026-11-28T04:36:07+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "title": "APOLLOHOSP Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "publisher": "Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVDBTamZZWldiUF9feDNQTF91NE51X2lIVXh1M1JHUkk5U1NJSEFQSFZGWkRLQ2FMblhHbEh1ZFNhYjh1YTZkUUIxSVlDX2VqZUJWU29wU0JKbk8xSFd2LTM4V0p5RGZuc3kza193?oc=5",
       "published_at": "2026-11-27T08:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "AXISBANK",
-      "title": "AXISBANK Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "symbol": "BOSCHLTD",
+      "title": "BOSCHLTD Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
       "publisher": "Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ORjhPMlNBMUI5OWJleXpwZlpHWXRHa0xaeXlnUWR5RElFOEhQOGZEZVpsU0V4dDlvUGxOc2dZbTVZX0tSM0tZaEVxMzl6Z2psSnRCQTNtTEJkSGNyQ1Znc0kzNXZUUXhtQVdJ?oc=5",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "BEL",
-      "title": "BEL Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
-      "publisher": "Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlRGktRGtBYVFxc3FncFRGNDc3R1ZmX0x4dTFSbmdEZVhFWEh6d0FKZFV5VGxGN3pJVUJ2LW1jclpVZ0dxNS1JUjZaR3I1WTdsV1l6V1gxSFFIMWRkUzNCdVlwNk4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9leFo5MHNxc1ZuUnEzX2Vxb0lpNzZiSnp4bVRQUXJCeEhMMWhjaW9HVmhTX3c1TnpVVkdBaW1aQmN0Vi1MR3J6TU56RDFzWWlNcjlpM2swM2NXZVkzSE5NbmNCejl1R0FJcVZB?oc=5",
       "published_at": "2026-11-27T08:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
@@ -152,83 +242,38 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "FEDERALBNK",
-      "title": "FEDERALBNK Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "symbol": "HAL",
+      "title": "HAL Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
       "publisher": "Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8taXdiTldwRGNJdEpOSEdNMUhlREMydE9ZTWZ6cVBTWWVmaEIwUGRfNEhKTmZWaDF0enRva1ZEb0xTczZYY0hlWGFoMWFiS19OQzNTS1dwWUFYOGhzcVU1aFJ0QXZYN05BODNuWUhR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtcVI4blhfYkxQUWtxSkNTbGFjd1hwaENrbl9UX25YbGxiN1VuM2lYN2YwLS1fNERpV1JZbjE4UTY5TnhOMGU2N1IzMVVnVEpKMmJlZmRfYlpJRVBxSVBKUl8yMnA?oc=5",
       "published_at": "2026-11-27T08:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "FEDERALBNK",
-      "title": "Federal Bank (NSEI:FEDERALBNK) Stock Forecast & Analyst Predictions",
-      "publisher": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR21TUUo5WjdOZEZscFVtbWh4S2JaellPdnczSzJfY0dPdGtxSlNrMllCMFdTTWFWNUo2cTVwZGV1aWs1OFpmcmc2QklWa0RMYnZGZ2gzS3hNX2RZWXU1MjNqM3RkS01JaHd3bXBJWmZJazlkS3o3VVlFc2VRSDJYekx2dTNkQQ?oc=5",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "neutral",
+      "symbol": "BOSCHLTD",
+      "title": "Bosch announces December 23 as record date for stock split, bonus issue",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1ZMQ3NyVXN3QmtlVVJfRlVJS01IS1JGc3cwR0hFTnQ2NlZSU2hrX3dJVl9yZlJidXE1OWNRWElWUnRYbVRwLXc2eEYzMnBOLWJ1eW1YcExRSnkzQ1AzS2FwZWN6M2s1TFpBSlRtVjE5UjIzNlZZVnREb0gteGNqWU5MZ0xxY1l2U1NMOGJVT3V0endwbW9Hd1FyVkJlY1lwaHlZOGtvMkhlRjJ4ek9KWW1GTElZNHM4WE1ya29Lc0swMVpTUnNjbUdfQzVIVk020gHWAUFVX3lxTE1qRTlwZU5qNTNRWXpfenIyZUxCZFFCTVl4SDBHcWYxQkE0R2puNlctU3ZQdHJMTjkySGxKUWw2VVE5dGlnSnFTNDZlei1pa0FfTkl2X3pOdVRNeTI4NlFLQTVxUkRVcjBhclR5Tl9zQzJHQWFJV2d0OWlwSnllXzJ5WG9NZm5xWEY3b3hacTBYZFRPak9Mb0ZPVXdubGYxTHRjVm5wR2t5eGpzUzlMdS1FMVhuSkpZaVdSVWFFbmhPenBaSHhuS0RUSEVNVTRLQlM3aWY4OWc?oc=5",
+      "published_at": "2026-11-27T07:37:44+00:00",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "HCLTECH",
-      "title": "HCL Technologies Share Price Today: Sector and Peer View",
-      "publisher": "Univest",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlSkthc3lick16d08tS3pKREVZNVU2SVdpVVkxT2JkN0g5TGoySjl0VUtPUkhZb3lfYUZYcjVCYkd6by1aQmJiTVIyNkxjaElDUjdKQjVpRUdBc0hEaDVNUEJHSWU4RWtyUmFvUmE2Zkh6U0VyakctOHhzWVRDZw?oc=5",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "HEROMOTOCO",
-      "title": "HEROMOTOCO Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
-      "publisher": "Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JaE9zTmwzYzZEQV9tVy1sb043c2J6WTVGWW1fcC1MMFkxdmltS2w4ZWcxTExfVkZtWF9NZFpHaFlYYzVuTFJIcVcxM1QxLVpjeVBzNy10UEJ3S1k1T2RleE1PX2RGcEhCQXpraExR?oc=5",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "RTNPOWER",
-      "title": "RattanIndia Power Share Price - Live NSE: RTNPOWER Stock Price & Chart",
-      "publisher": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TdmRsR01VWFJNa0N1VVhZek9ROVI4R3ZTY2FIM01ZTzk0R1ZuMkMwMDdNOGRFOTJlTzdkRkdPZnZiNmhGRGdqcTVsdHdRd3ItUWlVQVNvMUNRcUtRLVBnYnRydXRjamk5c3NLNHY2azItUQ?oc=5",
-      "published_at": "2026-11-27T08:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "SUZLON",
-      "title": "India\u2019s electricity demand to rise fivefold in 25 years, says Suzlon\u2019s Girish Tanti",
-      "publisher": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQTZzY0FvX2k2OUlaaDlVR090QW96TUJ3d2VYblo2WlpRUmRHZmpXVEg1TEhCTktUT3Vnc1R3eTVwejJEaVRaWDhzWEhrYnpYTHlyQXJkQ1N6bTdWTTRoVUxXd3QwcXJoblo2Z3RyQ1p1cHpRV05sUUgzUk5oa1RqSjM3Y2M?oc=5",
-      "published_at": "2026-11-27T01:30:47+00:00",
-      "sentiment": "neutral",
+      "symbol": "BEML",
+      "title": "Defence index surges 3%; BEML, Data Patterns, Solar, Paras soar up to 11%",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWJheWU4Snk5WGNNOV9HdWphWHJpRDZad2dvOE5QUG5LTXhGczAxZHRrRG5NV2VxSjZveHNfM1Z6SWxmd0stMU9fbUs3cmswVnJfcVpGMWFVR3VMcEtralRJeW5qRXFaU1ZuSjFFSzlwUU5KVlgycW9jZlRzWk5uM25OLUc1eTRoNW45Z3JlSHpfTnJFVWxsQk1EUDhwSG9XNmJnM3hwZnM4bWlGaU56dmRWd3dLcVJkbGlDNTV6UmRnMktQSjhGeXZfUnVFUUnSAdQBQVVfeXFMTVVmTm0teDN4WjRmU1REcXlCbmVyTXFybXpoSlplUW41WG1MaGd1bm1yNEp1ajBWYVJiVUx1YzBTV3RySTUtUDNoVnppN2s1WnRwOVhuNnk0Y2oxcUNnT1RWTXJlbWFYSmFacllNS1FQZTQ4LVhCUDVuNkNHS1BwTnFyMWlzQXZTb241alF0Sk1rV29RRERuR0F0dm1QemlwellLUkZZV1lNYTE5NThhcWRaOUV3MmwyQUFnLTl0Z3U1TWotLVNVVGNXMUhCQW9hVy0wbVc?oc=5",
+      "published_at": "2026-11-27T05:38:08+00:00",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
       "symbol": "JIOFIN",
-      "title": "Jio Financial Services Ltd (JIOFIN-NS) Share Price Today, Live Chart and News",
-      "publisher": "TechGraph",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSZ2lDV3FqMFZnOHpKdWV3N3MwVVEyUjhCVXNwXzZEVzJfTXJ5M3NVdUtuOVhhVmFneFZvM0ZjTm1LV3c2UkZ2MUxmdnhKdktwejFUR2RfUDJLYlhvcnR2Y205MA?oc=5",
-      "published_at": "2026-11-26T20:34:47+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "SYMBIOX",
-      "title": "Compare with PH TRADING",
-      "publisher": "Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaC1UTHNIb3BkUGJHTHE3S0hRMTNoN0Y0ZURSYnUweGFHSGVrUERZRjdIX01JV05yS0VtVDJWOHhoeFB2WWhhQVdNRmNlRmtjalFpYzFwbW5EZVBDM2oxdzY0SllHRmtwVW1oNEE4Skw0R2dSc0lqOFlnblJPVmFPRmxFN1dfem51NTFwcmRkM2h6Nl9SZ3FHWVZmSEV5bmY1cDdfTW9ERm9NRUE?oc=5",
-      "published_at": "2026-11-26T18:00:33+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "YESBANK",
-      "title": "Yes Bank AT1 bond verdict: 60 lakh retail shareholders face \u20b98,415-crore bill",
-      "publisher": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWGNTNV9FZU1TaUx2a3NxZGdDdUdhUUdnSmRfSTFKNXZzOGdtT05kTzdxRzBnMVlFdUdZUldhdEhNOEp5LVNPbWIxcXpYTlVsa2kxd2s1dXFOamxoOGl1LWNHR0xvXzdHNk5YUHFLdUt5U0s5V2tpbmNEZzViT0RsclpZZmE5UUU2MTZQNEN3MVBfOFpYekRHSERWMzBqRVMweGhOMDE1RWpYUWYyMmFxSHYyVnQtbXRSeEVMWkNMcWl2TVJCNDFv0gHOAUFVX3lxTE9xZGVFTnVNal9vbFFQSjZlX0tvbG42Tmo5b3FPTjg1c2ZpcU1xM0tXaWliTmt1Vl92YmMtTVc4R1k3SFVDbzJCWTktVE40MTFjZ0hVMHNybFZfb3JMeXJhNV8yNVdIdTdmWXpxV21HbnNMNnhUVXo4NFNHaGxUR2gwTlNvb0tJSE9nOE45THpqRmZtTV8xd0xNSkVfQUJTRG9NQllCX215cEVIM1JZVVhNdDJELUdrYWstVl9vQXZjM1dnRWRWQVVmaWpzVkpR?oc=5",
-      "published_at": "2026-11-26T15:19:54+00:00",
+      "title": "Jio Financial Services (NSEI:JIOFIN) Stock Price",
+      "publisher": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBHSVh0S3d1X0pkWFNwMnRHQURlN3JpWlBudjZneEhHa3dfb0dISzhvbEpKTlNzVjc5U3VHZGFuWmR4ejBXM3Axc0wzV3R2NEEz?oc=5",
+      "published_at": "2026-11-25T01:08:26+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -242,12 +287,66 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "APOLLOHOSP",
-      "title": "Apollo Hospitals stock supported by expansion, value unlocking triggers",
+      "symbol": "IDFCFIRSTB",
+      "title": "Nifty Bank hits fresh record high above 63,000; IDFC First Bank, Bank of Baroda, PNB lead gains",
+      "publisher": "bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdWNhSFA3STdYUk5ISDdGdTZkVTI3TVJiTk11ZGYxakZzMmo3ZkF6cDFnMDhYSnJ6OEoyMUpCS3JKa0FkUFNCSzc0WWZDblhLRFdXWEtzUjQ5aGVFN2NXNDNCdGo5TmNBSGZiNS1Oc2haV2QtY0d5TXhINVJHcnBYblZNa0Nsb3dUWkMzQTdjQmdBYkNiZkNLa1U0X01SSFhkSF90ZVhmMXRuc2pYWW5jR1FfM1ZDVkZzX1EtRkF5U1lpaXowaTlyT3h4RFh5ZEZ5TVBIRGZxWEdaTVduZ3d5aGk3a0JqUkXSAewBQVVfeXFMTjVEYzRXVlpZRjFvZzZ3NWg5VjcxTWtSLWFlUHQ5TER3Nm40OWFYRXprM1pwZklubWlNTDIxeVFpdlI1R0gwUUpTRFZ6WWZsV0FKMXRUcmRGNlZ3SDk5d182blBzdmRuLW5nMEVwNHlWUURWcTBUUTB1TUZ4RHV1VGtRTjRLOUY0MHZiSkdPYzFMMWtlUkhEbWlRR0VXOE5OVXNZNjNadFRIblFPR05hRE9naXpDSWMwX1JjblVab21ScTlVZnVuTU9xV0FneERyVDRpZWJlX2RjUkdWby1uYjljU2xRRmpjLTJwRDE?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "title": "IndusInd Bank\u2019s Stock Crash: What It Means for Investors",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX19LQVY1Zk5GVTROVTFBZk1TM3lNSW5Ldl9tYmowZ1lLel9IeE52bk1WTlNzMUpNSmNrUTZPSVZ6dW5wWUdQaFVtMFFnMDV1bnR5cDJ5X083eEowczFNUW1XWHZsTTk2c2hVYUg0OHBIcjN1UHVES3FSSVNCbC0zVktvZ3RvWlBzMUpHNTVjeUJnQQ?oc=5",
+      "published_at": "2026-11-19T08:00:00+00:00",
+      "sentiment": "negative",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "title": "Eicher Motors jumps 3%, stock top gainer in Nifty Auto; brokerages upbeat",
       "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUUlMa19KaTU5SDEzY3kxTktydC1vOWFFUVItdDJYLVpSM0RyRDFlamI2WjhsZVZHMnFMSDhQTDFsUUozY0VwX2V5OGFzWHhwd1VaNkpZdVBiaHZFYUJVUzh5U1dWUE5zTXd5dGctcWpFcXVjcnZSWm5XcGxtUEJULUVVZkNvMUlGZGVYeW44UDhWa2R1NlU4dkhyZ3VaZldkczYxcVh6akFiWk50by1tYXdGcTR0WUNhbkxoQXhMWkZfWFRFUnp6eVdiOG9lanpBS2k3a0R1b0vSAd4BQVVfeXFMTU5oaXRPZDZGeU9pTUppc1FzYnVNSWVLaDRHbFFOODFHMGFYSExpcE92Q0hZYThWNnpuQnhzaFdVa1hDS05MX3FzMUtIRFlJWnU5RHMzY2VXTkVKZUZPZVFFVEhpQ2lvWUZvdDhpT2dsZGFhVnFDR0ZINDdjanVhNzRucW8wQ0VJNmhCX3I4RDBYVVdOMWp2RG5ET3dEZmJUbXNHeGRwRlg0eG9KVFRFQ0VJaXlidEc1NHJjQ09ZSWplSDM4cEdKN2ZCRXhOY3pzd204VngzMHptU0JvY1ZR?oc=5",
-      "published_at": "2026-11-10T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZno3empRUVBld01TRW1NbTN0STNpaTgycDB4aDlQYUd3RDFxTnFvSFF1ZGlPZk5NYmNUNm90clhoUll4WDJfYkp0OUl1R0pfTmJZay03NkFKREZWa2xSMzZiYUNPTTFPRlhkazMtbmhPeHJvTE5tNmZNNElYR3dMYzh3d2VuYzYtNjg3X2dRTzRzWTJUdFVBczZ2VDhleWhtN3NrRDdWTHg2YUVyRmUwNU90T2VrNmN6Mks4R1FxUXp5RkFUaFdGRlc3c1c5SUpXRS1F0gHYAUFVX3lxTE1FMW5NUHlMM0JpSURXMUQ0S3ZubVF2VldtbkhYcmJSZ0hXamlJUGZ5RXZkZ19fNnV2WDY3Y1RKcFVLY1hMM1ZKS2JKZTJGMHJyb290N2tGcjZ1NzJwdG5HNmwyZHlqVnBrUkFWVEVCVkc1YzI1WldsNHBRWjhVY0RtUTRhRlNza2VUSmVSM29HVmhPRUdIeVJSNEx5ZnVWQVBEcXNzdFhXbHBxay01QjBaSDRjb24yZmRJNnlwWVZhOUhtMDdneXBJS0ZxUlFIaDRuVkhNbDg0bw?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "title": "IndusInd Bank, Mastercard join hands for cross-border payments; stock rises 1.2%",
+      "publisher": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVUp6cWZRZ3l3SU5qUmtDXzZ0MVAtY1FWemlYdDZCcjFOTTZZa01TOWdNVUNwZTBickQ0TC16dnpZSlpEdVZOR2hrNEhOdzlpSi12VVR6Qi05R3U5LWZHdTFoZnVzSHlWaHdIb25jM3QwbnJra2h6Tld0X1ZlalQ3WU9nal96VV9CUkZrWUt2cm1pQWhfRExHMEtkZkgwOGFFaW5CaXZ5LU1xQ1lKR3BqSWhqVDRqZ1dseUh2ZkVwcC1IYURPejZCTU5pczRrbEg0bVZ3ZXgtVFdZQnlYc2x4bFlnSUJwYzlfaUY00gHyAUFVX3lxTE90Nnc0dWFfRl9OeUdxcnRsUXJPN3l3Q2ZLaWRQbjV1OFFRWWJYYTVtWFM0QVRWYUEtREtZRGNUSGJ5Qk9NeS1JaUdrODUyTFh4UXFDRHZQSnVmZ195MWRWWkd6dkw4aGNxdG0wSTJ1b1BxbURJMm5lMFBiWE8ydC1NcTZHVXVUZ3duUGU5ckRrQjc3ZTB0TGFkTVUtQ3piS3U1ZUdRenYxVG1VaWNGZTFtLXgyVGpQR21MTzhFakVsUW1WUVdWTkhpSEFCVmtMaFN5NzJJd2swS0Y1ak96dlJsZmNhbWp3WTZPSV9RMklFNXNB?oc=5",
+      "published_at": "2026-11-17T08:00:00+00:00",
       "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BEL",
+      "title": "BEL Share Price In Focus After \u20b9619 Crore Order Win; Check Order Book And Targets",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWlZ2TzN0VGJ4RVV0cTRERVRUeGdiaWl6MXBpRHIycGxmcmNxSTh2NFV5SXJfeGU1Mm9maXljX182Z2ZCSkdjVlFjcEdLV1BUaUFzdWxZN2plbmVUVWhDWWFYTWlvZm0zRnBwcUgxZnV3ZnVFSHFZeUxhMmwxSV9MaHZ3M1g2TW5RaXFJ?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "EICHERMOT",
+      "title": "Eicher Motors Q2 Results: Profit Rises 15%, Shares Gain Over 3%",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFRWWk1XVVZheHRqLWVteURkcUlreWQ4QWRObVhQNm5XZ21wa3ZyU0ZXMnFqQXBqTFZxbXptMU54aFlrTWN4aG5tbFJKNllidmd4bEloZjduam45UDdwcjB3ekZNUDVxX2o0am9vdmJ5d280dlVjRFgtMmRtclhnVFlnUFNETFhOVXlEVQ?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SUZLON",
+      "title": "Suzlon Energy, Premier, Waaree shares fall up to 7% after peers report disappointing Q2 results - CNBC TV18",
+      "publisher": "LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcXU3dFAxdHdCNnNCU08xS1QzSDVwdktqY24zazJHQ3oycXVuRk1yNHZkM3ZyYTdNdFZlSlFGSGROU2VDQTRPMmZIcnFUeGNIMTJCbGZlRkVoSEgtU01QYVA0ZXpvU2xxQjhwUXVJQUpTcXotVHRsQS1pVUJtODN3SlFKRlBXNkRfVXJlZzdGNm1ORGJLTDZnRG1FWkxibTlMbDFkUGk1NmFyVm51azhaMGtQeHBxQQ?oc=5",
+      "published_at": "2026-11-16T08:00:00+00:00",
+      "sentiment": "negative",
       "sentiment_source": "keyword"
     },
     {
@@ -270,38 +369,20 @@
     },
     {
       "symbol": "DIVISLAB",
-      "title": "Divi's Laboratories shares gain 6% after JPMorgan upgrade; Goldman raises earnings estimates after strong Q2",
-      "publisher": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbXdRRGNjY3g1MU44MU5XaWxNNTdLb3dEdWJ3YmczaGFHV3VpTkVnelVoa3N4OVczMlFCU1RBUlBGX1FWNXhVNnl6anlOdGozZXdpd3VRWXNveXdDS21lUWFlVUQxYWlsZnJGZFpxbFFRQmlLdkhoZFFKVHdsMVJKUE1ONGh1WF9SeFVPYkhXSzRpN2ljbUROYVpsZDB2UU95LVc5dTFYY3hkeXNncy1aZkh0TjZELUpMSXJ4YldHYlREci1YQWF4cFRnRGxncDJWRWtmTzhTZ1bSAd4BQVVfeXFMTUZkY3ljdFhlaGRMNkxUdWNhNlpuVlU2ZFB5MDZjcWt4bnlLajc0ak9oa1BGZEZwRkYzbjdqWkNkVXhIb3ZjcmMyYVpORXNvX1o4Y0xxbUREQkdldkZhVExobG81eG56eGFONlByWlBrU0VFR1poUGk4enJPbzBseHFLTUhzTGJYV2FrSnFIN1hpVGFBTDZhYlAxY1UybzEyVnphY24zNFhodmNlZThsM1FHbzZtX2N1NkFXOGhZaHgyMmM5R2Y1bmtuSmh1UllQWEhWaE9HVk9DMXRfb0pB?oc=5",
+      "title": "Divi\u2019s Labs shares jump 4% as brokerages see up to 12% upside post-Q2 results; pharma index rises 1.5%",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWlJpNHMzQUNoNkJCc1QySW0tb1lPNE9uNUQxenlXcU1zN09IU0JGU2lGcXlNY19fbGxCSDViM1ZYMzByN0RGZFJTVG4zQmxmY2hoYlRGblNWcDdvdjFDR0Vub29VYi13TEFwWS0yNWRXeU5qX0pwRzJkRlZnSGZxZFhfU3E2UW02RGQzX0ZYdnFTUW5yWUdtVnVOUk8xQkdEVXIzWHQyYVJIa0tyTXBGRExSY1FqTm42cVpWX0hJYnU3OXdkUjNnekFNMzlGaFY5LW9UZDJNOTRlTDYwWW5VV3FpY25XNl8xMThzVG5yeDEwZ21ybVHSAfsBQVVfeXFMTkRma3locHZseXpneXlHSnFld0pjX1NSa0hkX1lJejRpQWVvay1xTVRvMmxtM1ZCSk9QYXFhdHhLU2p5ejlQQzlrc1NhODJhOE9oamh6ODRCWGp0TW9RQVRKZU1TdlgxWGJHalFPSGtUZm11dVVpdmV6dXJFNkViWUhDWkhQTkpjdEFYRFhxOUZGaE1zeUp0bk10NlRtR0Zwc2ZyXzBQMlVXUU03LTVhRHE5VVphVU5Pdkp5RTFGMEVoRFdmTnlZalBPQmxCRldaQTAwQlJuNWM4N01Ua21PY3ZHUC1YWjZGaF9hZUd1eVpfTVJTeGd1SHhxcDg?oc=5",
       "published_at": "2026-11-09T08:00:00+00:00",
       "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "SUZLON",
-      "title": "Suzlon Energy margin: why record sales are earning less profit",
-      "publisher": "Value Research",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGFUQWxkd1NYbndDQmhhVVJPQmFOWGdWeEhjaWtVdnRVdXE5RTFSNnhZRXpiNjNCY1JmbGQyY05hUkZiTnZhS3pHTk9JUEVhVTVKc0xRR1VJMzI3QkFNdnoyZU4tOHo2TXdLcjY5dHVSTWpzSGJsOTJIUllMaWlXMmlQYUYycDhBbEtaSnVR?oc=5",
+      "symbol": "APOLLOHOSP",
+      "title": "India's Apollo Hospitals slips as expansion costs cloud strong results",
+      "publisher": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEZSdFREMVBlVVAtTEFCRGlSUGRESTFyTDNLLXlzTHRlYVhLWWVldDFtbkNra19BWHBYcjhVVEFmV0Y1RFNqbnBlUm1oeGJHZlU2T09hNWp5X09FZUQ0RUN1WVdTSXBoQ2QtbHZieVN2WFRyNkEtOXhsV25KVng1RGpCV2ZubWh4cm8wbGpob1VPV0twc1FuelZQVDZ0LVduNHFzMHgwVXJHM0VPbVd2T3VFaUw?oc=5",
       "published_at": "2026-11-04T08:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "JIOFIN",
-      "title": "Jio Financial Services allots 25 crore shares; promoter holding rises to 50.98%",
-      "publisher": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSFBvSlV0eXFWSUJFVE0ySkw2WElHbVZaX3BscW9pZWFZNkhOc2JpVXp2ZGp0aEZTOGRQRDJlMlIzTUhvUDM3VXNFZW5oS0Q0V0JCWW9VZjBEV1J4Y1ZtZlRpZjZkdHVESDUzbXQ1c0lYR21tNEg5ZmlBMDNta1RaNmJYZWNVY3h0N2VsTDJWYlNxdTRfVjhMR0tPX3packpRVVpPeU5rRm1WUXVfQ2lvSDJCY1JZWEJtaUtsdTlGMThpb1BpdWNsbFdrUF9nVXNSSnpQNDVHZThZNnhWY3VuT1lLWdIB6gFBVV95cUxQMk1MTWNJcVdleks2cnBrcVBreDh0UjltQ0ExMWo3cmYzVVkyaTRnOUV1cXdQb1JuaEdOa0h5TzlYWW5vUWk1TkJDVVBuLUxZLUlnTXJZUC1XZTQtOW1HelF5WGM1d2tMb0lKU1EyaVk4ZHlaYXBQRmFwR2gyZUhaX3hUUHItcTZTMVdPWV9scjFuWGk3RnN6aWUzT0F0WlhHNzFodHB2N01lc2d1SzVBdFBsb3lTRm9KMlVKd2psc1BGa0tIbHZtazNPalBrOXNEZzdtZkpYWmx4VFdMa3BQeWNvSVp6QmxTdXc?oc=5",
-      "published_at": "2026-10-30T07:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "FEDERALBNK",
-      "title": "Stock to buy today: Federal Bank (347) \u2013 BUY",
-      "publisher": "BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWFhJalhzTGVibENEZEpueDJYTkZKU2FfX0RMZnNTY01NLW1UMzFfQWtCRU0tek1kb0ZOcXA1aWJ6ZjNFdm9HRlZESjJTYTZnbFBtS01GdHlQY3BINWx1NTVOaTdON1RwVmZnUTR3bnI0RnBwZGlBdGI4LTNPQ1pCNE5PTWlrSzdwNVlhMXh5YlZrZFNRelUtNFl2a3hHTmZGMlZSRE0wRmZOMFR3Q21Pd0N2OGg2WU9KNHNmbEpWakZVMnfSAcoBQVVfeXFMTjR4c19kcjBaNzBtZ0Jxdkp1c0llbkFpU2FkZGRxRDBjQ3B2QjV0cmRaUWVBM1JsMzFXdzRjOEM4cjY5NUROdnB2X1BvNmhWLTFtRnh4YURyc2Y5Y0lBLU95cTBvZ0NyRzVMbGo5cWx4MVNCSnF5aEE0S3hQVjFRVFVzRWRCWk5RQVlyLV9JTXc2cWMyVVRKVC1wZmFZYWM5TWxjaktVdDZlLXl0a3VuTFI2TjM2b2l3X2NLcG81Sm5kTlZUWnoybUNTdw?oc=5",
-      "published_at": "2026-10-23T07:00:00+00:00",
-      "sentiment": "neutral",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -311,15 +392,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3RZNGx1bDE1TGQxbGlTVXBrUEdDUHM0bXZ1OHhNWDdKeDZpWWVDdXE3OW5yU09aRkowbHVBM2pGblNmeHdaZElJbkRQYjBrTnplWXZHS3ZOTWpGNW1Yc1pFOHlaeTAtT3lDd3ZhV0d3ZlFlQUladWNRZzh6djVrdUZRNGFzWnJucktxcmFqVC10ZFdLYktqVzk2ZkxMQQ?oc=5",
       "published_at": "2026-10-16T07:00:00+00:00",
       "sentiment": "positive",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "JIOFIN",
-      "title": "India's Jio Financial Services falls after quarterly profit halves",
-      "publisher": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOURRVUhxUGZfT0xQeDIzZmFqZU5IWmlxSnV5RFlCV3FRZVA3cXdjR0dYU1RlN3AtblBZN0xQbjVJTW9rRU9fSHF4VDYtZmtBdFZpNXU1clNmVmdtd1JGaHZ1VUdFNURQdmxfZ1NJX3hueUlUMGpqU0Q2RDNDTy1GdFRZdUVQZlBLazRFUTI2eWtuZEtWaS1Fb3lLd09nemtReGlOSHVKempJWFlaUGx2c1VMWQ?oc=5",
-      "published_at": "2026-10-15T07:00:00+00:00",
-      "sentiment": "negative",
       "sentiment_source": "keyword"
     },
     {
@@ -333,11 +405,11 @@
     },
     {
       "symbol": "YESBANK",
-      "title": "India's top court voids Yes Bank's $880 million AT-1 bond write-off",
-      "publisher": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMzFfQ2pjUjd1eUVySlhZZlFrZHNJaWdTako1Qmp0UWZuUFhxSHBhVEdNeXVJWGZvR1k1Nm1vdlBtVnFUZm1PNHRHUm8ySHdySFY0T3hMX2dwVnhRNXBMT3NEeTQtTlRfNVMtbURneUNhRmRibU9vRjE0MGQwZl9DZV85UERLTGpJZFdqZTI2SUYwRjJQZmU4a0E3NXo1Y2F1c1Utc0NfNzFZSFVOYk1R?oc=5",
+      "title": "YES Bank Share Price Crashes 20% After Supreme Court Ruling On \u20b98,415 Crore AT1 Bonds",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdW9GczRZdmFRak1ja0xXUU1SWDVxTWQ4cjRTOGZYRVczQ3d3X1JRamk0cWhOZWRvT0tjMkFfNDhGeklmVjZmOXh4cDlneFpYOFZQV3JUN2x2V29nWGdtRVBTUTlfcjl0VUg0dU9NRlJRa1JPeGRFUjBhZEZCMTRTZTUycENac2QzNGUzaW1ldlNiLWYyc1ZUX2pfVQ?oc=5",
       "published_at": "2026-10-15T07:00:00+00:00",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "sentiment_source": "keyword"
     },
     {
@@ -350,12 +422,12 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "SCTL",
-      "title": "Mphasis signs \u00a335.4 million deal with Social Security Scotland to maintain benefit services; stock in focus",
-      "publisher": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTzFWcnV3MGlSMVFFa3BfUWZPNlpXYlBOVUcydzJVVWRrdDVIZTdlQVNVbDhKYnIxZVBsZUY1WnU0Y3c4cXhuQk0tRGVDYm5BSVA4d2ZLWjBZSGpocWsyemZtQUlDdWo1bXlWY0JQd2FUSjN4Q0hGYlJNRE43dC1RcmxXaHhxaGx1RFdtMlhCRTNWbHIzb203MmFINEp5eXl5aEh0NXg2YTctNFFmOUhobDE4aVBMQnM0bF9OX1llNk5adEpHcmxGUDBfbXpBLW1nVU1tR0QxbWFMLUFqajZ3NEl2a1RxNDZtWmsxZE1jYy1kb3hYSHE4?oc=5",
-      "published_at": "2026-10-06T07:00:00+00:00",
-      "sentiment": "neutral",
+      "symbol": "JIOFIN",
+      "title": "Jio Financial Services Share Price: Stock Hits 52-Week Low After 25% YTD Fall, What Next?",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWotWWliRWVZbHJDRXk3OTE3UEJaOG5KYmFPLWhqaTdFbi1uYVJjZl8xSmYxOF9sb0FESm1ZX3VnRjBURXZjcm9jRGVrdEctamNfUUo2TU1xOVcwQXdoWWJqcm1lWmtubHFJOVJxczVjNTZ6aU1Day1XRWlyeFVWRVg3ZU9ybXk1dXRUamlWUEhIZURFaU5OOXNOMGFHSU5aUnpnOEhoNXpnbml4bXY0U3JURDlyUQ?oc=5",
+      "published_at": "2026-09-29T07:00:00+00:00",
+      "sentiment": "negative",
       "sentiment_source": "keyword"
     },
     {
@@ -368,6 +440,15 @@
       "sentiment_source": "keyword"
     },
     {
+      "symbol": "IDFCFIRSTB",
+      "title": "IDFC First Bank shares jump to 52-week high after Motilal Oswal upgrade; Here's what it likes - CNBC TV18",
+      "publisher": "LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVHhmSE9wamJFTk4yM1JySDA4YW1KMjBoYUZ6U21LWUZyVE1ScUJaX0RSbXRNb1FnLXpROVctUU4wT1NJcWczNXEzRkRYUjF3d2tTZV9UdnF1NnFsemdBSGdGVV9nemhsaVpnMktUcURVd0lPZXVpcjdBUXhmQVVjeVNudjFFYWZycm5taE0xekwtUkJzS3B5eFA5YUkxWFR6R2xqaHV3dTkxSVpndVF4N1ZGMUxZT2VqUUE?oc=5",
+      "published_at": "2026-09-22T07:00:00+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
       "symbol": "SYMBIOX",
       "title": "Symbiox Investment files FY26 annual report with stock exchanges",
       "publisher": "scanx.trade",
@@ -377,20 +458,29 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "BEL",
-      "title": "Bharat Electronics Shares Fall 4% After Q1 Results As Margins Disappoint Investors",
-      "publisher": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeF9LdmpRMThzM1VtY3VoMmgyNE93eXN0UEx2d3FWalNIb1FWQlhWcGhQQklOc2FUbzZaUE1PaE9wVDVST1dRNUpZQWtRdlFlNXZzY2l0YjBSOG5tVGVjZksxd2ktYTdBMndxWkVBMG9KbWdRSVNHNWJBLXpCWndQNFg4UVlyaGc?oc=5",
-      "published_at": "2026-07-28T07:00:00+00:00",
-      "sentiment": "negative",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "RTNPOWER",
       "title": "RattanIndia Power Reports Q1 Net Profit of Rs 44 Cr",
       "publisher": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGazI0cG9RS1FIQ2JweU45ZGZjckQ5VDFOa01aUGVZSmRoVWtlUV9UMV9CR1BjdWNNWHRIM3c0RlZxRUVNSS1McVc3WGQzUDdGb3E2SUhEclAwNTI5MDZUSHh6WHY5QjNNTjhFa3NmNmotdDJKYndWa3JjbW1NUQ?oc=5",
       "published_at": "2026-07-24T07:00:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "RTNPOWER",
+      "title": "Rattan Power Board to consider quarterly results tomorrow; Shares declined 2.60 percent in previous session",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOWhQcmNtQTQ5RS01anZYQTlhbWxsWXVWTmxuZm83eTVLcXRhT0htalRNNnJ2V3gweDRtcV9icDF4RUNza0lCcDR5OTlXTDFoaWJ6cnEtcXBfS1NfTkEwMGJXUFk2LUFlSFNGZGpTNzlwbUpYV0swMXJjY3R4UC1qczN0b0s2bmJfaTczcjJNWDYwdEljZko3eDBOc3BBWDBzX3RoZ3JxN2FMZUpvd3RTdkE5bmhpdHlQaUlQMEdVdnYtalc3VjRTWFptYWtxand1ZXhDVUV4V1VYY3FhcGIzbmdIVzZpSTV3ZTdJRnVSbXN3UTItOHdDaEpqU2dMQQ?oc=5",
+      "published_at": "2026-07-23T07:00:00+00:00",
+      "sentiment": "negative",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "JIOFIN",
+      "title": "Jio Financial Services Share Price - Live Coverage",
+      "publisher": "India Infoline",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYkhCZVV6LVNXay1VcHMxckdNVmRPSjFSVVlyVGJTbzBlYmllNXBrX3lhUVlOQmhLb3JTY2FieHhhMmt6ckR4NDRxM3ZfU1d6X1RpM2ZhdDg1a01jOXUwd05tVFE1aUV2a2lMNXBLQ2U0YTFweUhCMDh5ZTIyMEtUT1JUdUJ0ZUdVSFY5RTJrNFhsdTBOa1RLOA?oc=5",
+      "published_at": "2026-07-20T07:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -413,24 +503,6 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "HCLTECH",
-      "title": "HCL Tech rallies 6% on inking $1.14bn deal with Fortune Global 50 firm",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb3BsQXVWaFp6QVVUc1k2RkxMU2xfNnBxYWVOeFJxUmRjcWhCUUxvNlY2b09YcTlXNVBiNFo4dEZJWnJZMlBVWloxVlgxbGFMN2ZTbmsxLWNhX1FpeURnQjliSll2RjcyaTY0X2VHUHpWcVZobnpSZVp6OXM4MXp1Ym5qVTEyem50d01mOC1yUm1EZ2xkNkpRWEVGci1GNmNlSGJCWEtJQTNqRjI3R1UtVWkycnRDVWhlVy1uOVRwU3RTNmZaRjN2Ukgwdnh2cWw20gHWAUFVX3lxTE9yVmdSeU4wRmd4ZDRUUXQySmxfNXlMeEtiUnE1NUlUcEpVcDdfRnAxbmJrVDQwZ0h2Yml2cFhHak9FbVlPeVB2ZFNsc0RRTzlqbFU4Ulk4aGNib05qeGNuTU5HMmRxanNwYWpUSDUtWmQyY3JpdkgxVTRfYTBhNWFqVXoxYVk1TS1GOEU0ejZBR1o3NS1yTy1nQW5Fb1pVWFdVY1puZU1hSFg1MzFtUGplYk1OOGdqMFBCeE1vMjA3RGRtc3RHcHFtTlZDdjlzeTlhd3NSWHc?oc=5",
-      "published_at": "2026-07-03T07:00:00+00:00",
-      "sentiment": "positive",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "HCLTECH",
-      "title": "HCL Technologies Shares Jump 6% After $1.14 Billion Ai-led Transformation Deal with Fortune Global 50 Company",
-      "publisher": "HDFC Sky",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUk1N2N6end1WVpzczNLRmNUWm1vb3l3YjUzZnRZZm02R1V3VWh6WnJEYWxGN1RxMm00NnlWRXBFdW9CMkhUbnZ6NklsYU5mVnlOVUtieWk4UldsVTFXdTFKdEJmbE80NjQyYUo5bEZSRjBZOHFLQ3hPTm9QWHVEU2k1bVplZFBfRGVoWmFpdw?oc=5",
-      "published_at": "2026-07-03T07:00:00+00:00",
-      "sentiment": "positive",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "BAJAJHFL",
       "title": "BAJAJHFL Forecast \u2014 Price Target \u2014 Prediction for 2027",
       "publisher": "TradingView",
@@ -440,11 +512,29 @@
       "sentiment_source": "keyword"
     },
     {
+      "symbol": "UJJIVANSFB",
+      "title": "UJJIVANSFB Forecast \u2014 Price Target \u2014 Prediction for 2027",
+      "publisher": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Gb3ZrZDdzQmhoa0ZpRWthQVJOTTZhajFvenJSRVF2MUJJSkRGUVFGTm8xdzREdVlURWtJa1M0UWZkczRBTzVDd0xOb1dEMDFjVDNIUlhnX3diQjB3SXctcGVnWkxzTzVkRVFBcTNmQk1LdVR1eG5CS2ZkLTdwUQ?oc=5",
+      "published_at": "2026-06-25T12:24:56+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
       "symbol": "JSWINFRA",
       "title": "JSW Infra\u2019s QIP Attracts Seven-Fold Demand With Rs 50,350-Cr in Bids",
       "publisher": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWkJrN2lxU3owUEZoTldMNnRuZEgyb1pZYzktaFNiSW1NQ2c3MFk3eXlXU0Vzc1d2QkdWWHdMbENtSWpya3ZBMXZ5WHcyX0dpODRIOVVXcjVQbTVZejl6TGJvTHd1VmdENEUwT2ZXeVk5dXViTkVWQUFYaXVqNzQ1T1NRdE9KUUh6a0tCaERVRGw0WDViM2RfTg?oc=5",
       "published_at": "2026-06-25T07:00:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SCTL",
+      "title": "What we learnt from Scotland\u2019s 2026 elections",
+      "publisher": "Electoral Reform Society",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHlIWlZnZUt2M2JSVmhkaWtmSE1raTgyU2JyQURCN1ZxN21WZ3JSOWQ4NkY3dDBQS25sbkNLZFJGdDZpWWlZcmtQcWtNb1RjRmVlMWt1Wi03VF83dWsxbzZVVGJjREFraDdTdDJfcUpRQXJtbkw5eGF6VXpZZENqVkNzRQ?oc=5",
+      "published_at": "2026-05-14T07:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -464,15 +554,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSUg0Y3VmbE9YcXRpcXkwUnV5emQ3XzNMaUUyeXRNc25jS3dlREtoTklaTTBpcERlblRkel9ma2h2QW1KdnI3Nnh2czd0NHlkNXA5YVAxbGt6d0g4bG5Va2NScmU2SUxyQWhHUXRoVThnRER4dUtvQnF3LWVDdEZtdzhnZkpOektQZTRyY3JTWU9RWXV2LTByZ3dEVE9nc2pPeEtwMVdJYmE2MnRUakZwTUFFaTNnblhxUE1QdE9Cb1Z6U1A1dTJ6VkVxeE8ydXZ4RjladGNwQUk3SlXSAeABQVVfeXFMTWlUT29KdGpGNjVibEY1SldMdDltMnIyRFI1dWFhd2oyYkxaU3RLZjhmQ2pOQWh4Y0VORXVwOFhEOGJIVlZlWlBJbWxPWm1tdS1Pc00xVXNDT2VBbXdQSWlUSHpOYmF2Mk1hMUxQb1EzNzlnc2xGM0ZrWFNZUURiUmZ3aVFoamdnNHdxSURJclhud0hsZ1BqRUVfM0Jndm5UeVJmcEYxTjNISjJaU3RyMllqbTVJajg4QUd2cjFWTFdXc3BpRnJ6c3A2LVZ3ZDlMbmJzcEwwdzdrQkN6NVo5R2U?oc=5",
       "published_at": "2026-04-01T07:00:00+00:00",
       "sentiment": "negative",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "JSWINFRA",
-      "title": "JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ROHRVWUZDaWNsWm5ORWJ5eUVKbktoWXpxcWV3OE04ZHJIeU16c19LZmRPNVNKdHVYcjFFamIxLUJqalYxRXVNSmxKajRqc3BiRFE?oc=5",
-      "published_at": "2026-03-23T06:07:12+00:00",
-      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
@@ -503,11 +584,11 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "APOLLOHOSP",
-      "title": "Apollo Hospitals Enterprise Share Price - Live NSE/BSE Updates",
-      "publisher": "ICICI Direct",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbEJETWhmSDlmQ2E1cl8ybnA2bDktbVd0bGFhTDlXSDVjSjg3VDJMbGNveTZWR29mNmxHUERkR3M1bkwzTzFjNjRILUVNSWk2emVlRzVhVmdzOUw2akFvdmcxWEN4ZFo4Z01qckpxT1dvQ0FkOXlnME5pb2VqY3FvR2FmN0E?oc=5",
-      "published_at": "2025-12-30T08:00:00+00:00",
+      "symbol": "SCTL",
+      "title": "Share of land covered by forest, 2025",
+      "publisher": "Our World in Data",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83bmVhNzAyekRxWktLa0ZrQW9ISnVhbW5NYlM1UEU0djVSZGFFNVlLT1A1VWQtLWxEZkVScTFTY2JFd1RNT1dWbkxLSHVibnZqWkRpX3FkN3NoV1RUQ1Jtb1VTbjF6UEoydjhXY2dkb3ktZTdCVzh3?oc=5",
+      "published_at": "2025-12-29T08:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     }

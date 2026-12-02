@@ -3,40 +3,30 @@
   "name": "UPL Ltd",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 569.05,
-    "prev_close": 564.4,
-    "change_pct": 0.8238837703756161,
-    "ema20": 552.5629742791928,
-    "ema50": 548.2405606367627,
-    "ema200": 595.8800407272927,
-    "rsi14": 60.248513416472235,
-    "macd": 9.131682713923965,
-    "macd_signal": 7.660983783955231,
-    "atr14": 18.135930523967055,
-    "adx14": 11.239806914883118,
-    "adx_pos": 17.334737573312687,
-    "adx_neg": 19.07214666930545,
-    "bb_high": 583.5621788160313,
-    "bb_low": 515.3578211839688,
-    "bb_mid": 549.46,
-    "vwap20": 548.0461831594956,
+    "date": "2026-12-02",
+    "close": 559.1,
+    "prev_close": 567.15,
+    "change_pct": -1.4193775897028926,
+    "ema20": 554.4424800788855,
+    "ema50": 549.3788783450863,
+    "ema200": 595.1457997116312,
+    "rsi14": 54.30615379829019,
+    "macd": 8.375945272682316,
+    "macd_signal": 8.038429489790365,
+    "atr14": 17.66669519662467,
+    "adx14": 10.250802489969049,
+    "adx_pos": 16.657796482175304,
+    "adx_neg": 19.246869319268946,
+    "bb_high": 581.2139480267815,
+    "bb_low": 526.9360519732186,
+    "bb_mid": 554.075,
+    "vwap20": 553.4875788742761,
     "high_52w": 812.2,
     "low_52w": 476.45,
-    "volume": 4722921.0,
-    "avg_volume20": 2878283.75
+    "volume": 1090805.0,
+    "avg_volume20": 2598182.85
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 628.4,
-      "ema50": 644.64
-    },
-    {
-      "date": "2026-06-10",
-      "close": 611.0,
-      "ema50": 643.32
-    },
     {
       "date": "2026-06-11",
       "close": 593.75,
@@ -260,7 +250,7 @@
     {
       "date": "2026-08-13",
       "close": 568.15,
-      "ema50": 600.9
+      "ema50": 600.89
     },
     {
       "date": "2026-08-14",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 569.05,
       "ema50": 548.24
+    },
+    {
+      "date": "2026-12-01",
+      "close": 567.15,
+      "ema50": 548.98
+    },
+    {
+      "date": "2026-12-02",
+      "close": 559.1,
+      "ema50": 549.38
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 569.05 vs EMA20 552.56",
-      "ema20_above_ema50": "EMA20 552.56 vs EMA50 548.24",
-      "ema50_above_ema200": "EMA50 548.24 vs EMA200 595.88",
-      "rsi_above_50": "RSI(14) 60.25 vs 50",
-      "macd_bullish": "MACD 9.13 vs signal 7.66",
-      "adx_trending_up": "ADX(14) 11.24 vs 20, +DI 17.33 vs -DI 19.07",
-      "price_above_vwap20": "Close 569.05 vs 20d VWAP 548.05",
-      "price_above_bb_mid": "Close 569.05 vs BB mid 549.46"
+      "price_above_ema20": "Close 559.10 vs EMA20 554.44",
+      "ema20_above_ema50": "EMA20 554.44 vs EMA50 549.38",
+      "ema50_above_ema200": "EMA50 549.38 vs EMA200 595.15",
+      "rsi_above_50": "RSI(14) 54.31 vs 50",
+      "macd_bullish": "MACD 8.38 vs signal 8.04",
+      "adx_trending_up": "ADX(14) 10.25 vs 20, +DI 16.66 vs -DI 19.25",
+      "price_above_vwap20": "Close 559.10 vs 20d VWAP 553.49",
+      "price_above_bb_mid": "Close 559.10 vs BB mid 554.08"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:26:17.097745+00:00"
+  "updated_at": "2026-12-02T08:57:13.903644+00:00"
 }

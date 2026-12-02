@@ -3,44 +3,34 @@
   "name": "Hindustan Aeronautics",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 5274.2,
-    "prev_close": 5074.0,
-    "change_pct": 3.945605045329125,
-    "ema20": 4910.482048960537,
-    "ema50": 4859.0005022126325,
-    "ema200": 4645.350487849641,
-    "rsi14": 69.2248499555507,
-    "macd": 44.30464791096165,
-    "macd_signal": 8.843066542397251,
-    "atr14": 133.46754285383633,
-    "adx14": 17.962849684167846,
-    "adx_pos": 35.35409725706381,
-    "adx_neg": 19.43744480195826,
-    "bb_high": 5194.351610023169,
-    "bb_low": 4629.218389976831,
-    "bb_mid": 4911.785,
-    "vwap20": 4961.241342042102,
-    "high_52w": 5306.0,
+    "date": "2026-12-02",
+    "close": 5445.0,
+    "prev_close": 5410.0,
+    "change_pct": 0.6469500924214419,
+    "ema20": 5004.430883616224,
+    "ema50": 4902.74138472401,
+    "ema200": 4661.332466567063,
+    "rsi14": 73.83574090168281,
+    "macd": 106.96023153593978,
+    "macd_signal": 39.59098367028896,
+    "atr14": 134.9235446049793,
+    "adx14": 20.865870232135247,
+    "adx_pos": 39.31922704788294,
+    "adx_neg": 16.578977012505746,
+    "bb_high": 5381.494554999267,
+    "bb_low": 4546.215445000734,
+    "bb_mid": 4963.8550000000005,
+    "vwap20": 5037.564256671004,
+    "high_52w": 5488.0,
     "low_52w": 3479.1,
-    "volume": 3083784.0,
-    "avg_volume20": 1000593.05
+    "volume": 1373971.0,
+    "avg_volume20": 1121683.9
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 4263.8,
-      "ema50": 4297.11
-    },
-    {
-      "date": "2026-06-10",
-      "close": 4219.2,
-      "ema50": 4294.05
-    },
-    {
       "date": "2026-06-11",
       "close": 4172.3,
-      "ema50": 4289.28
+      "ema50": 4289.29
     },
     {
       "date": "2026-06-12",
@@ -55,22 +45,22 @@
     {
       "date": "2026-06-16",
       "close": 4255.8,
-      "ema50": 4284.28
+      "ema50": 4284.29
     },
     {
       "date": "2026-06-17",
       "close": 4460.5,
-      "ema50": 4291.19
+      "ema50": 4291.2
     },
     {
       "date": "2026-06-18",
       "close": 4411.5,
-      "ema50": 4295.91
+      "ema50": 4295.92
     },
     {
       "date": "2026-06-19",
       "close": 4408.1,
-      "ema50": 4300.31
+      "ema50": 4300.32
     },
     {
       "date": "2026-06-22",
@@ -85,7 +75,7 @@
     {
       "date": "2026-06-24",
       "close": 4368.9,
-      "ema50": 4318.31
+      "ema50": 4318.32
     },
     {
       "date": "2026-06-25",
@@ -100,22 +90,22 @@
     {
       "date": "2026-06-30",
       "close": 4381.2,
-      "ema50": 4323.52
+      "ema50": 4323.53
     },
     {
       "date": "2026-07-01",
       "close": 4434.4,
-      "ema50": 4327.87
+      "ema50": 4327.88
     },
     {
       "date": "2026-07-02",
       "close": 4434.0,
-      "ema50": 4332.03
+      "ema50": 4332.04
     },
     {
       "date": "2026-07-03",
       "close": 4428.9,
-      "ema50": 4335.83
+      "ema50": 4335.84
     },
     {
       "date": "2026-07-06",
@@ -175,12 +165,12 @@
     {
       "date": "2026-07-21",
       "close": 4581.7,
-      "ema50": 4383.78
+      "ema50": 4383.79
     },
     {
       "date": "2026-07-22",
       "close": 4574.8,
-      "ema50": 4391.27
+      "ema50": 4391.28
     },
     {
       "date": "2026-07-23",
@@ -225,7 +215,7 @@
     {
       "date": "2026-08-04",
       "close": 4635.0,
-      "ema50": 4459.5
+      "ema50": 4459.51
     },
     {
       "date": "2026-08-05",
@@ -330,7 +320,7 @@
     {
       "date": "2026-09-02",
       "close": 4780.0,
-      "ema50": 4716.16
+      "ema50": 4716.17
     },
     {
       "date": "2026-09-03",
@@ -435,7 +425,7 @@
     {
       "date": "2026-10-05",
       "close": 4680.0,
-      "ema50": 4747.53
+      "ema50": 4747.54
     },
     {
       "date": "2026-10-06",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 5274.2,
       "ema50": 4859.0
+    },
+    {
+      "date": "2026-12-01",
+      "close": 5410.0,
+      "ema50": 4880.61
+    },
+    {
+      "date": "2026-12-02",
+      "close": 5445.0,
+      "ema50": 4902.74
     }
   ],
   "flags": {
@@ -635,19 +635,19 @@
       "ema50_above_ema200": true,
       "rsi_above_50": true,
       "macd_bullish": true,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 5,274.20 vs EMA20 4,910.48",
-      "ema20_above_ema50": "EMA20 4,910.48 vs EMA50 4,859.00",
-      "ema50_above_ema200": "EMA50 4,859.00 vs EMA200 4,645.35",
-      "rsi_above_50": "RSI(14) 69.22 vs 50",
-      "macd_bullish": "MACD 44.30 vs signal 8.84",
-      "adx_trending_up": "ADX(14) 17.96 vs 20, +DI 35.35 vs -DI 19.44",
-      "price_above_vwap20": "Close 5,274.20 vs 20d VWAP 4,961.24",
-      "price_above_bb_mid": "Close 5,274.20 vs BB mid 4,911.78"
+      "price_above_ema20": "Close 5,445.00 vs EMA20 5,004.43",
+      "ema20_above_ema50": "EMA20 5,004.43 vs EMA50 4,902.74",
+      "ema50_above_ema200": "EMA50 4,902.74 vs EMA200 4,661.33",
+      "rsi_above_50": "RSI(14) 73.84 vs 50",
+      "macd_bullish": "MACD 106.96 vs signal 39.59",
+      "adx_trending_up": "ADX(14) 20.87 vs 20, +DI 39.32 vs -DI 16.58",
+      "price_above_vwap20": "Close 5,445.00 vs 20d VWAP 5,037.56",
+      "price_above_bb_mid": "Close 5,445.00 vs BB mid 4,963.86"
     },
     "flags_on": [
       "price_above_ema20",
@@ -655,15 +655,16 @@
       "ema50_above_ema200",
       "rsi_above_50",
       "macd_bullish",
+      "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 8,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:44:40.522081+00:00"
+  "updated_at": "2026-12-02T08:17:53.629716+00:00"
 }

@@ -3,44 +3,34 @@
   "name": "Steel Authority of India",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 162.26,
-    "prev_close": 163.95,
-    "change_pct": -1.0308020738029875,
-    "ema20": 166.54299011124857,
-    "ema50": 170.23426426043085,
-    "ema200": 168.53536247807406,
-    "rsi14": 41.49298318138342,
-    "macd": -2.520374014986288,
-    "macd_signal": -1.9010950273741916,
-    "atr14": 5.341873468753882,
-    "adx14": 20.651270039977074,
-    "adx_pos": 14.4545685599992,
-    "adx_neg": 23.65312641718979,
-    "bb_high": 178.142178703817,
-    "bb_low": 157.88082129618303,
-    "bb_mid": 168.0115,
-    "vwap20": 168.75415640238162,
+    "date": "2026-12-02",
+    "close": 161.55,
+    "prev_close": 160.55,
+    "change_pct": 0.622858922454064,
+    "ema20": 165.5510644674846,
+    "ema50": 169.52881290403974,
+    "ema200": 168.29247520971336,
+    "rsi14": 41.26168384735082,
+    "macd": -2.705029729720195,
+    "macd_signal": -2.1874349406123956,
+    "atr14": 5.030237837797054,
+    "adx14": 21.749060009810268,
+    "adx_pos": 13.235514975600468,
+    "adx_neg": 24.125009953300637,
+    "bb_high": 178.40572554438197,
+    "bb_low": 156.54727445561807,
+    "bb_mid": 167.47650000000002,
+    "vwap20": 168.72947134911664,
     "high_52w": 209.7,
     "low_52w": 124.0,
-    "volume": 7965307.0,
-    "avg_volume20": 14718795.9
+    "volume": 4713512.0,
+    "avg_volume20": 14042400.95
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 185.99,
-      "ema50": 184.11
-    },
-    {
-      "date": "2026-06-10",
-      "close": 181.72,
-      "ema50": 184.02
-    },
-    {
       "date": "2026-06-11",
       "close": 181.36,
-      "ema50": 183.92
+      "ema50": 183.91
     },
     {
       "date": "2026-06-12",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 162.26,
       "ema50": 170.23
+    },
+    {
+      "date": "2026-12-01",
+      "close": 160.55,
+      "ema50": 169.85
+    },
+    {
+      "date": "2026-12-02",
+      "close": 161.55,
+      "ema50": 169.53
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 162.26 vs EMA20 166.54",
-      "ema20_above_ema50": "EMA20 166.54 vs EMA50 170.23",
-      "ema50_above_ema200": "EMA50 170.23 vs EMA200 168.54",
-      "rsi_above_50": "RSI(14) 41.49 vs 50",
-      "macd_bullish": "MACD -2.52 vs signal -1.90",
-      "adx_trending_up": "ADX(14) 20.65 vs 20, +DI 14.45 vs -DI 23.65",
-      "price_above_vwap20": "Close 162.26 vs 20d VWAP 168.75",
-      "price_above_bb_mid": "Close 162.26 vs BB mid 168.01"
+      "price_above_ema20": "Close 161.55 vs EMA20 165.55",
+      "ema20_above_ema50": "EMA20 165.55 vs EMA50 169.53",
+      "ema50_above_ema200": "EMA50 169.53 vs EMA200 168.29",
+      "rsi_above_50": "RSI(14) 41.26 vs 50",
+      "macd_bullish": "MACD -2.71 vs signal -2.19",
+      "adx_trending_up": "ADX(14) 21.75 vs 20, +DI 13.24 vs -DI 24.13",
+      "price_above_vwap20": "Close 161.55 vs 20d VWAP 168.73",
+      "price_above_bb_mid": "Close 161.55 vs BB mid 167.48"
     },
     "flags_on": [
       "ema50_above_ema200"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:15:49.738283+00:00"
+  "updated_at": "2026-12-02T08:47:12.693456+00:00"
 }

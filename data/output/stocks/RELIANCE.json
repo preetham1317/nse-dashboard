@@ -3,40 +3,30 @@
   "name": "Reliance Industries",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 1383.4,
-    "prev_close": 1382.6,
-    "change_pct": 0.05786199913208317,
-    "ema20": 1338.2772512221334,
-    "ema50": 1295.3325265677236,
-    "ema200": 1317.6576759121194,
-    "rsi14": 67.55352920124768,
-    "macd": 37.88499130164928,
-    "macd_signal": 36.69437487779393,
-    "atr14": 29.337173292724952,
-    "adx14": 38.34605447391908,
-    "adx_pos": 22.676919148712834,
-    "adx_neg": 8.559231477818523,
-    "bb_high": 1403.6735389139485,
-    "bb_low": 1289.3764610860517,
-    "bb_mid": 1346.525,
-    "vwap20": 1326.7239937058387,
+    "date": "2026-12-02",
+    "close": 1342.6,
+    "prev_close": 1369.1,
+    "change_pct": -1.9355781170111754,
+    "ema20": 1341.34487004805,
+    "ema50": 1299.9655387329237,
+    "ema200": 1318.3037062317092,
+    "rsi14": 54.27644671838171,
+    "macd": 31.392162915207564,
+    "macd_signal": 35.46804711367002,
+    "atr14": 28.649399420781123,
+    "adx14": 36.48568994779962,
+    "adx_pos": 20.022459729904142,
+    "adx_neg": 15.603225907937436,
+    "bb_high": 1402.03323824422,
+    "bb_low": 1301.3967617557798,
+    "bb_mid": 1351.715,
+    "vwap20": 1350.1298538883016,
     "high_52w": 1611.8,
     "low_52w": 1152.2,
-    "volume": 13388167.0,
-    "avg_volume20": 20518709.85
+    "volume": 10236156.0,
+    "avg_volume20": 15538044.0
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 1269.2,
-      "ema50": 1356.8
-    },
-    {
-      "date": "2026-06-10",
-      "close": 1258.8,
-      "ema50": 1352.96
-    },
     {
       "date": "2026-06-11",
       "close": 1263.0,
@@ -65,7 +55,7 @@
     {
       "date": "2026-06-18",
       "close": 1328.1,
-      "ema50": 1343.86
+      "ema50": 1343.85
     },
     {
       "date": "2026-06-19",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 1383.4,
       "ema50": 1295.33
+    },
+    {
+      "date": "2026-12-01",
+      "close": 1369.1,
+      "ema50": 1298.23
+    },
+    {
+      "date": "2026-12-02",
+      "close": 1342.6,
+      "ema50": 1299.97
     }
   ],
   "flags": {
@@ -634,36 +634,33 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,383.40 vs EMA20 1,338.28",
-      "ema20_above_ema50": "EMA20 1,338.28 vs EMA50 1,295.33",
-      "ema50_above_ema200": "EMA50 1,295.33 vs EMA200 1,317.66",
-      "rsi_above_50": "RSI(14) 67.55 vs 50",
-      "macd_bullish": "MACD 37.88 vs signal 36.69",
-      "adx_trending_up": "ADX(14) 38.35 vs 20, +DI 22.68 vs -DI 8.56",
-      "price_above_vwap20": "Close 1,383.40 vs 20d VWAP 1,326.72",
-      "price_above_bb_mid": "Close 1,383.40 vs BB mid 1,346.53"
+      "price_above_ema20": "Close 1,342.60 vs EMA20 1,341.34",
+      "ema20_above_ema50": "EMA20 1,341.34 vs EMA50 1,299.97",
+      "ema50_above_ema200": "EMA50 1,299.97 vs EMA200 1,318.30",
+      "rsi_above_50": "RSI(14) 54.28 vs 50",
+      "macd_bullish": "MACD 31.39 vs signal 35.47",
+      "adx_trending_up": "ADX(14) 36.49 vs 20, +DI 20.02 vs -DI 15.60",
+      "price_above_vwap20": "Close 1,342.60 vs 20d VWAP 1,350.13",
+      "price_above_bb_mid": "Close 1,342.60 vs BB mid 1,351.71"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 7,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:14:42.534392+00:00"
+  "updated_at": "2026-12-02T08:46:16.453628+00:00"
 }

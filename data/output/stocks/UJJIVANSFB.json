@@ -3,44 +3,34 @@
   "name": "Ujjivan Small Finance Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 56.29,
-    "prev_close": 57.37,
-    "change_pct": -1.8825169949450902,
-    "ema20": 59.27901373216592,
-    "ema50": 60.857649354774566,
-    "ema200": 60.28124226703837,
-    "rsi14": 38.51807218232235,
-    "macd": -0.7053974153414799,
-    "macd_signal": -0.4829520815110626,
-    "atr14": 2.259415822327089,
-    "adx14": 16.368519004598404,
-    "adx_pos": 17.218434541166328,
-    "adx_neg": 24.225402503724368,
-    "bb_high": 62.91898336530712,
-    "bb_low": 55.630016634692886,
-    "bb_mid": 59.2745,
-    "vwap20": 59.311686707245244,
+    "date": "2026-12-02",
+    "close": 56.5,
+    "prev_close": 56.3,
+    "change_pct": 0.355239786856133,
+    "ema20": 58.757650696852565,
+    "ema50": 60.51505544349387,
+    "ema200": 60.360678265855796,
+    "rsi14": 39.45183753924937,
+    "macd": -0.9542403843718787,
+    "macd_signal": -0.6374352007074496,
+    "atr14": 2.0940881324865694,
+    "adx14": 16.97185482576115,
+    "adx_pos": 16.018635055086094,
+    "adx_neg": 24.40607022323798,
+    "bb_high": 62.92951334468543,
+    "bb_low": 55.60448665531456,
+    "bb_mid": 59.266999999999996,
+    "vwap20": 59.40264649893079,
     "high_52w": 73.94,
     "low_52w": 49.24,
-    "volume": 15431669.0,
-    "avg_volume20": 15592414.1
+    "volume": 9039856.0,
+    "avg_volume20": 15355777.6
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 53.95,
-      "ema50": 55.87
-    },
-    {
-      "date": "2026-06-10",
-      "close": 52.94,
-      "ema50": 55.75
-    },
-    {
       "date": "2026-06-11",
       "close": 53.26,
-      "ema50": 55.65
+      "ema50": 55.66
     },
     {
       "date": "2026-06-12",
@@ -70,12 +60,12 @@
     {
       "date": "2026-06-19",
       "close": 57.27,
-      "ema50": 55.94
+      "ema50": 55.95
     },
     {
       "date": "2026-06-22",
       "close": 56.7,
-      "ema50": 55.97
+      "ema50": 55.98
     },
     {
       "date": "2026-06-23",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 56.29,
       "ema50": 60.86
+    },
+    {
+      "date": "2026-12-01",
+      "close": 56.3,
+      "ema50": 60.68
+    },
+    {
+      "date": "2026-12-02",
+      "close": 56.5,
+      "ema50": 60.52
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 56.29 vs EMA20 59.28",
-      "ema20_above_ema50": "EMA20 59.28 vs EMA50 60.86",
-      "ema50_above_ema200": "EMA50 60.86 vs EMA200 60.28",
-      "rsi_above_50": "RSI(14) 38.52 vs 50",
-      "macd_bullish": "MACD -0.71 vs signal -0.48",
-      "adx_trending_up": "ADX(14) 16.37 vs 20, +DI 17.22 vs -DI 24.23",
-      "price_above_vwap20": "Close 56.29 vs 20d VWAP 59.31",
-      "price_above_bb_mid": "Close 56.29 vs BB mid 59.27"
+      "price_above_ema20": "Close 56.50 vs EMA20 58.76",
+      "ema20_above_ema50": "EMA20 58.76 vs EMA50 60.52",
+      "ema50_above_ema200": "EMA50 60.52 vs EMA200 60.36",
+      "rsi_above_50": "RSI(14) 39.45 vs 50",
+      "macd_bullish": "MACD -0.95 vs signal -0.64",
+      "adx_trending_up": "ADX(14) 16.97 vs 20, +DI 16.02 vs -DI 24.41",
+      "price_above_vwap20": "Close 56.50 vs 20d VWAP 59.40",
+      "price_above_bb_mid": "Close 56.50 vs BB mid 59.27"
     },
     "flags_on": [
       "ema50_above_ema200"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:25:09.681307+00:00"
+  "updated_at": "2026-12-02T08:56:05.603476+00:00"
 }

@@ -3,40 +3,30 @@
   "name": "LIC Housing Finance",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 592.95,
-    "prev_close": 594.65,
-    "change_pct": -0.2858824518624286,
-    "ema20": 578.7995126495115,
-    "ema50": 556.6087443202698,
-    "ema200": 543.2117283616092,
-    "rsi14": 60.66234564032847,
-    "macd": 19.240759697587464,
-    "macd_signal": 18.992285690186215,
-    "atr14": 18.021568587936162,
-    "adx14": 37.105271908584704,
-    "adx_pos": 29.563775917347296,
-    "adx_neg": 11.891610855758575,
-    "bb_high": 649.9754621222835,
-    "bb_low": 495.5245378777165,
-    "bb_mid": 572.75,
-    "vwap20": 580.576897717687,
+    "date": "2026-12-02",
+    "close": 602.95,
+    "prev_close": 610.65,
+    "change_pct": -1.260951445181353,
+    "ema20": 583.8440455022077,
+    "ema50": 560.4621944178341,
+    "ema200": 544.3710384984082,
+    "rsi14": 62.14716294878216,
+    "macd": 18.662667998723578,
+    "macd_signal": 18.989179820243304,
+    "atr14": 18.428036180389174,
+    "adx14": 38.41169251210794,
+    "adx_pos": 27.520392063294008,
+    "adx_neg": 10.027319541675627,
+    "bb_high": 645.5400504547287,
+    "bb_low": 521.2949495452712,
+    "bb_mid": 583.4174999999999,
+    "vwap20": 589.9030883612298,
     "high_52w": 625.8,
     "low_52w": 458.9,
-    "volume": 5238335.0,
-    "avg_volume20": 3302928.5
+    "volume": 2044215.0,
+    "avg_volume20": 3292453.8
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 552.75,
-      "ema50": 542.58
-    },
-    {
-      "date": "2026-06-10",
-      "close": 541.0,
-      "ema50": 542.52
-    },
     {
       "date": "2026-06-11",
       "close": 535.9,
@@ -50,12 +40,12 @@
     {
       "date": "2026-06-15",
       "close": 553.85,
-      "ema50": 543.37
+      "ema50": 543.36
     },
     {
       "date": "2026-06-16",
       "close": 552.8,
-      "ema50": 543.74
+      "ema50": 543.73
     },
     {
       "date": "2026-06-17",
@@ -480,7 +470,7 @@
     {
       "date": "2026-10-16",
       "close": 521.0,
-      "ema50": 538.63
+      "ema50": 538.62
     },
     {
       "date": "2026-10-19",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 592.95,
       "ema50": 556.61
+    },
+    {
+      "date": "2026-12-01",
+      "close": 610.65,
+      "ema50": 558.73
+    },
+    {
+      "date": "2026-12-02",
+      "close": 602.95,
+      "ema50": 560.46
     }
   ],
   "flags": {
@@ -634,37 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 592.95 vs EMA20 578.80",
-      "ema20_above_ema50": "EMA20 578.80 vs EMA50 556.61",
-      "ema50_above_ema200": "EMA50 556.61 vs EMA200 543.21",
-      "rsi_above_50": "RSI(14) 60.66 vs 50",
-      "macd_bullish": "MACD 19.24 vs signal 18.99",
-      "adx_trending_up": "ADX(14) 37.11 vs 20, +DI 29.56 vs -DI 11.89",
-      "price_above_vwap20": "Close 592.95 vs 20d VWAP 580.58",
-      "price_above_bb_mid": "Close 592.95 vs BB mid 572.75"
+      "price_above_ema20": "Close 602.95 vs EMA20 583.84",
+      "ema20_above_ema50": "EMA20 583.84 vs EMA50 560.46",
+      "ema50_above_ema200": "EMA50 560.46 vs EMA200 544.37",
+      "rsi_above_50": "RSI(14) 62.15 vs 50",
+      "macd_bullish": "MACD 18.66 vs signal 18.99",
+      "adx_trending_up": "ADX(14) 38.41 vs 20, +DI 27.52 vs -DI 10.03",
+      "price_above_vwap20": "Close 602.95 vs 20d VWAP 589.90",
+      "price_above_bb_mid": "Close 602.95 vs BB mid 583.42"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:58:05.944756+00:00"
+  "updated_at": "2026-12-02T08:30:55.509126+00:00"
 }

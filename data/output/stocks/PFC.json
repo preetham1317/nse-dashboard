@@ -3,44 +3,34 @@
   "name": "Power Finance Corporation",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 339.35,
-    "prev_close": 327.8,
-    "change_pct": 3.5234899328859095,
-    "ema20": 330.7592401655217,
-    "ema50": 336.5141116614526,
-    "ema200": 372.5902141667916,
-    "rsi14": 56.25429138739895,
-    "macd": 0.522027427646151,
-    "macd_signal": -0.23591582214184498,
-    "atr14": 8.445088096030842,
-    "adx14": 14.21666694804326,
-    "adx_pos": 22.467920566853284,
-    "adx_neg": 19.128674533745677,
-    "bb_high": 343.95895717531425,
-    "bb_low": 316.93604282468584,
-    "bb_mid": 330.44750000000005,
-    "vwap20": 329.7134532076294,
+    "date": "2026-12-02",
+    "close": 321.75,
+    "prev_close": 330.5,
+    "change_pct": -2.64750378214826,
+    "ema20": 329.87887913776257,
+    "ema50": 335.70851699635705,
+    "ema200": 371.5631456611029,
+    "rsi14": 44.155685638459815,
+    "macd": -0.3837850569049124,
+    "macd_signal": -0.16244436242912408,
+    "atr14": 8.586581062408666,
+    "adx14": 13.617394975713268,
+    "adx_pos": 19.053616648330593,
+    "adx_neg": 24.041324216803268,
+    "bb_high": 342.882836709035,
+    "bb_low": 319.587163290965,
+    "bb_mid": 331.235,
+    "vwap20": 330.5379583963403,
     "high_52w": 486.5,
     "low_52w": 310.3,
-    "volume": 8962817.0,
-    "avg_volume20": 7518972.2
+    "volume": 7516465.0,
+    "avg_volume20": 7529594.0
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 435.6,
-      "ema50": 432.22
-    },
-    {
-      "date": "2026-06-10",
-      "close": 431.3,
-      "ema50": 432.19
-    },
-    {
       "date": "2026-06-11",
       "close": 413.55,
-      "ema50": 431.46
+      "ema50": 431.45
     },
     {
       "date": "2026-06-12",
@@ -260,7 +250,7 @@
     {
       "date": "2026-08-13",
       "close": 378.95,
-      "ema50": 415.06
+      "ema50": 415.05
     },
     {
       "date": "2026-08-14",
@@ -626,42 +616,46 @@
       "date": "2026-11-30",
       "close": 339.35,
       "ema50": 336.51
+    },
+    {
+      "date": "2026-12-01",
+      "close": 330.5,
+      "ema50": 336.28
+    },
+    {
+      "date": "2026-12-02",
+      "close": 321.75,
+      "ema50": 335.71
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
-      "macd_bullish": true,
+      "rsi_above_50": false,
+      "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 339.35 vs EMA20 330.76",
-      "ema20_above_ema50": "EMA20 330.76 vs EMA50 336.51",
-      "ema50_above_ema200": "EMA50 336.51 vs EMA200 372.59",
-      "rsi_above_50": "RSI(14) 56.25 vs 50",
-      "macd_bullish": "MACD 0.52 vs signal -0.24",
-      "adx_trending_up": "ADX(14) 14.22 vs 20, +DI 22.47 vs -DI 19.13",
-      "price_above_vwap20": "Close 339.35 vs 20d VWAP 329.71",
-      "price_above_bb_mid": "Close 339.35 vs BB mid 330.45"
+      "price_above_ema20": "Close 321.75 vs EMA20 329.88",
+      "ema20_above_ema50": "EMA20 329.88 vs EMA50 335.71",
+      "ema50_above_ema200": "EMA50 335.71 vs EMA200 371.56",
+      "rsi_above_50": "RSI(14) 44.16 vs 50",
+      "macd_bullish": "MACD -0.38 vs signal -0.16",
+      "adx_trending_up": "ADX(14) 13.62 vs 20, +DI 19.05 vs -DI 24.04",
+      "price_above_vwap20": "Close 321.75 vs 20d VWAP 330.54",
+      "price_above_bb_mid": "Close 321.75 vs BB mid 331.24"
     },
-    "flags_on": [
-      "price_above_ema20",
-      "rsi_above_50",
-      "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
-    ],
-    "flag_count": 5,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:09:50.098660+00:00"
+  "updated_at": "2026-12-02T08:41:34.531866+00:00"
 }

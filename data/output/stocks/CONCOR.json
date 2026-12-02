@@ -3,40 +3,30 @@
   "name": "Container Corporation of India",
   "sector": "Logistics",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 423.3,
-    "prev_close": 420.7,
-    "change_pct": 0.6180175897314055,
-    "ema20": 432.76122411649925,
-    "ema50": 444.7163096455755,
-    "ema200": 476.9267454443826,
-    "rsi14": 40.020392332247425,
-    "macd": -4.459539883769651,
-    "macd_signal": -3.161136128334931,
-    "atr14": 10.67581300109963,
-    "adx14": 19.817634662876568,
-    "adx_pos": 15.168917800787,
-    "adx_neg": 20.80333411415214,
-    "bb_high": 455.4111773812617,
-    "bb_low": 413.73382261873815,
-    "bb_mid": 434.57249999999993,
-    "vwap20": 431.64788272065164,
+    "date": "2026-12-02",
+    "close": 417.25,
+    "prev_close": 426.0,
+    "change_pct": -2.0539906103286385,
+    "ema20": 430.7013648663404,
+    "ema50": 442.9339851790093,
+    "ema200": 475.5992024926089,
+    "rsi14": 37.00171050001233,
+    "macd": -5.126207143563306,
+    "macd_signal": -3.7636539975325003,
+    "atr14": 10.500318353003143,
+    "adx14": 19.037730894813375,
+    "adx_pos": 15.603486849043083,
+    "adx_neg": 23.441287968947716,
+    "bb_high": 455.01140305668935,
+    "bb_low": 414.75859694331075,
+    "bb_mid": 434.88500000000005,
+    "vwap20": 433.488948785886,
     "high_52w": 543.7,
     "low_52w": 404.25,
-    "volume": 1068496.0,
-    "avg_volume20": 1237237.15
+    "volume": 658703.0,
+    "avg_volume20": 1033380.5
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 452.95,
-      "ema50": 486.47
-    },
-    {
-      "date": "2026-06-10",
-      "close": 445.5,
-      "ema50": 484.87
-    },
     {
       "date": "2026-06-11",
       "close": 440.25,
@@ -45,22 +35,22 @@
     {
       "date": "2026-06-12",
       "close": 450.2,
-      "ema50": 481.83
+      "ema50": 481.82
     },
     {
       "date": "2026-06-15",
       "close": 459.35,
-      "ema50": 480.95
+      "ema50": 480.94
     },
     {
       "date": "2026-06-16",
       "close": 463.35,
-      "ema50": 480.26
+      "ema50": 480.25
     },
     {
       "date": "2026-06-17",
       "close": 467.0,
-      "ema50": 479.74
+      "ema50": 479.73
     },
     {
       "date": "2026-06-18",
@@ -155,12 +145,12 @@
     {
       "date": "2026-07-15",
       "close": 492.9,
-      "ema50": 476.77
+      "ema50": 476.76
     },
     {
       "date": "2026-07-16",
       "close": 490.3,
-      "ema50": 477.3
+      "ema50": 477.29
     },
     {
       "date": "2026-07-17",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 423.3,
       "ema50": 444.72
+    },
+    {
+      "date": "2026-12-01",
+      "close": 426.0,
+      "ema50": 443.98
+    },
+    {
+      "date": "2026-12-02",
+      "close": 417.25,
+      "ema50": 442.93
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 423.30 vs EMA20 432.76",
-      "ema20_above_ema50": "EMA20 432.76 vs EMA50 444.72",
-      "ema50_above_ema200": "EMA50 444.72 vs EMA200 476.93",
-      "rsi_above_50": "RSI(14) 40.02 vs 50",
-      "macd_bullish": "MACD -4.46 vs signal -3.16",
-      "adx_trending_up": "ADX(14) 19.82 vs 20, +DI 15.17 vs -DI 20.80",
-      "price_above_vwap20": "Close 423.30 vs 20d VWAP 431.65",
-      "price_above_bb_mid": "Close 423.30 vs BB mid 434.57"
+      "price_above_ema20": "Close 417.25 vs EMA20 430.70",
+      "ema20_above_ema50": "EMA20 430.70 vs EMA50 442.93",
+      "ema50_above_ema200": "EMA50 442.93 vs EMA200 475.60",
+      "rsi_above_50": "RSI(14) 37.00 vs 50",
+      "macd_bullish": "MACD -5.13 vs signal -3.76",
+      "adx_trending_up": "ADX(14) 19.04 vs 20, +DI 15.60 vs -DI 23.44",
+      "price_above_vwap20": "Close 417.25 vs 20d VWAP 433.49",
+      "price_above_bb_mid": "Close 417.25 vs BB mid 434.89"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:37:12.617249+00:00"
+  "updated_at": "2026-12-02T08:10:02.406890+00:00"
 }

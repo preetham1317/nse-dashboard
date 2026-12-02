@@ -3,40 +3,30 @@
   "name": "Hindalco Industries",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 927.3,
-    "prev_close": 923.0,
-    "change_pct": 0.4658721560129962,
-    "ema20": 921.2191190967183,
-    "ema50": 933.6891119651215,
-    "ema200": 947.031780991134,
-    "rsi14": 51.2571041044767,
-    "macd": -2.8912365560177022,
-    "macd_signal": -2.2870902735175798,
-    "atr14": 25.69705612869382,
-    "adx14": 27.03387557150785,
-    "adx_pos": 21.863386796060823,
-    "adx_neg": 29.880148082391184,
-    "bb_high": 972.6968561039744,
-    "bb_low": 886.1831438960255,
-    "bb_mid": 929.4399999999999,
-    "vwap20": 926.3406117096807,
+    "date": "2026-12-02",
+    "close": 915.25,
+    "prev_close": 910.3,
+    "change_pct": 0.5437767768867456,
+    "ema20": 919.7097550882436,
+    "ema50": 932.084779715291,
+    "ema200": 946.5502252670493,
+    "rsi14": 48.07954939509061,
+    "macd": -3.428187258548519,
+    "macd_signal": -2.6990816658279373,
+    "atr14": 24.82042084568848,
+    "adx14": 25.296124337666896,
+    "adx_pos": 20.75487562378757,
+    "adx_neg": 26.941192731212766,
+    "bb_high": 972.7431488022704,
+    "bb_low": 885.9768511977296,
+    "bb_mid": 929.36,
+    "vwap20": 926.1264050918367,
     "high_52w": 1176.0,
-    "low_52w": 771.85,
-    "volume": 7974575.0,
-    "avg_volume20": 8300927.7
+    "low_52w": 787.2,
+    "volume": 5256322.0,
+    "avg_volume20": 8745982.3
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 1076.7,
-      "ema50": 1048.42
-    },
-    {
-      "date": "2026-06-10",
-      "close": 1039.3,
-      "ema50": 1048.06
-    },
     {
       "date": "2026-06-11",
       "close": 1024.3,
@@ -60,7 +50,7 @@
     {
       "date": "2026-06-17",
       "close": 1007.9,
-      "ema50": 1041.06
+      "ema50": 1041.07
     },
     {
       "date": "2026-06-18",
@@ -135,7 +125,7 @@
     {
       "date": "2026-07-09",
       "close": 963.45,
-      "ema50": 1009.41
+      "ema50": 1009.42
     },
     {
       "date": "2026-07-10",
@@ -145,12 +135,12 @@
     {
       "date": "2026-07-13",
       "close": 966.85,
-      "ema50": 1006.16
+      "ema50": 1006.17
     },
     {
       "date": "2026-07-14",
       "close": 974.3,
-      "ema50": 1004.91
+      "ema50": 1004.92
     },
     {
       "date": "2026-07-15",
@@ -165,7 +155,7 @@
     {
       "date": "2026-07-17",
       "close": 944.15,
-      "ema50": 999.03
+      "ema50": 999.04
     },
     {
       "date": "2026-07-20",
@@ -430,7 +420,7 @@
     {
       "date": "2026-10-01",
       "close": 941.85,
-      "ema50": 995.36
+      "ema50": 995.37
     },
     {
       "date": "2026-10-05",
@@ -626,40 +616,46 @@
       "date": "2026-11-30",
       "close": 927.3,
       "ema50": 933.69
+    },
+    {
+      "date": "2026-12-01",
+      "close": 910.3,
+      "ema50": 932.77
+    },
+    {
+      "date": "2026-12-02",
+      "close": 915.25,
+      "ema50": 932.08
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
+      "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 927.30 vs EMA20 921.22",
-      "ema20_above_ema50": "EMA20 921.22 vs EMA50 933.69",
-      "ema50_above_ema200": "EMA50 933.69 vs EMA200 947.03",
-      "rsi_above_50": "RSI(14) 51.26 vs 50",
-      "macd_bullish": "MACD -2.89 vs signal -2.29",
-      "adx_trending_up": "ADX(14) 27.03 vs 20, +DI 21.86 vs -DI 29.88",
-      "price_above_vwap20": "Close 927.30 vs 20d VWAP 926.34",
-      "price_above_bb_mid": "Close 927.30 vs BB mid 929.44"
+      "price_above_ema20": "Close 915.25 vs EMA20 919.71",
+      "ema20_above_ema50": "EMA20 919.71 vs EMA50 932.08",
+      "ema50_above_ema200": "EMA50 932.08 vs EMA200 946.55",
+      "rsi_above_50": "RSI(14) 48.08 vs 50",
+      "macd_bullish": "MACD -3.43 vs signal -2.70",
+      "adx_trending_up": "ADX(14) 25.30 vs 20, +DI 20.75 vs -DI 26.94",
+      "price_above_vwap20": "Close 915.25 vs 20d VWAP 926.13",
+      "price_above_bb_mid": "Close 915.25 vs BB mid 929.36"
     },
-    "flags_on": [
-      "price_above_ema20",
-      "rsi_above_50",
-      "price_above_vwap20"
-    ],
-    "flag_count": 3,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:46:32.245560+00:00"
+  "updated_at": "2026-12-02T08:19:34.960110+00:00"
 }

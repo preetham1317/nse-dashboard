@@ -3,40 +3,30 @@
   "name": "Power Grid Corporation",
   "sector": "Power",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 279.75,
-    "prev_close": 268.2,
-    "change_pct": 4.306487695749445,
-    "ema20": 264.02835469311583,
-    "ema50": 262.5621189714647,
-    "ema200": 273.8262333154689,
-    "rsi14": 68.26609943957303,
-    "macd": 3.560223808888452,
-    "macd_signal": 2.073755342101352,
-    "atr14": 6.793655120458678,
-    "adx14": 16.502180505434907,
-    "adx_pos": 32.92387404492036,
-    "adx_neg": 16.872745232276657,
-    "bb_high": 273.82699956509373,
-    "bb_low": 253.1330004349063,
-    "bb_mid": 263.48,
-    "vwap20": 263.8406767262388,
+    "date": "2026-12-02",
+    "close": 267.6,
+    "prev_close": 271.55,
+    "change_pct": -1.454612410237521,
+    "ema20": 265.0166350208953,
+    "ema50": 263.0983319364005,
+    "ema200": 273.79158262822324,
+    "rsi14": 53.787661440463395,
+    "macd": 3.446566689622955,
+    "macd_signal": 2.608003947916125,
+    "atr14": 7.108049568123779,
+    "adx14": 18.844525028443055,
+    "adx_pos": 30.165435338782558,
+    "adx_neg": 16.115723204446837,
+    "bb_high": 274.8180675321366,
+    "bb_low": 253.33193246786342,
+    "bb_mid": 264.075,
+    "vwap20": 265.174869502982,
     "high_52w": 324.95,
     "low_52w": 242.3,
-    "volume": 26933061.0,
-    "avg_volume20": 11162012.15
+    "volume": 6786549.0,
+    "avg_volume20": 11731730.4
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 285.7,
-      "ema50": 298.15
-    },
-    {
-      "date": "2026-06-10",
-      "close": 287.2,
-      "ema50": 297.72
-    },
     {
       "date": "2026-06-11",
       "close": 286.65,
@@ -75,7 +65,7 @@
     {
       "date": "2026-06-22",
       "close": 289.75,
-      "ema50": 294.94
+      "ema50": 294.95
     },
     {
       "date": "2026-06-23",
@@ -110,7 +100,7 @@
     {
       "date": "2026-07-02",
       "close": 288.2,
-      "ema50": 293.19
+      "ema50": 293.2
     },
     {
       "date": "2026-07-03",
@@ -165,7 +155,7 @@
     {
       "date": "2026-07-17",
       "close": 283.55,
-      "ema50": 289.71
+      "ema50": 289.72
     },
     {
       "date": "2026-07-20",
@@ -190,7 +180,7 @@
     {
       "date": "2026-07-24",
       "close": 288.2,
-      "ema50": 289.5
+      "ema50": 289.51
     },
     {
       "date": "2026-07-27",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 279.75,
       "ema50": 262.56
+    },
+    {
+      "date": "2026-12-01",
+      "close": 271.55,
+      "ema50": 262.91
+    },
+    {
+      "date": "2026-12-02",
+      "close": 267.6,
+      "ema50": 263.1
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 279.75 vs EMA20 264.03",
-      "ema20_above_ema50": "EMA20 264.03 vs EMA50 262.56",
-      "ema50_above_ema200": "EMA50 262.56 vs EMA200 273.83",
-      "rsi_above_50": "RSI(14) 68.27 vs 50",
-      "macd_bullish": "MACD 3.56 vs signal 2.07",
-      "adx_trending_up": "ADX(14) 16.50 vs 20, +DI 32.92 vs -DI 16.87",
-      "price_above_vwap20": "Close 279.75 vs 20d VWAP 263.84",
-      "price_above_bb_mid": "Close 279.75 vs BB mid 263.48"
+      "price_above_ema20": "Close 267.60 vs EMA20 265.02",
+      "ema20_above_ema50": "EMA20 265.02 vs EMA50 263.10",
+      "ema50_above_ema200": "EMA50 263.10 vs EMA200 273.79",
+      "rsi_above_50": "RSI(14) 53.79 vs 50",
+      "macd_bullish": "MACD 3.45 vs signal 2.61",
+      "adx_trending_up": "ADX(14) 18.84 vs 20, +DI 30.17 vs -DI 16.12",
+      "price_above_vwap20": "Close 267.60 vs 20d VWAP 265.17",
+      "price_above_bb_mid": "Close 267.60 vs BB mid 264.07"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-01T00:12:28.352263+00:00"
+  "updated_at": "2026-12-02T08:44:11.953087+00:00"
 }

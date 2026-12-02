@@ -3,44 +3,34 @@
   "name": "Kalyan Jewellers India",
   "sector": "Jewellery",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 660.65,
-    "prev_close": 659.5,
-    "change_pct": 0.1743745261561755,
-    "ema20": 630.7032361548299,
-    "ema50": 597.8356363015479,
-    "ema200": 526.1698233628134,
-    "rsi14": 59.772535939054904,
-    "macd": 25.1170844001698,
-    "macd_signal": 26.312151299591267,
-    "atr14": 28.769277017832206,
-    "adx14": 30.845900812061835,
-    "adx_pos": 31.310985690173442,
-    "adx_neg": 19.329988989821896,
-    "bb_high": 749.2752121434959,
-    "bb_low": 506.5147878565041,
-    "bb_mid": 627.895,
-    "vwap20": 653.8440639677322,
+    "date": "2026-12-02",
+    "close": 708.4,
+    "prev_close": 703.95,
+    "change_pct": 0.6321471695432817,
+    "ema20": 644.4144404804841,
+    "ema50": 606.1696225687189,
+    "ema200": 529.4644753628131,
+    "rsi14": 67.28901812386039,
+    "macd": 30.04765839113827,
+    "macd_signal": 27.307013026238266,
+    "atr14": 29.156162326678466,
+    "adx14": 31.674005908271642,
+    "adx_pos": 35.675109074369566,
+    "adx_neg": 16.44602054567261,
+    "bb_high": 746.4843886504835,
+    "bb_low": 549.1756113495165,
+    "bb_mid": 647.83,
+    "vwap20": 659.9116837559616,
     "high_52w": 729.35,
     "low_52w": 327.05,
-    "volume": 5585837.0,
-    "avg_volume20": 16607983.9
+    "volume": 11777678.0,
+    "avg_volume20": 17912246.7
   },
   "price_history": [
     {
-      "date": "2026-06-09",
-      "close": 355.05,
-      "ema50": 380.85
-    },
-    {
-      "date": "2026-06-10",
-      "close": 338.7,
-      "ema50": 379.2
-    },
-    {
       "date": "2026-06-11",
       "close": 330.8,
-      "ema50": 377.3
+      "ema50": 377.29
     },
     {
       "date": "2026-06-12",
@@ -75,7 +65,7 @@
     {
       "date": "2026-06-22",
       "close": 381.1,
-      "ema50": 377.31
+      "ema50": 377.3
     },
     {
       "date": "2026-06-23",
@@ -115,7 +105,7 @@
     {
       "date": "2026-07-03",
       "close": 382.05,
-      "ema50": 378.24
+      "ema50": 378.23
     },
     {
       "date": "2026-07-06",
@@ -150,7 +140,7 @@
     {
       "date": "2026-07-14",
       "close": 529.75,
-      "ema50": 394.17
+      "ema50": 394.16
     },
     {
       "date": "2026-07-15",
@@ -250,7 +240,7 @@
     {
       "date": "2026-08-11",
       "close": 602.2,
-      "ema50": 503.54
+      "ema50": 503.53
     },
     {
       "date": "2026-08-12",
@@ -626,6 +616,16 @@
       "date": "2026-11-30",
       "close": 660.65,
       "ema50": 597.84
+    },
+    {
+      "date": "2026-12-01",
+      "close": 703.95,
+      "ema50": 602.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 708.4,
+      "ema50": 606.17
     }
   ],
   "flags": {
@@ -634,36 +634,37 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 660.65 vs EMA20 630.70",
-      "ema20_above_ema50": "EMA20 630.70 vs EMA50 597.84",
-      "ema50_above_ema200": "EMA50 597.84 vs EMA200 526.17",
-      "rsi_above_50": "RSI(14) 59.77 vs 50",
-      "macd_bullish": "MACD 25.12 vs signal 26.31",
-      "adx_trending_up": "ADX(14) 30.85 vs 20, +DI 31.31 vs -DI 19.33",
-      "price_above_vwap20": "Close 660.65 vs 20d VWAP 653.84",
-      "price_above_bb_mid": "Close 660.65 vs BB mid 627.89"
+      "price_above_ema20": "Close 708.40 vs EMA20 644.41",
+      "ema20_above_ema50": "EMA20 644.41 vs EMA50 606.17",
+      "ema50_above_ema200": "EMA50 606.17 vs EMA200 529.46",
+      "rsi_above_50": "RSI(14) 67.29 vs 50",
+      "macd_bullish": "MACD 30.05 vs signal 27.31",
+      "adx_trending_up": "ADX(14) 31.67 vs 20, +DI 35.68 vs -DI 16.45",
+      "price_above_vwap20": "Close 708.40 vs 20d VWAP 659.91",
+      "price_above_bb_mid": "Close 708.40 vs BB mid 647.83"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
+      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 8,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:55:29.369993+00:00"
+  "updated_at": "2026-12-02T08:28:27.358603+00:00"
 }
