@@ -3,35 +3,30 @@
   "name": "ITC Ltd",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 302.8,
-    "prev_close": 308.25,
-    "change_pct": -1.7680454176804503,
-    "ema20": 294.87790618546467,
-    "ema50": 283.0192750659156,
-    "ema200": 296.61802024128906,
-    "rsi14": 62.81578616441628,
-    "macd": 9.767613915603306,
-    "macd_signal": 9.290218114627862,
-    "atr14": 6.362146100646591,
-    "adx14": 33.8654981373385,
-    "adx_pos": 30.958595160506874,
-    "adx_neg": 17.46989479602154,
-    "bb_high": 316.0136135185883,
-    "bb_low": 272.68138648141166,
-    "bb_mid": 294.34749999999997,
-    "vwap20": 293.9529012602796,
+    "date": "2026-12-03",
+    "close": 299.0,
+    "prev_close": 303.5,
+    "change_pct": -1.4827018121911038,
+    "ema20": 295.3308040090714,
+    "ema50": 283.67235969955937,
+    "ema200": 296.7906905633819,
+    "rsi14": 58.101815202670444,
+    "macd": 8.93220958919892,
+    "macd_signal": 9.22755088223288,
+    "atr14": 6.392400971034725,
+    "adx14": 32.59877220286063,
+    "adx_pos": 28.61120775378796,
+    "adx_neg": 20.4312872719621,
+    "bb_high": 316.0969714596917,
+    "bb_low": 274.5680285403084,
+    "bb_mid": 295.33250000000004,
+    "vwap20": 295.91013173490103,
     "high_52w": 409.5,
     "low_52w": 252.8,
-    "volume": 9188006.0,
-    "avg_volume20": 21812609.2
+    "volume": 18358231.0,
+    "avg_volume20": 20770026.1
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 282.4,
-      "ema50": 299.31
-    },
     {
       "date": "2026-06-12",
       "close": 285.1,
@@ -45,7 +40,7 @@
     {
       "date": "2026-06-16",
       "close": 291.65,
-      "ema50": 298.06
+      "ema50": 298.07
     },
     {
       "date": "2026-06-17",
@@ -80,7 +75,7 @@
     {
       "date": "2026-06-25",
       "close": 290.0,
-      "ema50": 296.29
+      "ema50": 296.3
     },
     {
       "date": "2026-06-29",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-08",
       "close": 280.65,
-      "ema50": 294.02
+      "ema50": 294.03
     },
     {
       "date": "2026-07-09",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 302.8,
-      "ema50": 283.02
+      "close": 303.5,
+      "ema50": 283.05
+    },
+    {
+      "date": "2026-12-03",
+      "close": 299.0,
+      "ema50": 283.67
     }
   ],
   "flags": {
@@ -634,36 +634,35 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 302.80 vs EMA20 294.88",
-      "ema20_above_ema50": "EMA20 294.88 vs EMA50 283.02",
-      "ema50_above_ema200": "EMA50 283.02 vs EMA200 296.62",
-      "rsi_above_50": "RSI(14) 62.82 vs 50",
-      "macd_bullish": "MACD 9.77 vs signal 9.29",
-      "adx_trending_up": "ADX(14) 33.87 vs 20, +DI 30.96 vs -DI 17.47",
-      "price_above_vwap20": "Close 302.80 vs 20d VWAP 293.95",
-      "price_above_bb_mid": "Close 302.80 vs BB mid 294.35"
+      "price_above_ema20": "Close 299.00 vs EMA20 295.33",
+      "ema20_above_ema50": "EMA20 295.33 vs EMA50 283.67",
+      "ema50_above_ema200": "EMA50 283.67 vs EMA200 296.79",
+      "rsi_above_50": "RSI(14) 58.10 vs 50",
+      "macd_bullish": "MACD 8.93 vs signal 9.23",
+      "adx_trending_up": "ADX(14) 32.60 vs 20, +DI 28.61 vs -DI 20.43",
+      "price_above_vwap20": "Close 299.00 vs 20d VWAP 295.91",
+      "price_above_bb_mid": "Close 299.00 vs BB mid 295.33"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:25:34.233266+00:00"
+  "updated_at": "2026-12-03T13:03:23.662392+00:00"
 }

@@ -3,45 +3,30 @@
   "name": "Indian Oil Corporation",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-11-30",
-    "close": 142.91,
-    "prev_close": 144.21,
-    "change_pct": -0.901463144026081,
-    "ema20": 143.19600584158977,
-    "ema50": 139.61486595110415,
-    "ema200": 142.12536456930235,
-    "rsi14": 51.82934635074871,
-    "macd": 2.592094054066081,
-    "macd_signal": 3.2075462470720204,
-    "atr14": 3.312603985246065,
-    "adx14": 32.26230193579055,
-    "adx_pos": 27.17616253232681,
-    "adx_neg": 15.814837121676595,
-    "bb_high": 151.37405835656136,
-    "bb_low": 137.88794164343864,
-    "bb_mid": 144.631,
-    "vwap20": 144.17231197457502,
+    "date": "2026-12-03",
+    "close": 141.96,
+    "prev_close": 141.14,
+    "change_pct": 0.5809834207170339,
+    "ema20": 142.93184581227345,
+    "ema50": 139.9081977755678,
+    "ema200": 142.13964400079283,
+    "rsi14": 49.97040689335345,
+    "macd": 1.5720816092287464,
+    "macd_signal": 2.5524483876618724,
+    "atr14": 3.185794808913628,
+    "adx14": 29.658474089808525,
+    "adx_pos": 25.099396453890726,
+    "adx_neg": 18.995708035316756,
+    "bb_high": 149.6311417584535,
+    "bb_low": 140.77085824154648,
+    "bb_mid": 145.201,
+    "vwap20": 145.558890571925,
     "high_52w": 188.96,
     "low_52w": 124.92,
-    "volume": 13060182.0,
-    "avg_volume20": 13818530.35
+    "volume": 6911441.0,
+    "avg_volume20": 12669893.9
   },
   "price_history": [
-    {
-      "date": "2026-06-09",
-      "close": 138.13,
-      "ema50": 143.49
-    },
-    {
-      "date": "2026-06-10",
-      "close": 136.88,
-      "ema50": 143.23
-    },
-    {
-      "date": "2026-06-11",
-      "close": 134.24,
-      "ema50": 142.87
-    },
     {
       "date": "2026-06-12",
       "close": 140.94,
@@ -85,7 +70,7 @@
     {
       "date": "2026-06-24",
       "close": 146.3,
-      "ema50": 143.34
+      "ema50": 143.35
     },
     {
       "date": "2026-06-25",
@@ -626,6 +611,21 @@
       "date": "2026-11-30",
       "close": 142.91,
       "ema50": 139.61
+    },
+    {
+      "date": "2026-12-01",
+      "close": 143.59,
+      "ema50": 139.77
+    },
+    {
+      "date": "2026-12-02",
+      "close": 141.14,
+      "ema50": 139.82
+    },
+    {
+      "date": "2026-12-03",
+      "close": 141.96,
+      "ema50": 139.91
     }
   ],
   "flags": {
@@ -633,33 +633,32 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 142.91 vs EMA20 143.20",
-      "ema20_above_ema50": "EMA20 143.20 vs EMA50 139.61",
-      "ema50_above_ema200": "EMA50 139.61 vs EMA200 142.13",
-      "rsi_above_50": "RSI(14) 51.83 vs 50",
-      "macd_bullish": "MACD 2.59 vs signal 3.21",
-      "adx_trending_up": "ADX(14) 32.26 vs 20, +DI 27.18 vs -DI 15.81",
-      "price_above_vwap20": "Close 142.91 vs 20d VWAP 144.17",
-      "price_above_bb_mid": "Close 142.91 vs BB mid 144.63"
+      "price_above_ema20": "Close 141.96 vs EMA20 142.93",
+      "ema20_above_ema50": "EMA20 142.93 vs EMA50 139.91",
+      "ema50_above_ema200": "EMA50 139.91 vs EMA200 142.14",
+      "rsi_above_50": "RSI(14) 49.97 vs 50",
+      "macd_bullish": "MACD 1.57 vs signal 2.55",
+      "adx_trending_up": "ADX(14) 29.66 vs 20, +DI 25.10 vs -DI 19.00",
+      "price_above_vwap20": "Close 141.96 vs 20d VWAP 145.56",
+      "price_above_bb_mid": "Close 141.96 vs BB mid 145.20"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 3,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-11-30T23:50:38.426652+00:00"
+  "updated_at": "2026-12-03T13:01:12.528335+00:00"
 }

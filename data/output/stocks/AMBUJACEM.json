@@ -3,35 +3,30 @@
   "name": "Ambuja Cements",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 377.15,
-    "prev_close": 386.6,
-    "change_pct": -2.444386963269541,
-    "ema20": 384.6192204649776,
-    "ema50": 382.9687132859378,
-    "ema200": 424.5736651560026,
-    "rsi14": 46.166782107735024,
-    "macd": 3.712643072815979,
-    "macd_signal": 5.134106742392103,
-    "atr14": 10.35517296974575,
-    "adx14": 28.011274274790953,
-    "adx_pos": 17.944410150854235,
-    "adx_neg": 19.058568939849337,
-    "bb_high": 400.553927593235,
-    "bb_low": 376.561072406765,
-    "bb_mid": 388.5575,
-    "vwap20": 389.50742090175544,
+    "date": "2026-12-03",
+    "close": 374.85,
+    "prev_close": 378.9,
+    "change_pct": -1.0688836104512944,
+    "ema20": 383.8396121667258,
+    "ema50": 382.7162647844485,
+    "ema200": 424.0606237004031,
+    "rsi14": 44.72506528211681,
+    "macd": 2.5905504122719094,
+    "macd_signal": 4.6477316587652036,
+    "atr14": 10.46908918627567,
+    "adx14": 26.986870832134695,
+    "adx_pos": 16.48135682031232,
+    "adx_neg": 21.700701509805782,
+    "bb_high": 400.5200712487282,
+    "bb_low": 376.6599287512719,
+    "bb_mid": 388.59000000000003,
+    "vwap20": 389.8363153433808,
     "high_52w": 573.1,
     "low_52w": 341.0,
-    "volume": 1032693.0,
-    "avg_volume20": 3186807.45
+    "volume": 1651882.0,
+    "avg_volume20": 3145379.8
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 406.05,
-      "ema50": 441.48
-    },
     {
       "date": "2026-06-12",
       "close": 423.1,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-15",
       "close": 428.85,
-      "ema50": 440.3
+      "ema50": 440.29
     },
     {
       "date": "2026-06-16",
@@ -50,7 +45,7 @@
     {
       "date": "2026-06-17",
       "close": 426.45,
-      "ema50": 439.22
+      "ema50": 439.21
     },
     {
       "date": "2026-06-18",
@@ -485,12 +480,12 @@
     {
       "date": "2026-10-22",
       "close": 363.0,
-      "ema50": 383.13
+      "ema50": 383.12
     },
     {
       "date": "2026-10-23",
       "close": 358.9,
-      "ema50": 382.18
+      "ema50": 382.17
     },
     {
       "date": "2026-10-26",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 377.15,
-      "ema50": 382.97
+      "close": 378.9,
+      "ema50": 383.04
+    },
+    {
+      "date": "2026-12-03",
+      "close": 374.85,
+      "ema50": 382.72
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 377.15 vs EMA20 384.62",
-      "ema20_above_ema50": "EMA20 384.62 vs EMA50 382.97",
-      "ema50_above_ema200": "EMA50 382.97 vs EMA200 424.57",
-      "rsi_above_50": "RSI(14) 46.17 vs 50",
-      "macd_bullish": "MACD 3.71 vs signal 5.13",
-      "adx_trending_up": "ADX(14) 28.01 vs 20, +DI 17.94 vs -DI 19.06",
-      "price_above_vwap20": "Close 377.15 vs 20d VWAP 389.51",
-      "price_above_bb_mid": "Close 377.15 vs BB mid 388.56"
+      "price_above_ema20": "Close 374.85 vs EMA20 383.84",
+      "ema20_above_ema50": "EMA20 383.84 vs EMA50 382.72",
+      "ema50_above_ema200": "EMA50 382.72 vs EMA200 424.06",
+      "rsi_above_50": "RSI(14) 44.73 vs 50",
+      "macd_bullish": "MACD 2.59 vs signal 4.65",
+      "adx_trending_up": "ADX(14) 26.99 vs 20, +DI 16.48 vs -DI 21.70",
+      "price_above_vwap20": "Close 374.85 vs 20d VWAP 389.84",
+      "price_above_bb_mid": "Close 374.85 vs BB mid 388.59"
     },
     "flags_on": [
       "ema20_above_ema50"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T07:58:32.868907+00:00"
+  "updated_at": "2026-12-03T12:35:22.378016+00:00"
 }

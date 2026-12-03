@@ -3,35 +3,30 @@
   "name": "Tata Chemicals",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 678.75,
-    "prev_close": 696.85,
-    "change_pct": -2.5974025974026005,
-    "ema20": 646.4448965324436,
-    "ema50": 637.7951077205083,
-    "ema200": 688.1901758662585,
-    "rsi14": 62.78325298673337,
-    "macd": 16.649950760643605,
-    "macd_signal": 10.181938687703413,
-    "atr14": 24.989903590836423,
-    "adx14": 31.18949954025113,
-    "adx_pos": 37.598773900656674,
-    "adx_neg": 11.616296041759608,
-    "bb_high": 694.7766170691565,
-    "bb_low": 578.2833829308435,
-    "bb_mid": 636.53,
-    "vwap20": 662.7005237701133,
+    "date": "2026-12-03",
+    "close": 656.65,
+    "prev_close": 674.8,
+    "change_pct": -2.6896858328393565,
+    "ema20": 647.07644833661,
+    "ema50": 638.3856851245415,
+    "ema200": 687.8113841210403,
+    "rsi14": 54.69753372921435,
+    "macd": 15.046455787840046,
+    "macd_signal": 11.10442615335937,
+    "atr14": 25.242665579654535,
+    "adx14": 31.04377068264178,
+    "adx_pos": 34.56355192215266,
+    "adx_neg": 17.081704839773533,
+    "bb_high": 695.2410376927273,
+    "bb_low": 582.7789623072726,
+    "bb_mid": 639.01,
+    "vwap20": 663.9553471671832,
     "high_52w": 854.85,
     "low_52w": 570.05,
-    "volume": 908176.0,
-    "avg_volume20": 2442593.55
+    "volume": 856876.0,
+    "avg_volume20": 2451221.75
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 741.2,
-      "ema50": 733.17
-    },
     {
       "date": "2026-06-12",
       "close": 745.95,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 678.75,
-      "ema50": 637.8
+      "close": 674.8,
+      "ema50": 637.64
+    },
+    {
+      "date": "2026-12-03",
+      "close": 656.65,
+      "ema50": 638.39
     }
   ],
   "flags": {
@@ -636,18 +636,18 @@
       "rsi_above_50": true,
       "macd_bullish": true,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
+      "price_above_vwap20": false,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 678.75 vs EMA20 646.44",
-      "ema20_above_ema50": "EMA20 646.44 vs EMA50 637.80",
-      "ema50_above_ema200": "EMA50 637.80 vs EMA200 688.19",
-      "rsi_above_50": "RSI(14) 62.78 vs 50",
-      "macd_bullish": "MACD 16.65 vs signal 10.18",
-      "adx_trending_up": "ADX(14) 31.19 vs 20, +DI 37.60 vs -DI 11.62",
-      "price_above_vwap20": "Close 678.75 vs 20d VWAP 662.70",
-      "price_above_bb_mid": "Close 678.75 vs BB mid 636.53"
+      "price_above_ema20": "Close 656.65 vs EMA20 647.08",
+      "ema20_above_ema50": "EMA20 647.08 vs EMA50 638.39",
+      "ema50_above_ema200": "EMA50 638.39 vs EMA200 687.81",
+      "rsi_above_50": "RSI(14) 54.70 vs 50",
+      "macd_bullish": "MACD 15.05 vs signal 11.10",
+      "adx_trending_up": "ADX(14) 31.04 vs 20, +DI 34.56 vs -DI 17.08",
+      "price_above_vwap20": "Close 656.65 vs 20d VWAP 663.96",
+      "price_above_bb_mid": "Close 656.65 vs BB mid 639.01"
     },
     "flags_on": [
       "price_above_ema20",
@@ -655,15 +655,14 @@
       "rsi_above_50",
       "macd_bullish",
       "adx_trending_up",
-      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:50:58.588505+00:00"
+  "updated_at": "2026-12-03T13:30:57.073804+00:00"
 }

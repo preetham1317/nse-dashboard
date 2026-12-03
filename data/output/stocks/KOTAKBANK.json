@@ -3,35 +3,30 @@
   "name": "Kotak Mahindra Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 516.85,
-    "prev_close": 519.7,
-    "change_pct": -0.5483933038291365,
-    "ema20": 495.08933809826095,
-    "ema50": 466.9987655493023,
-    "ema200": 423.87661467528756,
-    "rsi14": 68.19599561723132,
-    "macd": 16.664242567486042,
-    "macd_signal": 16.5861532771462,
-    "atr14": 11.177457240651123,
-    "adx14": 60.54901080086415,
-    "adx_pos": 31.849009375966336,
-    "adx_neg": 5.295682223253703,
-    "bb_high": 527.6812155103758,
-    "bb_low": 463.1237844896243,
-    "bb_mid": 495.40250000000003,
-    "vwap20": 493.7909898660495,
+    "date": "2026-12-03",
+    "close": 517.35,
+    "prev_close": 519.35,
+    "change_pct": -0.3850967555598344,
+    "ema20": 497.4248206376558,
+    "ema50": 469.06753126109226,
+    "ema200": 424.9535091339797,
+    "rsi14": 68.46583488917668,
+    "macd": 16.576048271116463,
+    "macd_signal": 16.616041107639507,
+    "atr14": 10.950496009155382,
+    "adx14": 61.37814002626209,
+    "adx_pos": 31.03500792382151,
+    "adx_neg": 5.019338200031691,
+    "bb_high": 527.8388317802996,
+    "bb_low": 469.01116821970044,
+    "bb_mid": 498.425,
+    "vwap20": 496.8495308963897,
     "high_52w": 525.2,
     "low_52w": 345.5,
-    "volume": 11206152.0,
-    "avg_volume20": 18027002.25
+    "volume": 10082024.0,
+    "avg_volume20": 17630232.75
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 393.35,
-      "ema50": 383.58
-    },
     {
       "date": "2026-06-12",
       "close": 403.3,
@@ -135,7 +130,7 @@
     {
       "date": "2026-07-13",
       "close": 384.65,
-      "ema50": 388.85
+      "ema50": 388.86
     },
     {
       "date": "2026-07-14",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 516.85,
-      "ema50": 467.0
+      "close": 519.35,
+      "ema50": 467.1
+    },
+    {
+      "date": "2026-12-03",
+      "close": 517.35,
+      "ema50": 469.07
     }
   ],
   "flags": {
@@ -634,37 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 516.85 vs EMA20 495.09",
-      "ema20_above_ema50": "EMA20 495.09 vs EMA50 467.00",
-      "ema50_above_ema200": "EMA50 467.00 vs EMA200 423.88",
-      "rsi_above_50": "RSI(14) 68.20 vs 50",
-      "macd_bullish": "MACD 16.66 vs signal 16.59",
-      "adx_trending_up": "ADX(14) 60.55 vs 20, +DI 31.85 vs -DI 5.30",
-      "price_above_vwap20": "Close 516.85 vs 20d VWAP 493.79",
-      "price_above_bb_mid": "Close 516.85 vs BB mid 495.40"
+      "price_above_ema20": "Close 517.35 vs EMA20 497.42",
+      "ema20_above_ema50": "EMA20 497.42 vs EMA50 469.07",
+      "ema50_above_ema200": "EMA50 469.07 vs EMA200 424.95",
+      "rsi_above_50": "RSI(14) 68.47 vs 50",
+      "macd_bullish": "MACD 16.58 vs signal 16.62",
+      "adx_trending_up": "ADX(14) 61.38 vs 20, +DI 31.04 vs -DI 5.02",
+      "price_above_vwap20": "Close 517.35 vs 20d VWAP 496.85",
+      "price_above_bb_mid": "Close 517.35 vs BB mid 498.43"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:30:21.653227+00:00"
+  "updated_at": "2026-12-03T13:08:14.146937+00:00"
 }

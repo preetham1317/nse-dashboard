@@ -3,35 +3,30 @@
   "name": "Fertilizers and Chemicals Travancore",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 785.2,
-    "prev_close": 791.65,
-    "change_pct": -0.814753994820935,
-    "ema20": 769.8645192950034,
-    "ema50": 764.2084642896173,
-    "ema200": 811.1666668836289,
-    "rsi14": 55.91484004559433,
-    "macd": 12.038041902151008,
-    "macd_signal": 10.729892293803388,
-    "atr14": 27.565344701692684,
-    "adx14": 34.0298928800904,
-    "adx_pos": 34.42884717916347,
-    "adx_neg": 15.066855684070573,
-    "bb_high": 818.8228866962945,
-    "bb_low": 733.8721133037056,
-    "bb_mid": 776.3475000000001,
-    "vwap20": 790.1947091608065,
+    "date": "2026-12-03",
+    "close": 779.6,
+    "prev_close": 781.7,
+    "change_pct": -0.26864526033005276,
+    "ema20": 770.4901206319872,
+    "ema50": 764.6801808151913,
+    "ema200": 810.8109876930594,
+    "rsi14": 54.1896224217631,
+    "macd": 11.07050473479842,
+    "macd_signal": 10.753342417342443,
+    "atr14": 26.687462937433207,
+    "adx14": 34.07974234890618,
+    "adx_pos": 33.02128245258396,
+    "adx_neg": 15.247127007696845,
+    "bb_high": 818.9575350383744,
+    "bb_low": 734.9424649616257,
+    "bb_mid": 776.95,
+    "vwap20": 794.9441979301736,
     "high_52w": 1058.6,
     "low_52w": 652.1,
-    "volume": 32866.0,
-    "avg_volume20": 615833.15
+    "volume": 43806.0,
+    "avg_volume20": 537996.8
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 889.2,
-      "ema50": 868.06
-    },
     {
       "date": "2026-06-12",
       "close": 902.35,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 785.2,
-      "ema50": 764.21
+      "close": 781.7,
+      "ema50": 764.07
+    },
+    {
+      "date": "2026-12-03",
+      "close": 779.6,
+      "ema50": 764.68
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 785.20 vs EMA20 769.86",
-      "ema20_above_ema50": "EMA20 769.86 vs EMA50 764.21",
-      "ema50_above_ema200": "EMA50 764.21 vs EMA200 811.17",
-      "rsi_above_50": "RSI(14) 55.91 vs 50",
-      "macd_bullish": "MACD 12.04 vs signal 10.73",
-      "adx_trending_up": "ADX(14) 34.03 vs 20, +DI 34.43 vs -DI 15.07",
-      "price_above_vwap20": "Close 785.20 vs 20d VWAP 790.19",
-      "price_above_bb_mid": "Close 785.20 vs BB mid 776.35"
+      "price_above_ema20": "Close 779.60 vs EMA20 770.49",
+      "ema20_above_ema50": "EMA20 770.49 vs EMA50 764.68",
+      "ema50_above_ema200": "EMA50 764.68 vs EMA200 810.81",
+      "rsi_above_50": "RSI(14) 54.19 vs 50",
+      "macd_bullish": "MACD 11.07 vs signal 10.75",
+      "adx_trending_up": "ADX(14) 34.08 vs 20, +DI 33.02 vs -DI 15.25",
+      "price_above_vwap20": "Close 779.60 vs 20d VWAP 794.94",
+      "price_above_bb_mid": "Close 779.60 vs BB mid 776.95"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:14:43.275918+00:00"
+  "updated_at": "2026-12-03T12:51:45.126471+00:00"
 }

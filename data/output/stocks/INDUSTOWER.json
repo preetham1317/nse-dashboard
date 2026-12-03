@@ -3,35 +3,30 @@
   "name": "Indus Towers",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 379.05,
-    "prev_close": 386.45,
-    "change_pct": -1.9148660887566251,
-    "ema20": 383.90194510699206,
-    "ema50": 383.6958060986635,
-    "ema200": 391.98577752721366,
-    "rsi14": 45.84423945647551,
-    "macd": -0.6842778205618174,
-    "macd_signal": 0.48586132932482934,
-    "atr14": 8.93707550019837,
-    "adx14": 10.608105664722725,
-    "adx_pos": 14.905681696774861,
-    "adx_neg": 18.93419419080165,
-    "bb_high": 397.8807613323814,
-    "bb_low": 373.8842386676186,
-    "bb_mid": 385.8825,
-    "vwap20": 386.38913491683184,
+    "date": "2026-12-03",
+    "close": 377.5,
+    "prev_close": 378.0,
+    "change_pct": -0.13227513227513227,
+    "ema20": 383.2017598587072,
+    "ema50": 383.4132836569107,
+    "ema200": 391.9449551636574,
+    "rsi14": 44.70689777376512,
+    "macd": -1.153278884526003,
+    "macd_signal": 0.14463157695791393,
+    "atr14": 8.852284393069809,
+    "adx14": 11.019778698073463,
+    "adx_pos": 13.973565289838158,
+    "adx_neg": 19.444635436967932,
+    "bb_high": 397.99378554292576,
+    "bb_low": 372.7162144570743,
+    "bb_mid": 385.355,
+    "vwap20": 385.62941391102595,
     "high_52w": 481.5,
     "low_52w": 355.55,
-    "volume": 5008140.0,
-    "avg_volume20": 3159236.9
+    "volume": 2660655.0,
+    "avg_volume20": 3143136.25
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 413.0,
-      "ema50": 424.55
-    },
     {
       "date": "2026-06-12",
       "close": 421.2,
@@ -40,12 +35,12 @@
     {
       "date": "2026-06-15",
       "close": 413.25,
-      "ema50": 423.98
+      "ema50": 423.99
     },
     {
       "date": "2026-06-16",
       "close": 411.75,
-      "ema50": 423.5
+      "ema50": 423.51
     },
     {
       "date": "2026-06-17",
@@ -80,7 +75,7 @@
     {
       "date": "2026-06-25",
       "close": 393.55,
-      "ema50": 419.18
+      "ema50": 419.19
     },
     {
       "date": "2026-06-29",
@@ -265,7 +260,7 @@
     {
       "date": "2026-08-18",
       "close": 372.4,
-      "ema50": 394.99
+      "ema50": 395.0
     },
     {
       "date": "2026-08-19",
@@ -340,7 +335,7 @@
     {
       "date": "2026-09-08",
       "close": 373.05,
-      "ema50": 387.05
+      "ema50": 387.06
     },
     {
       "date": "2026-09-09",
@@ -624,14 +619,19 @@
     },
     {
       "date": "2026-12-02",
-      "close": 379.05,
-      "ema50": 383.7
+      "close": 378.0,
+      "ema50": 383.65
+    },
+    {
+      "date": "2026-12-03",
+      "close": 377.5,
+      "ema50": 383.41
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": false,
-      "ema20_above_ema50": true,
+      "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
       "macd_bullish": false,
@@ -640,24 +640,22 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 379.05 vs EMA20 383.90",
-      "ema20_above_ema50": "EMA20 383.90 vs EMA50 383.70",
-      "ema50_above_ema200": "EMA50 383.70 vs EMA200 391.99",
-      "rsi_above_50": "RSI(14) 45.84 vs 50",
-      "macd_bullish": "MACD -0.68 vs signal 0.49",
-      "adx_trending_up": "ADX(14) 10.61 vs 20, +DI 14.91 vs -DI 18.93",
-      "price_above_vwap20": "Close 379.05 vs 20d VWAP 386.39",
-      "price_above_bb_mid": "Close 379.05 vs BB mid 385.88"
+      "price_above_ema20": "Close 377.50 vs EMA20 383.20",
+      "ema20_above_ema50": "EMA20 383.20 vs EMA50 383.41",
+      "ema50_above_ema200": "EMA50 383.41 vs EMA200 391.94",
+      "rsi_above_50": "RSI(14) 44.71 vs 50",
+      "macd_bullish": "MACD -1.15 vs signal 0.14",
+      "adx_trending_up": "ADX(14) 11.02 vs 20, +DI 13.97 vs -DI 19.44",
+      "price_above_vwap20": "Close 377.50 vs 20d VWAP 385.63",
+      "price_above_bb_mid": "Close 377.50 vs BB mid 385.36"
     },
-    "flags_on": [
-      "ema20_above_ema50"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:23:07.573516+00:00"
+  "updated_at": "2026-12-03T12:59:58.187223+00:00"
 }

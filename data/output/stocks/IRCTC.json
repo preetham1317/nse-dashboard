@@ -3,39 +3,34 @@
   "name": "Indian Railway Catering and Tourism Corporation",
   "sector": "Railways",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 447.4,
-    "prev_close": 457.55,
-    "change_pct": -2.2183367937930356,
-    "ema20": 453.2101032360894,
-    "ema50": 458.59649439640424,
-    "ema200": 513.3885080058118,
-    "rsi14": 45.14049108167227,
-    "macd": -0.9848815895115877,
-    "macd_signal": -1.285100457588861,
-    "atr14": 10.567477478168884,
-    "adx14": 13.686875353415873,
-    "adx_pos": 25.259037449346284,
-    "adx_neg": 21.240392743436974,
-    "bb_high": 470.74399724697264,
-    "bb_low": 439.05100275302743,
-    "bb_mid": 454.89750000000004,
-    "vwap20": 460.0920049359649,
+    "date": "2026-12-03",
+    "close": 442.7,
+    "prev_close": 447.5,
+    "change_pct": -1.072625698324025,
+    "ema20": 452.2177578031742,
+    "ema50": 457.97689711009707,
+    "ema200": 512.939488696729,
+    "rsi14": 42.17994417041053,
+    "macd": -1.7121125211119192,
+    "macd_signal": -1.3692265174517955,
+    "atr14": 10.405514801208254,
+    "adx14": 12.73202910739324,
+    "adx_pos": 23.819896659795205,
+    "adx_neg": 23.668396046778202,
+    "bb_high": 471.12827680515034,
+    "bb_low": 437.9467231948497,
+    "bb_mid": 454.5375,
+    "vwap20": 459.7397456072874,
     "high_52w": 712.55,
     "low_52w": 435.0,
-    "volume": 664026.0,
-    "avg_volume20": 1214500.8
+    "volume": 928095.0,
+    "avg_volume20": 1239607.05
   },
   "price_history": [
     {
-      "date": "2026-06-11",
-      "close": 521.05,
-      "ema50": 539.14
-    },
-    {
       "date": "2026-06-12",
       "close": 521.35,
-      "ema50": 538.44
+      "ema50": 538.45
     },
     {
       "date": "2026-06-15",
@@ -55,7 +50,7 @@
     {
       "date": "2026-06-18",
       "close": 524.0,
-      "ema50": 535.9
+      "ema50": 535.91
     },
     {
       "date": "2026-06-19",
@@ -115,7 +110,7 @@
     {
       "date": "2026-07-07",
       "close": 500.7,
-      "ema50": 525.88
+      "ema50": 525.89
     },
     {
       "date": "2026-07-08",
@@ -300,7 +295,7 @@
     {
       "date": "2026-08-27",
       "close": 487.55,
-      "ema50": 504.37
+      "ema50": 504.38
     },
     {
       "date": "2026-08-28",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 447.4,
+      "close": 447.5,
       "ema50": 458.6
+    },
+    {
+      "date": "2026-12-03",
+      "close": 442.7,
+      "ema50": 457.98
     }
   ],
   "flags": {
@@ -634,30 +634,28 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 447.40 vs EMA20 453.21",
-      "ema20_above_ema50": "EMA20 453.21 vs EMA50 458.60",
-      "ema50_above_ema200": "EMA50 458.60 vs EMA200 513.39",
-      "rsi_above_50": "RSI(14) 45.14 vs 50",
-      "macd_bullish": "MACD -0.98 vs signal -1.29",
-      "adx_trending_up": "ADX(14) 13.69 vs 20, +DI 25.26 vs -DI 21.24",
-      "price_above_vwap20": "Close 447.40 vs 20d VWAP 460.09",
-      "price_above_bb_mid": "Close 447.40 vs BB mid 454.90"
+      "price_above_ema20": "Close 442.70 vs EMA20 452.22",
+      "ema20_above_ema50": "EMA20 452.22 vs EMA50 457.98",
+      "ema50_above_ema200": "EMA50 457.98 vs EMA200 512.94",
+      "rsi_above_50": "RSI(14) 42.18 vs 50",
+      "macd_bullish": "MACD -1.71 vs signal -1.37",
+      "adx_trending_up": "ADX(14) 12.73 vs 20, +DI 23.82 vs -DI 23.67",
+      "price_above_vwap20": "Close 442.70 vs 20d VWAP 459.74",
+      "price_above_bb_mid": "Close 442.70 vs BB mid 454.54"
     },
-    "flags_on": [
-      "macd_bullish"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:24:48.174841+00:00"
+  "updated_at": "2026-12-03T13:02:38.889954+00:00"
 }

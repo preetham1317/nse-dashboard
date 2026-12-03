@@ -3,35 +3,30 @@
   "name": "HDFC Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 852.5,
-    "prev_close": 868.05,
-    "change_pct": -1.7913714647773693,
-    "ema20": 818.176808385447,
-    "ema50": 776.1396227763161,
-    "ema200": 790.9349744812118,
-    "rsi14": 64.62411018060156,
-    "macd": 34.23243651955329,
-    "macd_signal": 31.898934994761106,
-    "atr14": 19.522957483477278,
-    "adx14": 51.367694587974015,
-    "adx_pos": 34.59084451893705,
-    "adx_neg": 9.86551619066582,
-    "bb_high": 889.1960024426306,
-    "bb_low": 748.3639975573693,
-    "bb_mid": 818.78,
-    "vwap20": 814.9501255695329,
+    "date": "2026-12-03",
+    "close": 862.0,
+    "prev_close": 858.15,
+    "change_pct": 0.4486395152362667,
+    "ema20": 822.8372937546334,
+    "ema50": 779.7195798213077,
+    "ema200": 791.7332669668814,
+    "rsi14": 67.47875916768615,
+    "macd": 33.83890785080837,
+    "macd_signal": 32.35904352602367,
+    "atr14": 19.260603377489012,
+    "adx14": 51.92338087303226,
+    "adx_pos": 36.1734055117934,
+    "adx_neg": 9.285618797930969,
+    "bb_high": 887.7429986762152,
+    "bb_low": 762.9120013237848,
+    "bb_mid": 825.3275,
+    "vwap20": 821.7316283574417,
     "high_52w": 1017.5,
     "low_52w": 669.2,
-    "volume": 15338374.0,
-    "avg_volume20": 42931950.75
+    "volume": 25079973.0,
+    "avg_volume20": 41976545.15
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 744.6,
-      "ema50": 779.77
-    },
     {
       "date": "2026-06-12",
       "close": 772.45,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 852.5,
-      "ema50": 776.14
+      "close": 858.15,
+      "ema50": 776.36
+    },
+    {
+      "date": "2026-12-03",
+      "close": 862.0,
+      "ema50": 779.72
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 852.50 vs EMA20 818.18",
-      "ema20_above_ema50": "EMA20 818.18 vs EMA50 776.14",
-      "ema50_above_ema200": "EMA50 776.14 vs EMA200 790.93",
-      "rsi_above_50": "RSI(14) 64.62 vs 50",
-      "macd_bullish": "MACD 34.23 vs signal 31.90",
-      "adx_trending_up": "ADX(14) 51.37 vs 20, +DI 34.59 vs -DI 9.87",
-      "price_above_vwap20": "Close 852.50 vs 20d VWAP 814.95",
-      "price_above_bb_mid": "Close 852.50 vs BB mid 818.78"
+      "price_above_ema20": "Close 862.00 vs EMA20 822.84",
+      "ema20_above_ema50": "EMA20 822.84 vs EMA50 779.72",
+      "ema50_above_ema200": "EMA50 779.72 vs EMA200 791.73",
+      "rsi_above_50": "RSI(14) 67.48 vs 50",
+      "macd_bullish": "MACD 33.84 vs signal 32.36",
+      "adx_trending_up": "ADX(14) 51.92 vs 20, +DI 36.17 vs -DI 9.29",
+      "price_above_vwap20": "Close 862.00 vs 20d VWAP 821.73",
+      "price_above_bb_mid": "Close 862.00 vs BB mid 825.33"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:18:25.179373+00:00"
+  "updated_at": "2026-12-03T12:55:28.124859+00:00"
 }

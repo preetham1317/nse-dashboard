@@ -5,9 +5,9 @@
       "quantity": 85,
       "buy_price": 152.95,
       "buy_date": null,
-      "current_price": 79.98,
-      "pnl": -6202.449999999999,
-      "pnl_pct": -47.70840143837855,
+      "current_price": 79.49,
+      "pnl": -6244.099999999999,
+      "pnl_pct": -48.02876757110167,
       "flags": {
         "flags": {
           "price_above_ema20": false,
@@ -20,14 +20,14 @@
           "price_above_bb_mid": false
         },
         "flags_detail": {
-          "price_above_ema20": "Close 79.98 vs EMA20 80.76",
-          "ema20_above_ema50": "EMA20 80.76 vs EMA50 81.49",
-          "ema50_above_ema200": "EMA50 81.49 vs EMA200 86.24",
-          "rsi_above_50": "RSI(14) 45.33 vs 50",
-          "macd_bullish": "MACD -0.28 vs signal -0.16",
-          "adx_trending_up": "ADX(14) 11.45 vs 20, +DI 16.36 vs -DI 21.25",
-          "price_above_vwap20": "Close 79.98 vs 20d VWAP 81.34",
-          "price_above_bb_mid": "Close 79.98 vs BB mid 81.25"
+          "price_above_ema20": "Close 79.49 vs EMA20 80.63",
+          "ema20_above_ema50": "EMA20 80.63 vs EMA50 81.40",
+          "ema50_above_ema200": "EMA50 81.40 vs EMA200 86.18",
+          "rsi_above_50": "RSI(14) 43.21 vs 50",
+          "macd_bullish": "MACD -0.36 vs signal -0.20",
+          "adx_trending_up": "ADX(14) 11.63 vs 20, +DI 15.72 vs -DI 20.85",
+          "price_above_vwap20": "Close 79.49 vs 20d VWAP 81.36",
+          "price_above_bb_mid": "Close 79.49 vs BB mid 81.14"
         },
         "flags_on": [],
         "flag_count": 0,
@@ -40,9 +40,9 @@
       "quantity": 103,
       "buy_price": 173.35,
       "buy_date": null,
-      "current_price": 417.3,
-      "pnl": 25126.850000000002,
-      "pnl_pct": 140.72685318719357,
+      "current_price": 424.2,
+      "pnl": 25837.55,
+      "pnl_pct": 144.70723968849148,
       "flags": {
         "flags": {
           "price_above_ema20": true,
@@ -55,14 +55,14 @@
           "price_above_bb_mid": true
         },
         "flags_detail": {
-          "price_above_ema20": "Close 417.30 vs EMA20 401.83",
-          "ema20_above_ema50": "EMA20 401.83 vs EMA50 395.48",
-          "ema50_above_ema200": "EMA50 395.48 vs EMA200 402.75",
-          "rsi_above_50": "RSI(14) 66.26 vs 50",
-          "macd_bullish": "MACD 7.71 vs signal 6.09",
-          "adx_trending_up": "ADX(14) 21.98 vs 20, +DI 29.00 vs -DI 14.09",
-          "price_above_vwap20": "Close 417.30 vs 20d VWAP 403.40",
-          "price_above_bb_mid": "Close 417.30 vs BB mid 402.62"
+          "price_above_ema20": "Close 424.20 vs EMA20 403.98",
+          "ema20_above_ema50": "EMA20 403.98 vs EMA50 396.61",
+          "ema50_above_ema200": "EMA50 396.61 vs EMA200 403.72",
+          "rsi_above_50": "RSI(14) 70.03 vs 50",
+          "macd_bullish": "MACD 8.53 vs signal 6.58",
+          "adx_trending_up": "ADX(14) 23.62 vs 20, +DI 33.71 vs -DI 12.79",
+          "price_above_vwap20": "Close 424.20 vs 20d VWAP 406.47",
+          "price_above_bb_mid": "Close 424.20 vs BB mid 403.95"
         },
         "flags_on": [
           "price_above_ema20",
@@ -83,9 +83,9 @@
       "quantity": 18,
       "buy_price": 290.79,
       "buy_date": null,
-      "current_price": 219.09,
-      "pnl": -1290.6000000000004,
-      "pnl_pct": -24.656968946662545,
+      "current_price": 218.1,
+      "pnl": -1308.4200000000005,
+      "pnl_pct": -24.997420819147845,
       "flags": {
         "flags": {
           "price_above_ema20": false,
@@ -93,24 +93,22 @@
           "ema50_above_ema200": false,
           "rsi_above_50": false,
           "macd_bullish": false,
-          "adx_trending_up": true,
+          "adx_trending_up": false,
           "price_above_vwap20": false,
           "price_above_bb_mid": false
         },
         "flags_detail": {
-          "price_above_ema20": "Close 219.09 vs EMA20 223.09",
-          "ema20_above_ema50": "EMA20 223.09 vs EMA50 223.70",
-          "ema50_above_ema200": "EMA50 223.70 vs EMA200 240.57",
-          "rsi_above_50": "RSI(14) 45.17 vs 50",
-          "macd_bullish": "MACD 0.63 vs signal 1.38",
-          "adx_trending_up": "ADX(14) 20.99 vs 20, +DI 21.57 vs -DI 20.90",
-          "price_above_vwap20": "Close 219.09 vs 20d VWAP 226.32",
-          "price_above_bb_mid": "Close 219.09 vs BB mid 226.14"
+          "price_above_ema20": "Close 218.10 vs EMA20 222.64",
+          "ema20_above_ema50": "EMA20 222.64 vs EMA50 223.49",
+          "ema50_above_ema200": "EMA50 223.49 vs EMA200 240.45",
+          "rsi_above_50": "RSI(14) 44.02 vs 50",
+          "macd_bullish": "MACD 0.17 vs signal 1.14",
+          "adx_trending_up": "ADX(14) 19.48 vs 20, +DI 20.48 vs -DI 20.89",
+          "price_above_vwap20": "Close 218.10 vs 20d VWAP 226.59",
+          "price_above_bb_mid": "Close 218.10 vs BB mid 225.94"
         },
-        "flags_on": [
-          "adx_trending_up"
-        ],
-        "flag_count": 1,
+        "flags_on": [],
+        "flag_count": 0,
         "flag_total": 8
       },
       "sector": "NBFC"
@@ -120,9 +118,9 @@
       "quantity": 6,
       "buy_price": 318.45,
       "buy_date": null,
-      "current_price": 346.35,
-      "pnl": 167.4000000000002,
-      "pnl_pct": 8.761186999528979,
+      "current_price": 352.1,
+      "pnl": 201.9000000000002,
+      "pnl_pct": 10.566807976134413,
       "flags": {
         "flags": {
           "price_above_ema20": true,
@@ -131,18 +129,18 @@
           "rsi_above_50": true,
           "macd_bullish": true,
           "adx_trending_up": false,
-          "price_above_vwap20": false,
+          "price_above_vwap20": true,
           "price_above_bb_mid": true
         },
         "flags_detail": {
-          "price_above_ema20": "Close 346.35 vs EMA20 345.91",
-          "ema20_above_ema50": "EMA20 345.91 vs EMA50 340.65",
-          "ema50_above_ema200": "EMA50 340.65 vs EMA200 319.09",
-          "rsi_above_50": "RSI(14) 51.70 vs 50",
-          "macd_bullish": "MACD 5.00 vs signal 4.13",
-          "adx_trending_up": "ADX(14) 15.58 vs 20, +DI 24.23 vs -DI 21.18",
-          "price_above_vwap20": "Close 346.35 vs 20d VWAP 347.90",
-          "price_above_bb_mid": "Close 346.35 vs BB mid 345.87"
+          "price_above_ema20": "Close 352.10 vs EMA20 346.42",
+          "ema20_above_ema50": "EMA20 346.42 vs EMA50 341.06",
+          "ema50_above_ema200": "EMA50 341.06 vs EMA200 319.44",
+          "rsi_above_50": "RSI(14) 55.41 vs 50",
+          "macd_bullish": "MACD 4.80 vs signal 4.25",
+          "adx_trending_up": "ADX(14) 15.01 vs 20, +DI 23.50 vs -DI 19.82",
+          "price_above_vwap20": "Close 352.10 vs 20d VWAP 348.45",
+          "price_above_bb_mid": "Close 352.10 vs BB mid 346.17"
         },
         "flags_on": [
           "price_above_ema20",
@@ -150,9 +148,10 @@
           "ema50_above_ema200",
           "rsi_above_50",
           "macd_bullish",
+          "price_above_vwap20",
           "price_above_bb_mid"
         ],
-        "flag_count": 6,
+        "flag_count": 7,
         "flag_total": 8
       },
       "sector": null
@@ -172,10 +171,35 @@
       "quantity": 65,
       "buy_price": 4.95,
       "buy_date": null,
-      "current_price": null,
-      "pnl": null,
-      "pnl_pct": null,
-      "flags": null
+      "current_price": 6.36,
+      "pnl": 91.65,
+      "pnl_pct": 28.484848484848484,
+      "flags": {
+        "flags": {
+          "price_above_ema20": false,
+          "ema20_above_ema50": false,
+          "ema50_above_ema200": false,
+          "rsi_above_50": false,
+          "macd_bullish": false,
+          "adx_trending_up": false,
+          "price_above_vwap20": false,
+          "price_above_bb_mid": false
+        },
+        "flags_detail": {
+          "price_above_ema20": "Close 6.36 vs EMA20 6.50",
+          "ema20_above_ema50": "EMA20 6.50 vs EMA50 6.73",
+          "ema50_above_ema200": "EMA50 6.73 vs EMA200 8.06",
+          "rsi_above_50": "RSI(14) 42.38 vs 50",
+          "macd_bullish": "MACD -0.07 vs signal -0.05",
+          "adx_trending_up": "ADX(14) 16.82 vs 20, +DI 20.82 vs -DI 23.50",
+          "price_above_vwap20": "Close 6.36 vs 20d VWAP 6.69",
+          "price_above_bb_mid": "Close 6.36 vs BB mid 6.61"
+        },
+        "flags_on": [],
+        "flag_count": 0,
+        "flag_total": 8
+      },
+      "sector": null
     },
     {
       "symbol": "SCTL",
@@ -192,34 +216,32 @@
       "quantity": 117,
       "buy_price": 77.63,
       "buy_date": null,
-      "current_price": 35.78,
-      "pnl": -4896.449999999999,
-      "pnl_pct": -53.909571042122884,
+      "current_price": 35.66,
+      "pnl": -4910.49,
+      "pnl_pct": -54.06415045729743,
       "flags": {
         "flags": {
           "price_above_ema20": false,
           "ema20_above_ema50": false,
           "ema50_above_ema200": false,
           "rsi_above_50": false,
-          "macd_bullish": true,
+          "macd_bullish": false,
           "adx_trending_up": false,
           "price_above_vwap20": false,
           "price_above_bb_mid": false
         },
         "flags_detail": {
-          "price_above_ema20": "Close 35.78 vs EMA20 37.01",
-          "ema20_above_ema50": "EMA20 37.01 vs EMA50 38.96",
-          "ema50_above_ema200": "EMA50 38.96 vs EMA200 45.70",
-          "rsi_above_50": "RSI(14) 38.49 vs 50",
-          "macd_bullish": "MACD -0.71 vs signal -0.71",
-          "adx_trending_up": "ADX(14) 29.68 vs 20, +DI 15.28 vs -DI 28.97",
-          "price_above_vwap20": "Close 35.78 vs 20d VWAP 37.36",
-          "price_above_bb_mid": "Close 35.78 vs BB mid 37.35"
+          "price_above_ema20": "Close 35.66 vs EMA20 36.87",
+          "ema20_above_ema50": "EMA20 36.87 vs EMA50 38.83",
+          "ema50_above_ema200": "EMA50 38.83 vs EMA200 45.62",
+          "rsi_above_50": "RSI(14) 38.00 vs 50",
+          "macd_bullish": "MACD -0.74 vs signal -0.72",
+          "adx_trending_up": "ADX(14) 30.43 vs 20, +DI 13.98 vs -DI 31.55",
+          "price_above_vwap20": "Close 35.66 vs 20d VWAP 37.31",
+          "price_above_bb_mid": "Close 35.66 vs BB mid 37.26"
         },
-        "flags_on": [
-          "macd_bullish"
-        ],
-        "flag_count": 1,
+        "flags_on": [],
+        "flag_count": 0,
         "flag_total": 8
       },
       "sector": null
@@ -239,14 +261,14 @@
       "quantity": 40,
       "buy_price": 43.62,
       "buy_date": null,
-      "current_price": 56.5,
-      "pnl": 515.2,
-      "pnl_pct": 29.52773956900505,
+      "current_price": 54.62,
+      "pnl": 440.0,
+      "pnl_pct": 25.217790004585055,
       "flags": {
         "flags": {
           "price_above_ema20": false,
           "ema20_above_ema50": false,
-          "ema50_above_ema200": true,
+          "ema50_above_ema200": false,
           "rsi_above_50": false,
           "macd_bullish": false,
           "adx_trending_up": false,
@@ -254,19 +276,17 @@
           "price_above_bb_mid": false
         },
         "flags_detail": {
-          "price_above_ema20": "Close 56.50 vs EMA20 58.76",
-          "ema20_above_ema50": "EMA20 58.76 vs EMA50 60.52",
-          "ema50_above_ema200": "EMA50 60.52 vs EMA200 60.36",
-          "rsi_above_50": "RSI(14) 39.45 vs 50",
-          "macd_bullish": "MACD -0.95 vs signal -0.64",
-          "adx_trending_up": "ADX(14) 16.97 vs 20, +DI 16.02 vs -DI 24.41",
-          "price_above_vwap20": "Close 56.50 vs 20d VWAP 59.40",
-          "price_above_bb_mid": "Close 56.50 vs BB mid 59.27"
+          "price_above_ema20": "Close 54.62 vs EMA20 58.42",
+          "ema20_above_ema50": "EMA20 58.42 vs EMA50 60.31",
+          "ema50_above_ema200": "EMA50 60.31 vs EMA200 60.35",
+          "rsi_above_50": "RSI(14) 35.54 vs 50",
+          "macd_bullish": "MACD -1.13 vs signal -0.73",
+          "adx_trending_up": "ADX(14) 17.02 vs 20, +DI 15.90 vs -DI 25.45",
+          "price_above_vwap20": "Close 54.62 vs 20d VWAP 59.21",
+          "price_above_bb_mid": "Close 54.62 vs BB mid 59.20"
         },
-        "flags_on": [
-          "ema50_above_ema200"
-        ],
-        "flag_count": 1,
+        "flags_on": [],
+        "flag_count": 0,
         "flag_total": 8
       },
       "sector": "Banking"
@@ -276,9 +296,9 @@
       "quantity": 289,
       "buy_price": 19.05,
       "buy_date": null,
-      "current_price": 17.57,
-      "pnl": -427.72000000000014,
-      "pnl_pct": -7.769028871391077,
+      "current_price": 17.4,
+      "pnl": -476.8500000000006,
+      "pnl_pct": -8.661417322834657,
       "flags": {
         "flags": {
           "price_above_ema20": false,
@@ -287,29 +307,27 @@
           "rsi_above_50": false,
           "macd_bullish": true,
           "adx_trending_up": false,
-          "price_above_vwap20": true,
-          "price_above_bb_mid": true
+          "price_above_vwap20": false,
+          "price_above_bb_mid": false
         },
         "flags_detail": {
-          "price_above_ema20": "Close 17.57 vs EMA20 17.60",
-          "ema20_above_ema50": "EMA20 17.60 vs EMA50 18.47",
-          "ema50_above_ema200": "EMA50 18.47 vs EMA200 20.60",
-          "rsi_above_50": "RSI(14) 47.68 vs 50",
-          "macd_bullish": "MACD -0.05 vs signal -0.18",
-          "adx_trending_up": "ADX(14) 18.74 vs 20, +DI 21.71 vs -DI 20.94",
-          "price_above_vwap20": "Close 17.57 vs 20d VWAP 17.32",
-          "price_above_bb_mid": "Close 17.57 vs BB mid 17.46"
+          "price_above_ema20": "Close 17.40 vs EMA20 17.59",
+          "ema20_above_ema50": "EMA20 17.59 vs EMA50 18.43",
+          "ema50_above_ema200": "EMA50 18.43 vs EMA200 20.59",
+          "rsi_above_50": "RSI(14) 45.19 vs 50",
+          "macd_bullish": "MACD -0.06 vs signal -0.15",
+          "adx_trending_up": "ADX(14) 17.64 vs 20, +DI 20.54 vs -DI 22.00",
+          "price_above_vwap20": "Close 17.40 vs 20d VWAP 17.40",
+          "price_above_bb_mid": "Close 17.40 vs BB mid 17.55"
         },
         "flags_on": [
-          "macd_bullish",
-          "price_above_vwap20",
-          "price_above_bb_mid"
+          "macd_bullish"
         ],
-        "flag_count": 3,
+        "flag_count": 1,
         "flag_total": 8
       },
       "sector": "Banking"
     }
   ],
-  "updated_at": "2026-12-02T08:58:52.034690+00:00"
+  "updated_at": "2026-12-03T13:39:08.716427+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Ashok Leyland",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 151.78,
-    "prev_close": 148.1,
-    "change_pct": 2.4848075624578034,
-    "ema20": 157.647690805062,
-    "ema50": 158.14812844336205,
-    "ema200": 160.68245590936976,
-    "rsi14": 42.33572791791966,
-    "macd": -1.3673012983043407,
-    "macd_signal": 0.7864702964213772,
-    "atr14": 5.39745940783039,
-    "adx14": 26.935275630675694,
-    "adx_pos": 16.60280528386054,
-    "adx_neg": 30.659744610620915,
-    "bb_high": 180.92038270629695,
-    "bb_low": 145.33461729370305,
-    "bb_mid": 163.1275,
-    "vwap20": 162.9719378211048,
+    "date": "2026-12-03",
+    "close": 150.33,
+    "prev_close": 151.78,
+    "change_pct": -0.9553300830148825,
+    "ema20": 156.9507678712465,
+    "ema50": 157.84152989768205,
+    "ema200": 160.5297207911171,
+    "rsi14": 40.828271619803665,
+    "macd": -1.7521315468005696,
+    "macd_signal": 0.27874992786229674,
+    "atr14": 5.281212307283098,
+    "adx14": 27.135772876351638,
+    "adx_pos": 15.75623862139829,
+    "adx_neg": 29.096423397020537,
+    "bb_high": 181.1812520132272,
+    "bb_low": 144.70374798677284,
+    "bb_mid": 162.94250000000002,
+    "vwap20": 162.62057064844134,
     "high_52w": 215.42,
     "low_52w": 138.03,
-    "volume": 26210693.0,
-    "avg_volume20": 27867441.1
+    "volume": 17211201.0,
+    "avg_volume20": 28518069.95
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 138.58,
-      "ema50": 159.71
-    },
     {
       "date": "2026-06-12",
       "close": 152.45,
@@ -75,7 +70,7 @@
     {
       "date": "2026-06-24",
       "close": 154.91,
-      "ema50": 158.67
+      "ema50": 158.66
     },
     {
       "date": "2026-06-25",
@@ -95,7 +90,7 @@
     {
       "date": "2026-07-01",
       "close": 162.32,
-      "ema50": 158.8
+      "ema50": 158.79
     },
     {
       "date": "2026-07-02",
@@ -626,6 +621,11 @@
       "date": "2026-12-02",
       "close": 151.78,
       "ema50": 158.15
+    },
+    {
+      "date": "2026-12-03",
+      "close": 150.33,
+      "ema50": 157.84
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 151.78 vs EMA20 157.65",
-      "ema20_above_ema50": "EMA20 157.65 vs EMA50 158.15",
-      "ema50_above_ema200": "EMA50 158.15 vs EMA200 160.68",
-      "rsi_above_50": "RSI(14) 42.34 vs 50",
-      "macd_bullish": "MACD -1.37 vs signal 0.79",
-      "adx_trending_up": "ADX(14) 26.94 vs 20, +DI 16.60 vs -DI 30.66",
-      "price_above_vwap20": "Close 151.78 vs 20d VWAP 162.97",
-      "price_above_bb_mid": "Close 151.78 vs BB mid 163.13"
+      "price_above_ema20": "Close 150.33 vs EMA20 156.95",
+      "ema20_above_ema50": "EMA20 156.95 vs EMA50 157.84",
+      "ema50_above_ema200": "EMA50 157.84 vs EMA200 160.53",
+      "rsi_above_50": "RSI(14) 40.83 vs 50",
+      "macd_bullish": "MACD -1.75 vs signal 0.28",
+      "adx_trending_up": "ADX(14) 27.14 vs 20, +DI 15.76 vs -DI 29.10",
+      "price_above_vwap20": "Close 150.33 vs 20d VWAP 162.62",
+      "price_above_bb_mid": "Close 150.33 vs BB mid 162.94"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T07:59:41.912736+00:00"
+  "updated_at": "2026-12-03T12:36:29.265285+00:00"
 }

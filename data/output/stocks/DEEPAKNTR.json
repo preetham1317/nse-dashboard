@@ -3,35 +3,30 @@
   "name": "Deepak Nitrite",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-02",
-    "close": 1550.0,
-    "prev_close": 1534.6,
-    "change_pct": 1.0035188322690012,
-    "ema20": 1543.754678424818,
-    "ema50": 1564.2039851059635,
-    "ema200": 1620.9345236923339,
-    "rsi14": 50.597094957380314,
-    "macd": -5.550654313051382,
-    "macd_signal": -4.820877110900554,
-    "atr14": 40.40252416012593,
-    "adx14": 17.091152572041683,
-    "adx_pos": 22.0212647048009,
-    "adx_neg": 19.667280572204785,
-    "bb_high": 1616.5829041911888,
-    "bb_low": 1491.6570958088114,
-    "bb_mid": 1554.1200000000001,
-    "vwap20": 1559.3703722768225,
+    "date": "2026-12-03",
+    "close": 1593.7,
+    "prev_close": 1562.2,
+    "change_pct": 2.0163871463320957,
+    "ema20": 1549.5626228832248,
+    "ema50": 1565.8203544013743,
+    "ema200": 1620.722153513883,
+    "rsi14": 57.803798431937274,
+    "macd": -0.17634130997612374,
+    "macd_signal": -3.736254850894851,
+    "atr14": 42.35030304709327,
+    "adx14": 18.827035377365593,
+    "adx_pos": 29.52272342476571,
+    "adx_neg": 15.746774976870398,
+    "bb_high": 1619.519416436208,
+    "bb_low": 1491.4705835637922,
+    "bb_mid": 1555.4950000000001,
+    "vwap20": 1562.6317736345773,
     "high_52w": 1897.9,
     "low_52w": 1280.0,
-    "volume": 68420.0,
-    "avg_volume20": 165811.2
+    "volume": 468458.0,
+    "avg_volume20": 171566.25
   },
   "price_history": [
-    {
-      "date": "2026-06-11",
-      "close": 1612.4,
-      "ema50": 1673.57
-    },
     {
       "date": "2026-06-12",
       "close": 1669.9,
@@ -90,7 +85,7 @@
     {
       "date": "2026-06-30",
       "close": 1546.4,
-      "ema50": 1656.18
+      "ema50": 1656.17
     },
     {
       "date": "2026-07-01",
@@ -170,7 +165,7 @@
     {
       "date": "2026-07-22",
       "close": 1696.0,
-      "ema50": 1655.22
+      "ema50": 1655.21
     },
     {
       "date": "2026-07-23",
@@ -360,7 +355,7 @@
     {
       "date": "2026-09-15",
       "close": 1561.3,
-      "ema50": 1694.18
+      "ema50": 1694.17
     },
     {
       "date": "2026-09-16",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-02",
-      "close": 1550.0,
-      "ema50": 1564.2
+      "close": 1562.2,
+      "ema50": 1564.68
+    },
+    {
+      "date": "2026-12-03",
+      "close": 1593.7,
+      "ema50": 1565.82
     }
   ],
   "flags": {
@@ -634,31 +634,34 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,550.00 vs EMA20 1,543.75",
-      "ema20_above_ema50": "EMA20 1,543.75 vs EMA50 1,564.20",
-      "ema50_above_ema200": "EMA50 1,564.20 vs EMA200 1,620.93",
-      "rsi_above_50": "RSI(14) 50.60 vs 50",
-      "macd_bullish": "MACD -5.55 vs signal -4.82",
-      "adx_trending_up": "ADX(14) 17.09 vs 20, +DI 22.02 vs -DI 19.67",
-      "price_above_vwap20": "Close 1,550.00 vs 20d VWAP 1,559.37",
-      "price_above_bb_mid": "Close 1,550.00 vs BB mid 1,554.12"
+      "price_above_ema20": "Close 1,593.70 vs EMA20 1,549.56",
+      "ema20_above_ema50": "EMA20 1,549.56 vs EMA50 1,565.82",
+      "ema50_above_ema200": "EMA50 1,565.82 vs EMA200 1,620.72",
+      "rsi_above_50": "RSI(14) 57.80 vs 50",
+      "macd_bullish": "MACD -0.18 vs signal -3.74",
+      "adx_trending_up": "ADX(14) 18.83 vs 20, +DI 29.52 vs -DI 15.75",
+      "price_above_vwap20": "Close 1,593.70 vs 20d VWAP 1,562.63",
+      "price_above_bb_mid": "Close 1,593.70 vs BB mid 1,555.50"
     },
     "flags_on": [
       "price_above_ema20",
-      "rsi_above_50"
+      "rsi_above_50",
+      "macd_bullish",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 2,
+    "flag_count": 5,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-02T08:11:36.946870+00:00"
+  "updated_at": "2026-12-03T12:48:46.141556+00:00"
 }
