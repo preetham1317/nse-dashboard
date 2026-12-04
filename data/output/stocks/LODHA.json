@@ -3,39 +3,34 @@
   "name": "Macrotech Developers",
   "sector": "Realty",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 1245.0,
-    "prev_close": 1248.4,
-    "change_pct": -0.2723486062159637,
-    "ema20": 1208.6502625467201,
-    "ema50": 1164.1372176023342,
-    "ema200": 1101.5802282392194,
-    "rsi14": 59.63895774563217,
-    "macd": 39.84364633082737,
-    "macd_signal": 38.027402333087025,
-    "atr14": 49.57417222746524,
-    "adx14": 27.11258500429627,
-    "adx_pos": 23.347758415802815,
-    "adx_neg": 15.326672082518686,
-    "bb_high": 1284.4001334651348,
-    "bb_low": 1150.469866534865,
-    "bb_mid": 1217.435,
-    "vwap20": 1231.0214860441945,
+    "date": "2026-12-04",
+    "close": 1244.0,
+    "prev_close": 1245.0,
+    "change_pct": -0.08032128514056225,
+    "ema20": 1212.0169042089371,
+    "ema50": 1167.2690813772956,
+    "ema200": 1102.9026249546782,
+    "rsi14": 59.423081538149475,
+    "macd": 37.70426909363232,
+    "macd_signal": 37.962775685358544,
+    "atr14": 49.89744563997793,
+    "adx14": 25.47760032247333,
+    "adx_pos": 21.53960154233586,
+    "adx_neg": 19.794159632605243,
+    "bb_high": 1285.9008367865902,
+    "bb_low": 1155.78916321341,
+    "bb_mid": 1220.845,
+    "vwap20": 1235.2326557540762,
     "high_52w": 1344.95,
     "low_52w": 650.8,
-    "volume": 1463776.0,
-    "avg_volume20": 1644708.6
+    "volume": 1758299.0,
+    "avg_volume20": 1628195.75
   },
   "price_history": [
     {
-      "date": "2026-06-12",
-      "close": 899.3,
-      "ema50": 889.26
-    },
-    {
       "date": "2026-06-15",
       "close": 920.85,
-      "ema50": 890.5
+      "ema50": 890.49
     },
     {
       "date": "2026-06-16",
@@ -80,7 +75,7 @@
     {
       "date": "2026-06-29",
       "close": 939.55,
-      "ema50": 902.19
+      "ema50": 902.18
     },
     {
       "date": "2026-06-30",
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 1245.0,
       "ema50": 1164.14
+    },
+    {
+      "date": "2026-12-04",
+      "close": 1244.0,
+      "ema50": 1167.27
     }
   ],
   "flags": {
@@ -634,37 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,245.00 vs EMA20 1,208.65",
-      "ema20_above_ema50": "EMA20 1,208.65 vs EMA50 1,164.14",
-      "ema50_above_ema200": "EMA50 1,164.14 vs EMA200 1,101.58",
-      "rsi_above_50": "RSI(14) 59.64 vs 50",
-      "macd_bullish": "MACD 39.84 vs signal 38.03",
-      "adx_trending_up": "ADX(14) 27.11 vs 20, +DI 23.35 vs -DI 15.33",
-      "price_above_vwap20": "Close 1,245.00 vs 20d VWAP 1,231.02",
-      "price_above_bb_mid": "Close 1,245.00 vs BB mid 1,217.43"
+      "price_above_ema20": "Close 1,244.00 vs EMA20 1,212.02",
+      "ema20_above_ema50": "EMA20 1,212.02 vs EMA50 1,167.27",
+      "ema50_above_ema200": "EMA50 1,167.27 vs EMA200 1,102.90",
+      "rsi_above_50": "RSI(14) 59.42 vs 50",
+      "macd_bullish": "MACD 37.70 vs signal 37.96",
+      "adx_trending_up": "ADX(14) 25.48 vs 20, +DI 21.54 vs -DI 19.79",
+      "price_above_vwap20": "Close 1,244.00 vs 20d VWAP 1,235.23",
+      "price_above_bb_mid": "Close 1,244.00 vs BB mid 1,220.85"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T13:09:21.151196+00:00"
+  "updated_at": "2026-12-04T19:37:17.353407+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Nestle India",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 1290.0,
-    "prev_close": 1286.6,
-    "change_pct": 0.2642623970153965,
-    "ema20": 1294.4831710399606,
-    "ema50": 1304.5765169489127,
-    "ema200": 1338.5867897451808,
-    "rsi14": 49.46528533366598,
-    "macd": 8.468426910842027,
-    "macd_signal": 8.340998798620019,
-    "atr14": 29.56799269993846,
-    "adx14": 21.709494355860915,
-    "adx_pos": 22.98565435485798,
-    "adx_neg": 20.195013902474066,
-    "bb_high": 1344.6035282430805,
-    "bb_low": 1248.3764717569195,
-    "bb_mid": 1296.49,
-    "vwap20": 1298.0587940459143,
+    "date": "2026-12-04",
+    "close": 1294.2,
+    "prev_close": 1290.0,
+    "change_pct": 0.32558139534884073,
+    "ema20": 1294.456202369488,
+    "ema50": 1304.169611289138,
+    "ema200": 1338.301410623979,
+    "rsi14": 50.32939756425276,
+    "macd": 7.292979473282912,
+    "macd_signal": 8.131394933284705,
+    "atr14": 29.320278935652293,
+    "adx14": 21.482851760758884,
+    "adx_pos": 27.517072999921684,
+    "adx_neg": 18.910944402847736,
+    "bb_high": 1343.1333790119504,
+    "bb_low": 1253.4366209880498,
+    "bb_mid": 1298.285,
+    "vwap20": 1300.8573293795862,
     "high_52w": 1553.0,
     "low_52w": 1147.4,
-    "volume": 832393.0,
-    "avg_volume20": 1399885.8
+    "volume": 880350.0,
+    "avg_volume20": 1351426.8
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 1375.7,
-      "ema50": 1382.04
-    },
     {
       "date": "2026-06-15",
       "close": 1374.7,
@@ -50,7 +45,7 @@
     {
       "date": "2026-06-18",
       "close": 1400.4,
-      "ema50": 1383.8
+      "ema50": 1383.81
     },
     {
       "date": "2026-06-19",
@@ -75,7 +70,7 @@
     {
       "date": "2026-06-25",
       "close": 1402.6,
-      "ema50": 1386.46
+      "ema50": 1386.47
     },
     {
       "date": "2026-06-29",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-09",
       "close": 1463.2,
-      "ema50": 1405.03
+      "ema50": 1405.04
     },
     {
       "date": "2026-07-10",
@@ -360,7 +355,7 @@
     {
       "date": "2026-09-16",
       "close": 1384.5,
-      "ema50": 1439.48
+      "ema50": 1439.49
     },
     {
       "date": "2026-09-17",
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 1290.0,
       "ema50": 1304.58
+    },
+    {
+      "date": "2026-12-04",
+      "close": 1294.2,
+      "ema50": 1304.17
     }
   ],
   "flags": {
@@ -633,24 +633,24 @@
       "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
-      "macd_bullish": true,
+      "rsi_above_50": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,290.00 vs EMA20 1,294.48",
-      "ema20_above_ema50": "EMA20 1,294.48 vs EMA50 1,304.58",
-      "ema50_above_ema200": "EMA50 1,304.58 vs EMA200 1,338.59",
-      "rsi_above_50": "RSI(14) 49.47 vs 50",
-      "macd_bullish": "MACD 8.47 vs signal 8.34",
-      "adx_trending_up": "ADX(14) 21.71 vs 20, +DI 22.99 vs -DI 20.20",
-      "price_above_vwap20": "Close 1,290.00 vs 20d VWAP 1,298.06",
-      "price_above_bb_mid": "Close 1,290.00 vs BB mid 1,296.49"
+      "price_above_ema20": "Close 1,294.20 vs EMA20 1,294.46",
+      "ema20_above_ema50": "EMA20 1,294.46 vs EMA50 1,304.17",
+      "ema50_above_ema200": "EMA50 1,304.17 vs EMA200 1,338.30",
+      "rsi_above_50": "RSI(14) 50.33 vs 50",
+      "macd_bullish": "MACD 7.29 vs signal 8.13",
+      "adx_trending_up": "ADX(14) 21.48 vs 20, +DI 27.52 vs -DI 18.91",
+      "price_above_vwap20": "Close 1,294.20 vs 20d VWAP 1,300.86",
+      "price_above_bb_mid": "Close 1,294.20 vs BB mid 1,298.29"
     },
     "flags_on": [
-      "macd_bullish",
+      "rsi_above_50",
       "adx_trending_up"
     ],
     "flag_count": 2,
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T13:16:20.687094+00:00"
+  "updated_at": "2026-12-04T19:44:01.082994+00:00"
 }

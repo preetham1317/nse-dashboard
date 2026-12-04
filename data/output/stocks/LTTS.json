@@ -3,35 +3,30 @@
   "name": "L&T Technology Services",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 4357.3,
-    "prev_close": 4359.4,
-    "change_pct": -0.04817176675688064,
-    "ema20": 4215.038866913629,
-    "ema50": 3982.355044156089,
-    "ema200": 3729.833116591721,
-    "rsi14": 62.902814490614674,
-    "macd": 114.55551153348733,
-    "macd_signal": 117.50541468816444,
-    "atr14": 123.72970616746082,
-    "adx14": 39.37142703494312,
-    "adx_pos": 26.563449166664167,
-    "adx_neg": 10.024003336191448,
-    "bb_high": 4428.9424871751135,
-    "bb_low": 4046.3875128248847,
-    "bb_mid": 4237.664999999999,
-    "vwap20": 4253.1573597970055,
+    "date": "2026-12-04",
+    "close": 4336.3,
+    "prev_close": 4358.8,
+    "change_pct": -0.5161971184729741,
+    "ema20": 4226.716797955868,
+    "ema50": 3996.2917567339296,
+    "ema200": 3735.8965971222074,
+    "rsi14": 61.256071351716564,
+    "macd": 110.8211033110374,
+    "macd_signal": 116.18769771185954,
+    "atr14": 121.72758429771336,
+    "adx14": 39.0392307691472,
+    "adx_pos": 25.07175646625891,
+    "adx_neg": 12.148596836731631,
+    "bb_high": 4439.361918227669,
+    "bb_low": 4047.1880817723304,
+    "bb_mid": 4243.275,
+    "vwap20": 4258.858866703291,
     "high_52w": 4726.0,
     "low_52w": 3010.0,
-    "volume": 135786.0,
-    "avg_volume20": 111773.35
+    "volume": 96244.0,
+    "avg_volume20": 110399.45
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 3351.1,
-      "ema50": 3466.98
-    },
     {
       "date": "2026-06-15",
       "close": 3395.3,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-03",
-      "close": 4357.3,
-      "ema50": 3982.36
+      "close": 4358.8,
+      "ema50": 3982.41
+    },
+    {
+      "date": "2026-12-04",
+      "close": 4336.3,
+      "ema50": 3996.29
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,357.30 vs EMA20 4,215.04",
-      "ema20_above_ema50": "EMA20 4,215.04 vs EMA50 3,982.36",
-      "ema50_above_ema200": "EMA50 3,982.36 vs EMA200 3,729.83",
-      "rsi_above_50": "RSI(14) 62.90 vs 50",
-      "macd_bullish": "MACD 114.56 vs signal 117.51",
-      "adx_trending_up": "ADX(14) 39.37 vs 20, +DI 26.56 vs -DI 10.02",
-      "price_above_vwap20": "Close 4,357.30 vs 20d VWAP 4,253.16",
-      "price_above_bb_mid": "Close 4,357.30 vs BB mid 4,237.66"
+      "price_above_ema20": "Close 4,336.30 vs EMA20 4,226.72",
+      "ema20_above_ema50": "EMA20 4,226.72 vs EMA50 3,996.29",
+      "ema50_above_ema200": "EMA50 3,996.29 vs EMA200 3,735.90",
+      "rsi_above_50": "RSI(14) 61.26 vs 50",
+      "macd_bullish": "MACD 110.82 vs signal 116.19",
+      "adx_trending_up": "ADX(14) 39.04 vs 20, +DI 25.07 vs -DI 12.15",
+      "price_above_vwap20": "Close 4,336.30 vs 20d VWAP 4,258.86",
+      "price_above_bb_mid": "Close 4,336.30 vs BB mid 4,243.27"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T13:10:05.884731+00:00"
+  "updated_at": "2026-12-04T19:38:02.195529+00:00"
 }

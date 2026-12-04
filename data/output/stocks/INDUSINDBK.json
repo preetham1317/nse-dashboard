@@ -3,35 +3,30 @@
   "name": "IndusInd Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 926.0,
-    "prev_close": 935.0,
-    "change_pct": -0.9625668449197862,
-    "ema20": 931.9512218040873,
-    "ema50": 922.5131181777278,
-    "ema200": 914.7090982653713,
-    "rsi14": 50.015953643985654,
-    "macd": 15.181795143920795,
-    "macd_signal": 16.573478683962563,
-    "atr14": 28.319459029351272,
-    "adx14": 37.39136581806087,
-    "adx_pos": 23.13065112201373,
-    "adx_neg": 15.380393944987894,
-    "bb_high": 990.6051533512722,
-    "bb_low": 877.6698466487279,
-    "bb_mid": 934.1375,
-    "vwap20": 935.6944560700773,
+    "date": "2026-12-04",
+    "close": 919.35,
+    "prev_close": 926.0,
+    "change_pct": -0.7181425485961098,
+    "ema20": 930.7511054417932,
+    "ema50": 922.3890610185856,
+    "ema200": 914.6297784322753,
+    "rsi14": 48.53878552021435,
+    "macd": 12.268808779732694,
+    "macd_signal": 15.712544703331876,
+    "atr14": 28.4823548131319,
+    "adx14": 35.06950718717867,
+    "adx_pos": 21.3556225147285,
+    "adx_neg": 19.366219945939058,
+    "bb_high": 990.4678311870091,
+    "bb_low": 878.5971688129907,
+    "bb_mid": 934.5324999999999,
+    "vwap20": 938.0194081684693,
     "high_52w": 1077.85,
     "low_52w": 750.5,
-    "volume": 6112043.0,
-    "avg_volume20": 4392234.0
+    "volume": 3489505.0,
+    "avg_volume20": 4165329.5
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 917.35,
-      "ema50": 893.21
-    },
     {
       "date": "2026-06-15",
       "close": 933.2,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-16",
       "close": 926.0,
-      "ema50": 896.01
+      "ema50": 896.0
     },
     {
       "date": "2026-06-17",
@@ -70,7 +65,7 @@
     {
       "date": "2026-06-24",
       "close": 927.6,
-      "ema50": 903.02
+      "ema50": 903.01
     },
     {
       "date": "2026-06-25",
@@ -105,7 +100,7 @@
     {
       "date": "2026-07-06",
       "close": 1009.8,
-      "ema50": 914.3
+      "ema50": 914.29
     },
     {
       "date": "2026-07-07",
@@ -600,7 +595,7 @@
     {
       "date": "2026-11-26",
       "close": 966.1,
-      "ema50": 917.44
+      "ema50": 917.43
     },
     {
       "date": "2026-11-27",
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 926.0,
       "ema50": 922.51
+    },
+    {
+      "date": "2026-12-04",
+      "close": 919.35,
+      "ema50": 922.39
     }
   ],
   "flags": {
@@ -633,34 +633,33 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 926.00 vs EMA20 931.95",
-      "ema20_above_ema50": "EMA20 931.95 vs EMA50 922.51",
-      "ema50_above_ema200": "EMA50 922.51 vs EMA200 914.71",
-      "rsi_above_50": "RSI(14) 50.02 vs 50",
-      "macd_bullish": "MACD 15.18 vs signal 16.57",
-      "adx_trending_up": "ADX(14) 37.39 vs 20, +DI 23.13 vs -DI 15.38",
-      "price_above_vwap20": "Close 926.00 vs 20d VWAP 935.69",
-      "price_above_bb_mid": "Close 926.00 vs BB mid 934.14"
+      "price_above_ema20": "Close 919.35 vs EMA20 930.75",
+      "ema20_above_ema50": "EMA20 930.75 vs EMA50 922.39",
+      "ema50_above_ema200": "EMA50 922.39 vs EMA200 914.63",
+      "rsi_above_50": "RSI(14) 48.54 vs 50",
+      "macd_bullish": "MACD 12.27 vs signal 15.71",
+      "adx_trending_up": "ADX(14) 35.07 vs 20, +DI 21.36 vs -DI 19.37",
+      "price_above_vwap20": "Close 919.35 vs 20d VWAP 938.02",
+      "price_above_bb_mid": "Close 919.35 vs BB mid 934.53"
     },
     "flags_on": [
       "ema20_above_ema50",
       "ema50_above_ema200",
-      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:59:35.846675+00:00"
+  "updated_at": "2026-12-04T19:28:19.162553+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "CESC Ltd",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 124.48,
-    "prev_close": 125.59,
-    "change_pct": -0.8838283302810729,
-    "ema20": 127.18273573388953,
-    "ema50": 132.11048944186726,
-    "ema200": 149.83232094069675,
-    "rsi14": 41.07852205517611,
-    "macd": -1.4810049454216738,
-    "macd_signal": -1.6327395700105658,
-    "atr14": 3.622653072093523,
-    "adx14": 13.59134064763656,
-    "adx_pos": 15.008653289225743,
-    "adx_neg": 18.43787145105111,
-    "bb_high": 131.3724805440964,
-    "bb_low": 123.34151945590361,
-    "bb_mid": 127.357,
-    "vwap20": 127.59312203377229,
+    "date": "2026-12-04",
+    "close": 124.55,
+    "prev_close": 124.48,
+    "change_pct": 0.056233933161948246,
+    "ema20": 126.93199899732863,
+    "ema50": 131.8139996096105,
+    "ema200": 149.58028198099547,
+    "rsi14": 41.2832275613219,
+    "macd": -1.5221985128838753,
+    "macd_signal": -1.6106313585844152,
+    "atr14": 3.5710349955091507,
+    "adx14": 14.122790595556257,
+    "adx_pos": 14.138055458317059,
+    "adx_neg": 21.668830962943233,
+    "bb_high": 131.03446690838058,
+    "bb_low": 123.10953309161944,
+    "bb_mid": 127.072,
+    "vwap20": 127.00165569380651,
     "high_52w": 204.5,
-    "low_52w": 122.15,
-    "volume": 3027914.0,
-    "avg_volume20": 2438145.15
+    "low_52w": 122.05,
+    "volume": 1946982.0,
+    "avg_volume20": 2288069.5
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 168.15,
-      "ema50": 174.32
-    },
     {
       "date": "2026-06-15",
       "close": 169.01,
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 124.48,
       "ema50": 132.11
+    },
+    {
+      "date": "2026-12-04",
+      "close": 124.55,
+      "ema50": 131.81
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 124.48 vs EMA20 127.18",
-      "ema20_above_ema50": "EMA20 127.18 vs EMA50 132.11",
-      "ema50_above_ema200": "EMA50 132.11 vs EMA200 149.83",
-      "rsi_above_50": "RSI(14) 41.08 vs 50",
-      "macd_bullish": "MACD -1.48 vs signal -1.63",
-      "adx_trending_up": "ADX(14) 13.59 vs 20, +DI 15.01 vs -DI 18.44",
-      "price_above_vwap20": "Close 124.48 vs 20d VWAP 127.59",
-      "price_above_bb_mid": "Close 124.48 vs BB mid 127.36"
+      "price_above_ema20": "Close 124.55 vs EMA20 126.93",
+      "ema20_above_ema50": "EMA20 126.93 vs EMA50 131.81",
+      "ema50_above_ema200": "EMA50 131.81 vs EMA200 149.58",
+      "rsi_above_50": "RSI(14) 41.28 vs 50",
+      "macd_bullish": "MACD -1.52 vs signal -1.61",
+      "adx_trending_up": "ADX(14) 14.12 vs 20, +DI 14.14 vs -DI 21.67",
+      "price_above_vwap20": "Close 124.55 vs 20d VWAP 127.00",
+      "price_above_bb_mid": "Close 124.55 vs BB mid 127.07"
     },
     "flags_on": [
       "macd_bullish"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:44:40.386143+00:00"
+  "updated_at": "2026-12-04T19:12:25.538699+00:00"
 }

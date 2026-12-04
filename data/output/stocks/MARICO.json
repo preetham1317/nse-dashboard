@@ -3,35 +3,30 @@
   "name": "Marico Ltd",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 939.3,
-    "prev_close": 925.0,
-    "change_pct": 1.545945945945941,
-    "ema20": 907.1770603934918,
-    "ema50": 869.5323642781536,
-    "ema200": 822.312481693101,
-    "rsi14": 63.636274579843004,
-    "macd": 25.817594180990227,
-    "macd_signal": 27.62038848882836,
-    "atr14": 18.71388243041913,
-    "adx14": 41.119450777207064,
-    "adx_pos": 25.454125445857905,
-    "adx_neg": 10.19153194905188,
-    "bb_high": 947.4289594035496,
-    "bb_low": 885.1760405964504,
-    "bb_mid": 916.3025,
-    "vwap20": 915.4215192471861,
+    "date": "2026-12-04",
+    "close": 929.75,
+    "prev_close": 939.3,
+    "change_pct": -1.01671457468327,
+    "ema20": 909.3268641655402,
+    "ema50": 871.8938379287896,
+    "ema200": 823.3602007516984,
+    "rsi14": 60.11131544981374,
+    "macd": 24.497880283171412,
+    "macd_signal": 26.995886847733637,
+    "atr14": 18.437890828339967,
+    "adx14": 41.280389217288416,
+    "adx_pos": 24.319064710390858,
+    "adx_neg": 9.605222830406875,
+    "bb_high": 947.1137255921063,
+    "bb_low": 889.6912744078935,
+    "bb_mid": 918.4024999999999,
+    "vwap20": 918.2038731646775,
     "high_52w": 943.0,
     "low_52w": 707.25,
-    "volume": 2099167.0,
-    "avg_volume20": 2115271.1
+    "volume": 2338467.0,
+    "avg_volume20": 2082353.15
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 819.05,
-      "ema50": 802.5
-    },
     {
       "date": "2026-06-15",
       "close": 809.65,
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 939.3,
       "ema50": 869.53
+    },
+    {
+      "date": "2026-12-04",
+      "close": 929.75,
+      "ema50": 871.89
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 939.30 vs EMA20 907.18",
-      "ema20_above_ema50": "EMA20 907.18 vs EMA50 869.53",
-      "ema50_above_ema200": "EMA50 869.53 vs EMA200 822.31",
-      "rsi_above_50": "RSI(14) 63.64 vs 50",
-      "macd_bullish": "MACD 25.82 vs signal 27.62",
-      "adx_trending_up": "ADX(14) 41.12 vs 20, +DI 25.45 vs -DI 10.19",
-      "price_above_vwap20": "Close 939.30 vs 20d VWAP 915.42",
-      "price_above_bb_mid": "Close 939.30 vs BB mid 916.30"
+      "price_above_ema20": "Close 929.75 vs EMA20 909.33",
+      "ema20_above_ema50": "EMA20 909.33 vs EMA50 871.89",
+      "ema50_above_ema200": "EMA50 871.89 vs EMA200 823.36",
+      "rsi_above_50": "RSI(14) 60.11 vs 50",
+      "macd_bullish": "MACD 24.50 vs signal 27.00",
+      "adx_trending_up": "ADX(14) 41.28 vs 20, +DI 24.32 vs -DI 9.61",
+      "price_above_vwap20": "Close 929.75 vs 20d VWAP 918.20",
+      "price_above_bb_mid": "Close 929.75 vs BB mid 918.40"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T13:11:50.918860+00:00"
+  "updated_at": "2026-12-04T19:39:31.901923+00:00"
 }

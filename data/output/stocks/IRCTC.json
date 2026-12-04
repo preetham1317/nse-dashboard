@@ -3,35 +3,30 @@
   "name": "Indian Railway Catering and Tourism Corporation",
   "sector": "Railways",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 442.7,
-    "prev_close": 447.5,
-    "change_pct": -1.072625698324025,
-    "ema20": 452.2177578031742,
-    "ema50": 457.97689711009707,
-    "ema200": 512.939488696729,
-    "rsi14": 42.17994417041053,
-    "macd": -1.7121125211119192,
-    "macd_signal": -1.3692265174517955,
-    "atr14": 10.405514801208254,
-    "adx14": 12.73202910739324,
-    "adx_pos": 23.819896659795205,
-    "adx_neg": 23.668396046778202,
-    "bb_high": 471.12827680515034,
-    "bb_low": 437.9467231948497,
-    "bb_mid": 454.5375,
-    "vwap20": 459.7397456072874,
+    "date": "2026-12-04",
+    "close": 445.15,
+    "prev_close": 442.7,
+    "change_pct": 0.553422182064601,
+    "ema20": 451.5446380123958,
+    "ema50": 457.47388731277107,
+    "ema200": 512.3194277999244,
+    "rsi14": 44.23015486602462,
+    "macd": -2.073177444825717,
+    "macd_signal": -1.510016703019988,
+    "atr14": 10.258692315436125,
+    "adx14": 12.149933002179543,
+    "adx_pos": 22.435035265473836,
+    "adx_neg": 24.590045770370867,
+    "bb_high": 470.9189270678167,
+    "bb_low": 436.90107293218335,
+    "bb_mid": 453.91,
+    "vwap20": 459.1773835870583,
     "high_52w": 712.55,
     "low_52w": 435.0,
-    "volume": 928095.0,
-    "avg_volume20": 1239607.05
+    "volume": 787510.0,
+    "avg_volume20": 1189243.85
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 521.35,
-      "ema50": 538.45
-    },
     {
       "date": "2026-06-15",
       "close": 517.95,
@@ -90,7 +85,7 @@
     {
       "date": "2026-07-01",
       "close": 502.7,
-      "ema50": 529.27
+      "ema50": 529.28
     },
     {
       "date": "2026-07-02",
@@ -145,7 +140,7 @@
     {
       "date": "2026-07-16",
       "close": 499.9,
-      "ema50": 519.59
+      "ema50": 519.6
     },
     {
       "date": "2026-07-17",
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 442.7,
       "ema50": 457.98
+    },
+    {
+      "date": "2026-12-04",
+      "close": 445.15,
+      "ema50": 457.47
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 442.70 vs EMA20 452.22",
-      "ema20_above_ema50": "EMA20 452.22 vs EMA50 457.98",
-      "ema50_above_ema200": "EMA50 457.98 vs EMA200 512.94",
-      "rsi_above_50": "RSI(14) 42.18 vs 50",
-      "macd_bullish": "MACD -1.71 vs signal -1.37",
-      "adx_trending_up": "ADX(14) 12.73 vs 20, +DI 23.82 vs -DI 23.67",
-      "price_above_vwap20": "Close 442.70 vs 20d VWAP 459.74",
-      "price_above_bb_mid": "Close 442.70 vs BB mid 454.54"
+      "price_above_ema20": "Close 445.15 vs EMA20 451.54",
+      "ema20_above_ema50": "EMA20 451.54 vs EMA50 457.47",
+      "ema50_above_ema200": "EMA50 457.47 vs EMA200 512.32",
+      "rsi_above_50": "RSI(14) 44.23 vs 50",
+      "macd_bullish": "MACD -2.07 vs signal -1.51",
+      "adx_trending_up": "ADX(14) 12.15 vs 20, +DI 22.44 vs -DI 24.59",
+      "price_above_vwap20": "Close 445.15 vs 20d VWAP 459.18",
+      "price_above_bb_mid": "Close 445.15 vs BB mid 453.91"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T13:02:38.889954+00:00"
+  "updated_at": "2026-12-04T19:30:33.643452+00:00"
 }

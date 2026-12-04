@@ -3,35 +3,30 @@
   "name": "IDFC First Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-03",
-    "close": 85.43,
-    "prev_close": 87.59,
-    "change_pct": -2.4660349354949154,
-    "ema20": 83.93555780948206,
-    "ema50": 81.79449892537852,
-    "ema200": 79.13293899091413,
-    "rsi14": 56.86588419230078,
-    "macd": 2.50561804975203,
-    "macd_signal": 2.205840227642186,
-    "atr14": 2.2603538272143697,
-    "adx14": 39.79024079944126,
-    "adx_pos": 25.569892348775653,
-    "adx_neg": 14.152183020581969,
-    "bb_high": 91.29744501308161,
-    "bb_low": 75.47555498691838,
-    "bb_mid": 83.3865,
-    "vwap20": 83.90124333957093,
+    "date": "2026-12-04",
+    "close": 86.5,
+    "prev_close": 85.43,
+    "change_pct": 1.2524874165983766,
+    "ema20": 84.17979039905521,
+    "ema50": 81.9790271237159,
+    "ema200": 79.19440365038619,
+    "rsi14": 59.316193685011804,
+    "macd": 2.3914988253516185,
+    "macd_signal": 2.2429719472043916,
+    "atr14": 2.4188999824019137,
+    "adx14": 39.33150744474206,
+    "adx_pos": 24.579090214216663,
+    "adx_neg": 12.279968956600301,
+    "bb_high": 91.40590050366544,
+    "bb_low": 76.23709949633457,
+    "bb_mid": 83.8215,
+    "vwap20": 84.63433293123077,
     "high_52w": 89.61,
     "low_52w": 58.08,
-    "volume": 20784238.0,
-    "avg_volume20": 25126844.05
+    "volume": 63830240.0,
+    "avg_volume20": 26633171.6
   },
   "price_history": [
-    {
-      "date": "2026-06-12",
-      "close": 76.5,
-      "ema50": 70.4
-    },
     {
       "date": "2026-06-15",
       "close": 78.33,
@@ -626,6 +621,11 @@
       "date": "2026-12-03",
       "close": 85.43,
       "ema50": 81.79
+    },
+    {
+      "date": "2026-12-04",
+      "close": 86.5,
+      "ema50": 81.98
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 85.43 vs EMA20 83.94",
-      "ema20_above_ema50": "EMA20 83.94 vs EMA50 81.79",
-      "ema50_above_ema200": "EMA50 81.79 vs EMA200 79.13",
-      "rsi_above_50": "RSI(14) 56.87 vs 50",
-      "macd_bullish": "MACD 2.51 vs signal 2.21",
-      "adx_trending_up": "ADX(14) 39.79 vs 20, +DI 25.57 vs -DI 14.15",
-      "price_above_vwap20": "Close 85.43 vs 20d VWAP 83.90",
-      "price_above_bb_mid": "Close 85.43 vs BB mid 83.39"
+      "price_above_ema20": "Close 86.50 vs EMA20 84.18",
+      "ema20_above_ema50": "EMA20 84.18 vs EMA50 81.98",
+      "ema50_above_ema200": "EMA50 81.98 vs EMA200 79.19",
+      "rsi_above_50": "RSI(14) 59.32 vs 50",
+      "macd_bullish": "MACD 2.39 vs signal 2.24",
+      "adx_trending_up": "ADX(14) 39.33 vs 20, +DI 24.58 vs -DI 12.28",
+      "price_above_vwap20": "Close 86.50 vs 20d VWAP 84.63",
+      "price_above_bb_mid": "Close 86.50 vs BB mid 83.82"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-03T12:58:28.602471+00:00"
+  "updated_at": "2026-12-04T19:27:11.972556+00:00"
 }
