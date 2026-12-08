@@ -3,35 +3,30 @@
   "name": "Canara Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 131.47,
-    "prev_close": 128.38,
-    "change_pct": 2.406916965259389,
-    "ema20": 130.28761767464306,
-    "ema50": 127.29660347879376,
-    "ema200": 128.70763923101242,
-    "rsi14": 54.18339029905333,
-    "macd": 2.0302474698025605,
-    "macd_signal": 2.735405938460538,
-    "atr14": 3.6101452960304807,
-    "adx14": 33.62015024993362,
-    "adx_pos": 20.804640549429,
-    "adx_neg": 18.41854008565329,
-    "bb_high": 138.9802906919285,
-    "bb_low": 124.27370930807153,
-    "bb_mid": 131.627,
-    "vwap20": 131.85779475089186,
+    "date": "2026-12-07",
+    "close": 134.0,
+    "prev_close": 131.47,
+    "change_pct": 1.924393397733324,
+    "ema20": 130.64117789610563,
+    "ema50": 127.55948430128099,
+    "ema200": 128.78187466760897,
+    "rsi14": 58.14727886803193,
+    "macd": 2.0869685660122173,
+    "macd_signal": 2.6057184639250415,
+    "atr14": 3.5894206320554263,
+    "adx14": 32.46381918052455,
+    "adx_pos": 24.4647734851442,
+    "adx_neg": 17.201679297555103,
+    "bb_high": 138.41300342960264,
+    "bb_low": 125.94799657039734,
+    "bb_mid": 132.1805,
+    "vwap20": 132.49969748746275,
     "high_52w": 162.89,
     "low_52w": 114.63,
-    "volume": 43538808.0,
-    "avg_volume20": 30373399.05
+    "volume": 23811831.0,
+    "avg_volume20": 29710548.8
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 132.2,
-      "ema50": 134.34
-    },
     {
       "date": "2026-06-16",
       "close": 132.83,
@@ -60,7 +55,7 @@
     {
       "date": "2026-06-23",
       "close": 130.37,
-      "ema50": 134.18
+      "ema50": 134.19
     },
     {
       "date": "2026-06-24",
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 131.47,
       "ema50": 127.3
+    },
+    {
+      "date": "2026-12-07",
+      "close": 134.0,
+      "ema50": 127.56
     }
   ],
   "flags": {
@@ -636,31 +636,33 @@
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 131.47 vs EMA20 130.29",
-      "ema20_above_ema50": "EMA20 130.29 vs EMA50 127.30",
-      "ema50_above_ema200": "EMA50 127.30 vs EMA200 128.71",
-      "rsi_above_50": "RSI(14) 54.18 vs 50",
-      "macd_bullish": "MACD 2.03 vs signal 2.74",
-      "adx_trending_up": "ADX(14) 33.62 vs 20, +DI 20.80 vs -DI 18.42",
-      "price_above_vwap20": "Close 131.47 vs 20d VWAP 131.86",
-      "price_above_bb_mid": "Close 131.47 vs BB mid 131.63"
+      "price_above_ema20": "Close 134.00 vs EMA20 130.64",
+      "ema20_above_ema50": "EMA20 130.64 vs EMA50 127.56",
+      "ema50_above_ema200": "EMA50 127.56 vs EMA200 128.78",
+      "rsi_above_50": "RSI(14) 58.15 vs 50",
+      "macd_bullish": "MACD 2.09 vs signal 2.61",
+      "adx_trending_up": "ADX(14) 32.46 vs 20, +DI 24.46 vs -DI 17.20",
+      "price_above_vwap20": "Close 134.00 vs 20d VWAP 132.50",
+      "price_above_bb_mid": "Close 134.00 vs BB mid 132.18"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "adx_trending_up"
+      "adx_trending_up",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:12:03.015474+00:00"
+  "updated_at": "2026-12-07T23:59:44.893454+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Oil & Natural Gas Corporation",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 222.13,
-    "prev_close": 223.44,
-    "change_pct": -0.5862871464375234,
-    "ema20": 224.6525810965351,
-    "ema50": 227.68662538630912,
-    "ema200": 241.14762110305787,
-    "rsi14": 43.39436212597959,
-    "macd": -1.6662774311617738,
-    "macd_signal": -1.4412049378758565,
-    "atr14": 3.699159014420799,
-    "adx14": 23.33869240405491,
-    "adx_pos": 12.159937366842897,
-    "adx_neg": 22.238430231732607,
-    "bb_high": 234.15686825293636,
-    "bb_low": 217.1471317470636,
-    "bb_mid": 225.652,
-    "vwap20": 226.43387959513788,
+    "date": "2026-12-07",
+    "close": 225.98,
+    "prev_close": 222.13,
+    "change_pct": 1.7332192860036888,
+    "ema20": 224.77900194448404,
+    "ema50": 227.61969116421437,
+    "ema200": 240.92519172159686,
+    "rsi14": 51.082658839665044,
+    "macd": -1.3532757863419533,
+    "macd_signal": -1.4236191074407463,
+    "atr14": 3.754219084833754,
+    "adx14": 22.45615236613443,
+    "adx_pos": 16.319925200641475,
+    "adx_neg": 20.34711464179004,
+    "bb_high": 233.39784187770698,
+    "bb_low": 217.32815812229296,
+    "bb_mid": 225.36299999999997,
+    "vwap20": 226.0127119689717,
     "high_52w": 307.5,
     "low_52w": 218.53,
-    "volume": 6516360.0,
-    "avg_volume20": 13637478.9
+    "volume": 8378834.0,
+    "avg_volume20": 12680441.6
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 243.65,
-      "ema50": 274.51
-    },
     {
       "date": "2026-06-16",
       "close": 248.2,
@@ -626,36 +621,46 @@
       "date": "2026-12-04",
       "close": 222.13,
       "ema50": 227.69
+    },
+    {
+      "date": "2026-12-07",
+      "close": 225.98,
+      "ema50": 227.62
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
-      "macd_bullish": false,
+      "rsi_above_50": true,
+      "macd_bullish": true,
       "adx_trending_up": false,
       "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 222.13 vs EMA20 224.65",
-      "ema20_above_ema50": "EMA20 224.65 vs EMA50 227.69",
-      "ema50_above_ema200": "EMA50 227.69 vs EMA200 241.15",
-      "rsi_above_50": "RSI(14) 43.39 vs 50",
-      "macd_bullish": "MACD -1.67 vs signal -1.44",
-      "adx_trending_up": "ADX(14) 23.34 vs 20, +DI 12.16 vs -DI 22.24",
-      "price_above_vwap20": "Close 222.13 vs 20d VWAP 226.43",
-      "price_above_bb_mid": "Close 222.13 vs BB mid 225.65"
+      "price_above_ema20": "Close 225.98 vs EMA20 224.78",
+      "ema20_above_ema50": "EMA20 224.78 vs EMA50 227.62",
+      "ema50_above_ema200": "EMA50 227.62 vs EMA200 240.93",
+      "rsi_above_50": "RSI(14) 51.08 vs 50",
+      "macd_bullish": "MACD -1.35 vs signal -1.42",
+      "adx_trending_up": "ADX(14) 22.46 vs 20, +DI 16.32 vs -DI 20.35",
+      "price_above_vwap20": "Close 225.98 vs 20d VWAP 226.01",
+      "price_above_bb_mid": "Close 225.98 vs BB mid 225.36"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "price_above_ema20",
+      "rsi_above_50",
+      "macd_bullish",
+      "price_above_bb_mid"
+    ],
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:47:00.558320+00:00"
+  "updated_at": "2026-12-08T00:34:33.920198+00:00"
 }

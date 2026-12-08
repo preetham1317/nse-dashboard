@@ -3,35 +3,30 @@
   "name": "Bank of Baroda",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 289.0,
-    "prev_close": 276.85,
-    "change_pct": 4.388658118114494,
-    "ema20": 272.22330660629194,
-    "ema50": 259.06543058923006,
-    "ema200": 257.3199642426911,
-    "rsi14": 68.5607137733497,
-    "macd": 9.068802951091016,
-    "macd_signal": 9.482086632601513,
-    "atr14": 7.468424371294562,
-    "adx14": 39.36567623932298,
-    "adx_pos": 35.08819538636304,
-    "adx_neg": 13.013990395418542,
-    "bb_high": 294.4726325469342,
-    "bb_low": 253.77936745306573,
-    "bb_mid": 274.126,
-    "vwap20": 275.23158552016844,
+    "date": "2026-12-07",
+    "close": 292.35,
+    "prev_close": 289.0,
+    "change_pct": 1.1591695501730181,
+    "ema20": 274.14013454854995,
+    "ema50": 260.3707120602371,
+    "ema200": 257.706208087025,
+    "rsi14": 70.31224286908171,
+    "macd": 9.576901822824823,
+    "macd_signal": 9.501049670572602,
+    "atr14": 7.35639405914453,
+    "adx14": 39.98662613375201,
+    "adx_pos": 34.97148105416688,
+    "adx_neg": 12.268452929430751,
+    "bb_high": 294.9174168983404,
+    "bb_low": 257.53858310165964,
+    "bb_mid": 276.228,
+    "vwap20": 276.3837381931156,
     "high_52w": 325.5,
     "low_52w": 223.82,
-    "volume": 25976931.0,
-    "avg_volume20": 15203722.4
+    "volume": 7778811.0,
+    "avg_volume20": 15159825.95
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 276.05,
-      "ema50": 271.05
-    },
     {
       "date": "2026-06-16",
       "close": 275.35,
@@ -170,7 +165,7 @@
     {
       "date": "2026-07-24",
       "close": 246.45,
-      "ema50": 261.0
+      "ema50": 261.01
     },
     {
       "date": "2026-07-27",
@@ -205,7 +200,7 @@
     {
       "date": "2026-08-04",
       "close": 245.0,
-      "ema50": 256.7
+      "ema50": 256.71
     },
     {
       "date": "2026-08-05",
@@ -310,7 +305,7 @@
     {
       "date": "2026-09-02",
       "close": 241.2,
-      "ema50": 249.48
+      "ema50": 249.49
     },
     {
       "date": "2026-09-03",
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 289.0,
       "ema50": 259.07
+    },
+    {
+      "date": "2026-12-07",
+      "close": 292.35,
+      "ema50": 260.37
     }
   ],
   "flags": {
@@ -634,36 +634,37 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 289.00 vs EMA20 272.22",
-      "ema20_above_ema50": "EMA20 272.22 vs EMA50 259.07",
-      "ema50_above_ema200": "EMA50 259.07 vs EMA200 257.32",
-      "rsi_above_50": "RSI(14) 68.56 vs 50",
-      "macd_bullish": "MACD 9.07 vs signal 9.48",
-      "adx_trending_up": "ADX(14) 39.37 vs 20, +DI 35.09 vs -DI 13.01",
-      "price_above_vwap20": "Close 289.00 vs 20d VWAP 275.23",
-      "price_above_bb_mid": "Close 289.00 vs BB mid 274.13"
+      "price_above_ema20": "Close 292.35 vs EMA20 274.14",
+      "ema20_above_ema50": "EMA20 274.14 vs EMA50 260.37",
+      "ema50_above_ema200": "EMA50 260.37 vs EMA200 257.71",
+      "rsi_above_50": "RSI(14) 70.31 vs 50",
+      "macd_bullish": "MACD 9.58 vs signal 9.50",
+      "adx_trending_up": "ADX(14) 39.99 vs 20, +DI 34.97 vs -DI 12.27",
+      "price_above_vwap20": "Close 292.35 vs 20d VWAP 276.38",
+      "price_above_bb_mid": "Close 292.35 vs BB mid 276.23"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
+      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 8,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:08:18.799146+00:00"
+  "updated_at": "2026-12-07T23:55:58.119061+00:00"
 }

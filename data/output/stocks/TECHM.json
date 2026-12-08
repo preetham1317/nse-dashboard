@@ -3,35 +3,30 @@
   "name": "Tech Mahindra",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 913.9,
-    "prev_close": 896.0,
-    "change_pct": 1.9977678571428545,
-    "ema20": 1437.2076426406609,
-    "ema50": 1570.208585357264,
-    "ema200": 1557.8557257908028,
-    "rsi14": 16.461760263635554,
-    "macd": -198.52280590800706,
-    "macd_signal": -90.39179069852595,
-    "atr14": 89.08674124088303,
-    "adx14": 37.965789284603545,
-    "adx_pos": 11.393368875379425,
-    "adx_neg": 61.70290188109049,
-    "bb_high": 2323.9845156192014,
-    "bb_low": 814.8804843807986,
-    "bb_mid": 1569.4325000000001,
-    "vwap20": 1391.991735477005,
+    "date": "2026-12-07",
+    "close": 963.05,
+    "prev_close": 913.9,
+    "change_pct": 5.3780501148922175,
+    "ema20": 1392.0497719129787,
+    "ema50": 1546.3984365553815,
+    "ema200": 1551.8682470937538,
+    "rsi14": 20.914569001404757,
+    "macd": -210.22771442844123,
+    "macd_signal": -114.3589754443581,
+    "atr14": 86.30197401013925,
+    "adx14": 39.63903281271262,
+    "adx_pos": 14.14880346393113,
+    "adx_neg": 59.144348102205,
+    "bb_high": 2314.4966719283184,
+    "bb_low": 737.5733280716815,
+    "bb_mid": 1526.035,
+    "vwap20": 1298.9925997627038,
     "high_52w": 1869.4,
     "low_52w": 886.5,
-    "volume": 5691016.0,
-    "avg_volume20": 2654797.3
+    "volume": 11016014.0,
+    "avg_volume20": 3105768.2
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 1425.6,
-      "ema50": 1456.71
-    },
     {
       "date": "2026-06-16",
       "close": 1446.8,
@@ -80,7 +75,7 @@
     {
       "date": "2026-06-30",
       "close": 1404.7,
-      "ema50": 1449.38
+      "ema50": 1449.37
     },
     {
       "date": "2026-07-01",
@@ -120,12 +115,12 @@
     {
       "date": "2026-07-10",
       "close": 1454.8,
-      "ema50": 1441.77
+      "ema50": 1441.76
     },
     {
       "date": "2026-07-13",
       "close": 1504.5,
-      "ema50": 1444.23
+      "ema50": 1444.22
     },
     {
       "date": "2026-07-14",
@@ -200,7 +195,7 @@
     {
       "date": "2026-08-03",
       "close": 1649.0,
-      "ema50": 1510.02
+      "ema50": 1510.01
     },
     {
       "date": "2026-08-04",
@@ -626,13 +621,18 @@
       "date": "2026-12-04",
       "close": 913.9,
       "ema50": 1570.21
+    },
+    {
+      "date": "2026-12-07",
+      "close": 963.05,
+      "ema50": 1546.4
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": false,
       "ema20_above_ema50": false,
-      "ema50_above_ema200": true,
+      "ema50_above_ema200": false,
       "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
@@ -640,24 +640,22 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 913.90 vs EMA20 1,437.21",
-      "ema20_above_ema50": "EMA20 1,437.21 vs EMA50 1,570.21",
-      "ema50_above_ema200": "EMA50 1,570.21 vs EMA200 1,557.86",
-      "rsi_above_50": "RSI(14) 16.46 vs 50",
-      "macd_bullish": "MACD -198.52 vs signal -90.39",
-      "adx_trending_up": "ADX(14) 37.97 vs 20, +DI 11.39 vs -DI 61.70",
-      "price_above_vwap20": "Close 913.90 vs 20d VWAP 1,391.99",
-      "price_above_bb_mid": "Close 913.90 vs BB mid 1,569.43"
+      "price_above_ema20": "Close 963.05 vs EMA20 1,392.05",
+      "ema20_above_ema50": "EMA20 1,392.05 vs EMA50 1,546.40",
+      "ema50_above_ema200": "EMA50 1,546.40 vs EMA200 1,551.87",
+      "rsi_above_50": "RSI(14) 20.91 vs 50",
+      "macd_bullish": "MACD -210.23 vs signal -114.36",
+      "adx_trending_up": "ADX(14) 39.64 vs 20, +DI 14.15 vs -DI 59.14",
+      "price_above_vwap20": "Close 963.05 vs 20d VWAP 1,298.99",
+      "price_above_bb_mid": "Close 963.05 vs BB mid 1,526.04"
     },
-    "flags_on": [
-      "ema50_above_ema200"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T20:00:50.273504+00:00"
+  "updated_at": "2026-12-08T00:49:04.854206+00:00"
 }

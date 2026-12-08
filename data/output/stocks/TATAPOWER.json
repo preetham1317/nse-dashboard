@@ -3,35 +3,30 @@
   "name": "Tata Power",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-04",
-    "close": 323.0,
-    "prev_close": 327.0,
-    "change_pct": -1.2232415902140672,
-    "ema20": 334.5787290585398,
-    "ema50": 345.38260754667397,
-    "ema200": 369.613937306889,
-    "rsi14": 35.66413780167778,
-    "macd": -7.432188708631315,
-    "macd_signal": -6.4375160075946285,
-    "atr14": 7.982342565142366,
-    "adx14": 21.48437081596947,
-    "adx_pos": 15.619696172349308,
-    "adx_neg": 27.120167765284116,
-    "bb_high": 364.98044111803875,
-    "bb_low": 311.3095588819613,
-    "bb_mid": 338.14500000000004,
-    "vwap20": 340.73387264204797,
+    "date": "2026-12-07",
+    "close": 329.0,
+    "prev_close": 323.0,
+    "change_pct": 1.8575851393188854,
+    "ema20": 334.04742152915503,
+    "ema50": 344.74015220527156,
+    "ema200": 369.2059156803833,
+    "rsi14": 42.39838827685576,
+    "macd": -6.951376856821128,
+    "macd_signal": -6.5402881774432124,
+    "atr14": 7.855032382008498,
+    "adx14": 21.662134077403483,
+    "adx_pos": 15.693878678271131,
+    "adx_neg": 25.591165792547844,
+    "bb_high": 363.2403521103109,
+    "bb_low": 310.69964788968906,
+    "bb_mid": 336.96999999999997,
+    "vwap20": 339.48899873275985,
     "high_52w": 464.9,
     "low_52w": 319.1,
-    "volume": 4830487.0,
-    "avg_volume20": 8462292.95
+    "volume": 4429341.0,
+    "avg_volume20": 8179533.9
   },
   "price_history": [
-    {
-      "date": "2026-06-15",
-      "close": 404.1,
-      "ema50": 409.76
-    },
     {
       "date": "2026-06-16",
       "close": 402.25,
@@ -626,6 +621,11 @@
       "date": "2026-12-04",
       "close": 323.0,
       "ema50": 345.38
+    },
+    {
+      "date": "2026-12-07",
+      "close": 329.0,
+      "ema50": 344.74
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 323.00 vs EMA20 334.58",
-      "ema20_above_ema50": "EMA20 334.58 vs EMA50 345.38",
-      "ema50_above_ema200": "EMA50 345.38 vs EMA200 369.61",
-      "rsi_above_50": "RSI(14) 35.66 vs 50",
-      "macd_bullish": "MACD -7.43 vs signal -6.44",
-      "adx_trending_up": "ADX(14) 21.48 vs 20, +DI 15.62 vs -DI 27.12",
-      "price_above_vwap20": "Close 323.00 vs 20d VWAP 340.73",
-      "price_above_bb_mid": "Close 323.00 vs BB mid 338.15"
+      "price_above_ema20": "Close 329.00 vs EMA20 334.05",
+      "ema20_above_ema50": "EMA20 334.05 vs EMA50 344.74",
+      "ema50_above_ema200": "EMA50 344.74 vs EMA200 369.21",
+      "rsi_above_50": "RSI(14) 42.40 vs 50",
+      "macd_bullish": "MACD -6.95 vs signal -6.54",
+      "adx_trending_up": "ADX(14) 21.66 vs 20, +DI 15.69 vs -DI 25.59",
+      "price_above_vwap20": "Close 329.00 vs 20d VWAP 339.49",
+      "price_above_bb_mid": "Close 329.00 vs BB mid 336.97"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-04T19:59:20.430701+00:00"
+  "updated_at": "2026-12-08T00:47:32.529462+00:00"
 }

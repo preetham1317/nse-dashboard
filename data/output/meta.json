@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T19:00:24.829128+00:00",
+  "run_at": "2026-12-07T23:47:59.695610+00:00",
   "symbols": {
     "AARTIIND": {
       "status": "ok",
@@ -440,8 +440,11 @@
       "shareholding_available": false
     },
     "HFCL": {
-      "status": "skipped",
-      "reason": "no symboltoken found"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "HGINFRA": {
       "status": "ok",
@@ -1265,7 +1268,7 @@
   },
   "summary": {
     "total": 184,
-    "ok": 175,
-    "skipped": 9
+    "ok": 176,
+    "skipped": 8
   }
 }
