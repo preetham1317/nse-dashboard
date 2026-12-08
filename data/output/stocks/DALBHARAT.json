@@ -3,35 +3,30 @@
   "name": "Dalmia Bharat",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1439.8,
-    "prev_close": 1452.3,
-    "change_pct": -0.8607037113544034,
-    "ema20": 1498.2781186091586,
-    "ema50": 1554.246262393848,
-    "ema200": 1759.8331898463425,
-    "rsi14": 38.271410459940064,
-    "macd": -21.59163777448657,
-    "macd_signal": -16.744742369585722,
-    "atr14": 46.4290025484997,
-    "adx14": 16.915611701213688,
-    "adx_pos": 16.000120377248226,
-    "adx_neg": 25.593669608511632,
-    "bb_high": 1586.1563963830563,
-    "bb_low": 1423.3236036169442,
-    "bb_mid": 1504.7400000000002,
-    "vwap20": 1511.4696900694394,
+    "date": "2026-12-08",
+    "close": 1426.8,
+    "prev_close": 1439.8,
+    "change_pct": -0.9029031809973607,
+    "ema20": 1491.4706787416198,
+    "ema50": 1549.248369750952,
+    "ema200": 1756.5194267632944,
+    "rsi14": 36.67141900119443,
+    "macd": -24.742074829516923,
+    "macd_signal": -18.344208861571964,
+    "atr14": 45.826930937892584,
+    "adx14": 17.647072662787284,
+    "adx_pos": 15.052448401901742,
+    "adx_neg": 26.275490391175378,
+    "bb_high": 1589.564438472853,
+    "bb_low": 1413.2155615271467,
+    "bb_mid": 1501.3899999999999,
+    "vwap20": 1506.1090669908206,
     "high_52w": 2260.0,
     "low_52w": 1319.0,
-    "volume": 348320.0,
-    "avg_volume20": 198389.6
+    "volume": 307543.0,
+    "avg_volume20": 212903.05
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1709.6,
-      "ema50": 1800.18
-    },
     {
       "date": "2026-06-17",
       "close": 1723.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1439.8,
       "ema50": 1554.25
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1426.8,
+      "ema50": 1549.25
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,439.80 vs EMA20 1,498.28",
-      "ema20_above_ema50": "EMA20 1,498.28 vs EMA50 1,554.25",
-      "ema50_above_ema200": "EMA50 1,554.25 vs EMA200 1,759.83",
-      "rsi_above_50": "RSI(14) 38.27 vs 50",
-      "macd_bullish": "MACD -21.59 vs signal -16.74",
-      "adx_trending_up": "ADX(14) 16.92 vs 20, +DI 16.00 vs -DI 25.59",
-      "price_above_vwap20": "Close 1,439.80 vs 20d VWAP 1,511.47",
-      "price_above_bb_mid": "Close 1,439.80 vs BB mid 1,504.74"
+      "price_above_ema20": "Close 1,426.80 vs EMA20 1,491.47",
+      "ema20_above_ema50": "EMA20 1,491.47 vs EMA50 1,549.25",
+      "ema50_above_ema200": "EMA50 1,549.25 vs EMA200 1,756.52",
+      "rsi_above_50": "RSI(14) 36.67 vs 50",
+      "macd_bullish": "MACD -24.74 vs signal -18.34",
+      "adx_trending_up": "ADX(14) 17.65 vs 20, +DI 15.05 vs -DI 26.28",
+      "price_above_vwap20": "Close 1,426.80 vs 20d VWAP 1,506.11",
+      "price_above_bb_mid": "Close 1,426.80 vs BB mid 1,501.39"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:03:53.920341+00:00"
+  "updated_at": "2026-12-08T22:11:41.927029+00:00"
 }

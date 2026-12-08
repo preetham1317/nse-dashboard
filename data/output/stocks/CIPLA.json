@@ -3,35 +3,30 @@
   "name": "Cipla Ltd",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1488.0,
-    "prev_close": 1470.0,
-    "change_pct": 1.2244897959183674,
-    "ema20": 1431.7848270364245,
-    "ema50": 1405.7775398179122,
-    "ema200": 1402.7494170514303,
-    "rsi14": 69.14511356179601,
-    "macd": 24.188353719334373,
-    "macd_signal": 19.693497692301737,
-    "atr14": 29.674504450023495,
-    "adx14": 29.750979567232008,
-    "adx_pos": 27.628822286015787,
-    "adx_neg": 8.4624854137408,
-    "bb_high": 1483.4026056455127,
-    "bb_low": 1371.7673943544874,
-    "bb_mid": 1427.585,
-    "vwap20": 1435.2628008213119,
+    "date": "2026-12-08",
+    "close": 1498.9,
+    "prev_close": 1488.0,
+    "change_pct": 0.7325268817204362,
+    "ema20": 1438.1767482710507,
+    "ema50": 1409.4294010015235,
+    "ema200": 1403.7061392698242,
+    "rsi14": 70.9768082479488,
+    "macd": 26.5142507126277,
+    "macd_signal": 21.05764829636693,
+    "atr14": 29.84775413216467,
+    "adx14": 31.64986615400907,
+    "adx_pos": 27.971309898283288,
+    "adx_neg": 7.812410703213896,
+    "bb_high": 1495.0983932343001,
+    "bb_low": 1369.3816067656999,
+    "bb_mid": 1432.24,
+    "vwap20": 1438.354213380209,
     "high_52w": 1539.7,
     "low_52w": 1165.7,
-    "volume": 2580079.0,
-    "avg_volume20": 1891007.7
+    "volume": 1827883.0,
+    "avg_volume20": 1979137.0
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1373.2,
-      "ema50": 1357.17
-    },
     {
       "date": "2026-06-17",
       "close": 1350.8,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1488.0,
       "ema50": 1405.78
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1498.9,
+      "ema50": 1409.43
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,488.00 vs EMA20 1,431.78",
-      "ema20_above_ema50": "EMA20 1,431.78 vs EMA50 1,405.78",
-      "ema50_above_ema200": "EMA50 1,405.78 vs EMA200 1,402.75",
-      "rsi_above_50": "RSI(14) 69.15 vs 50",
-      "macd_bullish": "MACD 24.19 vs signal 19.69",
-      "adx_trending_up": "ADX(14) 29.75 vs 20, +DI 27.63 vs -DI 8.46",
-      "price_above_vwap20": "Close 1,488.00 vs 20d VWAP 1,435.26",
-      "price_above_bb_mid": "Close 1,488.00 vs BB mid 1,427.59"
+      "price_above_ema20": "Close 1,498.90 vs EMA20 1,438.18",
+      "ema20_above_ema50": "EMA20 1,438.18 vs EMA50 1,409.43",
+      "ema50_above_ema200": "EMA50 1,409.43 vs EMA200 1,403.71",
+      "rsi_above_50": "RSI(14) 70.98 vs 50",
+      "macd_bullish": "MACD 26.51 vs signal 21.06",
+      "adx_trending_up": "ADX(14) 31.65 vs 20, +DI 27.97 vs -DI 7.81",
+      "price_above_vwap20": "Close 1,498.90 vs 20d VWAP 1,438.35",
+      "price_above_bb_mid": "Close 1,498.90 vs BB mid 1,432.24"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:01:15.325222+00:00"
+  "updated_at": "2026-12-08T22:09:05.529266+00:00"
 }

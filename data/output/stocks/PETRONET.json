@@ -3,35 +3,30 @@
   "name": "Petronet LNG",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 336.9,
-    "prev_close": 345.0,
-    "change_pct": -2.347826086956528,
-    "ema20": 326.9781390013829,
-    "ema50": 313.08607103503033,
-    "ema200": 292.39435845854496,
-    "rsi14": 61.37541295339091,
-    "macd": 8.321985738059425,
-    "macd_signal": 8.263286397525292,
-    "atr14": 7.650960225276874,
-    "adx14": 32.089567177595306,
-    "adx_pos": 27.20904445281322,
-    "adx_neg": 10.626274704837309,
-    "bb_high": 341.8474242127593,
-    "bb_low": 316.11757578724075,
-    "bb_mid": 328.9825,
-    "vwap20": 330.11754159029834,
+    "date": "2026-12-08",
+    "close": 339.6,
+    "prev_close": 336.9,
+    "change_pct": 0.8014247551202274,
+    "ema20": 328.1802210012512,
+    "ema50": 314.12583295522523,
+    "ema200": 292.8640663345793,
+    "rsi14": 63.00887253226034,
+    "macd": 8.32351128707603,
+    "macd_signal": 8.27533137543544,
+    "atr14": 7.504463066328527,
+    "adx14": 32.928084446816136,
+    "adx_pos": 25.75875844502813,
+    "adx_neg": 10.059877103259177,
+    "bb_high": 342.06136886767786,
+    "bb_low": 318.41363113232217,
+    "bb_mid": 330.2375,
+    "vwap20": 330.5055819349402,
     "high_52w": 345.0,
     "low_52w": 235.35,
-    "volume": 5359813.0,
-    "avg_volume20": 3401795.95
+    "volume": 2436279.0,
+    "avg_volume20": 3511643.7
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 290.55,
-      "ema50": 274.23
-    },
     {
       "date": "2026-06-17",
       "close": 292.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 336.9,
       "ema50": 313.09
+    },
+    {
+      "date": "2026-12-08",
+      "close": 339.6,
+      "ema50": 314.13
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 336.90 vs EMA20 326.98",
-      "ema20_above_ema50": "EMA20 326.98 vs EMA50 313.09",
-      "ema50_above_ema200": "EMA50 313.09 vs EMA200 292.39",
-      "rsi_above_50": "RSI(14) 61.38 vs 50",
-      "macd_bullish": "MACD 8.32 vs signal 8.26",
-      "adx_trending_up": "ADX(14) 32.09 vs 20, +DI 27.21 vs -DI 10.63",
-      "price_above_vwap20": "Close 336.90 vs 20d VWAP 330.12",
-      "price_above_bb_mid": "Close 336.90 vs BB mid 328.98"
+      "price_above_ema20": "Close 339.60 vs EMA20 328.18",
+      "ema20_above_ema50": "EMA20 328.18 vs EMA50 314.13",
+      "ema50_above_ema200": "EMA50 314.13 vs EMA200 292.86",
+      "rsi_above_50": "RSI(14) 63.01 vs 50",
+      "macd_bullish": "MACD 8.32 vs signal 8.28",
+      "adx_trending_up": "ADX(14) 32.93 vs 20, +DI 25.76 vs -DI 10.06",
+      "price_above_vwap20": "Close 339.60 vs 20d VWAP 330.51",
+      "price_above_bb_mid": "Close 339.60 vs BB mid 330.24"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:35:41.745920+00:00"
+  "updated_at": "2026-12-08T22:43:01.000122+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Sun Pharma",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1915.0,
-    "prev_close": 1872.4,
-    "change_pct": 2.2751548814355855,
-    "ema20": 1884.2320019800875,
-    "ema50": 1859.8445623399991,
-    "ema200": 1825.446369399578,
-    "rsi14": 56.61205128557931,
-    "macd": 21.703642833776485,
-    "macd_signal": 24.161287623050193,
-    "atr14": 42.38052406666241,
-    "adx14": 32.42128949724019,
-    "adx_pos": 22.127287863150567,
-    "adx_neg": 13.421705549524066,
-    "bb_high": 1944.2015196655043,
-    "bb_low": 1848.2084803344956,
-    "bb_mid": 1896.205,
-    "vwap20": 1901.7167390838842,
+    "date": "2026-12-08",
+    "close": 1920.0,
+    "prev_close": 1915.0,
+    "change_pct": 0.26109660574412535,
+    "ema20": 1887.638477981984,
+    "ema50": 1862.2035991109797,
+    "ema200": 1826.387201544856,
+    "rsi14": 57.305977395982715,
+    "macd": 21.910591288912656,
+    "macd_signal": 23.711148356222687,
+    "atr14": 42.41048663332938,
+    "adx14": 32.62839687571473,
+    "adx_pos": 26.056491403930202,
+    "adx_neg": 12.454207307735642,
+    "bb_high": 1944.890585058933,
+    "bb_low": 1848.0194149410668,
+    "bb_mid": 1896.455,
+    "vwap20": 1902.6308405697494,
     "high_52w": 2046.9,
     "low_52w": 1583.7,
-    "volume": 1774682.0,
-    "avg_volume20": 2061721.95
+    "volume": 1704819.0,
+    "avg_volume20": 2098379.9
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1800.7,
-      "ema50": 1792.35
-    },
     {
       "date": "2026-06-17",
       "close": 1820.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1915.0,
       "ema50": 1859.84
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1920.0,
+      "ema50": 1862.2
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,915.00 vs EMA20 1,884.23",
-      "ema20_above_ema50": "EMA20 1,884.23 vs EMA50 1,859.84",
-      "ema50_above_ema200": "EMA50 1,859.84 vs EMA200 1,825.45",
-      "rsi_above_50": "RSI(14) 56.61 vs 50",
-      "macd_bullish": "MACD 21.70 vs signal 24.16",
-      "adx_trending_up": "ADX(14) 32.42 vs 20, +DI 22.13 vs -DI 13.42",
-      "price_above_vwap20": "Close 1,915.00 vs 20d VWAP 1,901.72",
-      "price_above_bb_mid": "Close 1,915.00 vs BB mid 1,896.20"
+      "price_above_ema20": "Close 1,920.00 vs EMA20 1,887.64",
+      "ema20_above_ema50": "EMA20 1,887.64 vs EMA50 1,862.20",
+      "ema50_above_ema200": "EMA50 1,862.20 vs EMA200 1,826.39",
+      "rsi_above_50": "RSI(14) 57.31 vs 50",
+      "macd_bullish": "MACD 21.91 vs signal 23.71",
+      "adx_trending_up": "ADX(14) 32.63 vs 20, +DI 26.06 vs -DI 12.45",
+      "price_above_vwap20": "Close 1,920.00 vs 20d VWAP 1,902.63",
+      "price_above_bb_mid": "Close 1,920.00 vs BB mid 1,896.45"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:45:09.739567+00:00"
+  "updated_at": "2026-12-08T22:52:19.260607+00:00"
 }

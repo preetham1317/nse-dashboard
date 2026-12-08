@@ -3,35 +3,30 @@
   "name": "Indian Railway Finance Corporation",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 80.0,
-    "prev_close": 79.57,
-    "change_pct": 0.540404675128826,
-    "ema20": 80.95388135455443,
-    "ema50": 80.87690028785815,
-    "ema200": 90.95703279238944,
-    "rsi14": 47.28257693565601,
-    "macd": 0.18921106115085706,
-    "macd_signal": 0.6518015293230691,
-    "atr14": 2.129547178587296,
-    "adx14": 19.05176584252724,
-    "adx_pos": 20.12206963061333,
-    "adx_neg": 22.812547971149755,
-    "bb_high": 85.95086070981385,
-    "bb_low": 78.42713929018613,
-    "bb_mid": 82.189,
-    "vwap20": 83.6407928309094,
+    "date": "2026-12-08",
+    "close": 79.95,
+    "prev_close": 80.0,
+    "change_pct": -0.06249999999999645,
+    "ema20": 80.85827360650163,
+    "ema50": 80.84055125696176,
+    "ema200": 90.8475100780373,
+    "rsi14": 47.11880672439921,
+    "macd": 0.09199624991747157,
+    "macd_signal": 0.5398404734419496,
+    "atr14": 2.0738652372596316,
+    "adx14": 17.693845031013627,
+    "adx_pos": 21.769621442171573,
+    "adx_neg": 21.751832273695044,
+    "bb_high": 85.97092405820928,
+    "bb_low": 78.37307594179072,
+    "bb_mid": 82.172,
+    "vwap20": 83.59236061725663,
     "high_52w": 137.17,
     "low_52w": 73.05,
-    "volume": 5098662.0,
-    "avg_volume20": 14572469.4
+    "volume": 7322115.0,
+    "avg_volume20": 14750507.55
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 97.63,
-      "ema50": 99.46
-    },
     {
       "date": "2026-06-17",
       "close": 100.44,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 80.0,
       "ema50": 80.88
+    },
+    {
+      "date": "2026-12-08",
+      "close": 79.95,
+      "ema50": 80.84
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 80.00 vs EMA20 80.95",
-      "ema20_above_ema50": "EMA20 80.95 vs EMA50 80.88",
-      "ema50_above_ema200": "EMA50 80.88 vs EMA200 90.96",
-      "rsi_above_50": "RSI(14) 47.28 vs 50",
-      "macd_bullish": "MACD 0.19 vs signal 0.65",
-      "adx_trending_up": "ADX(14) 19.05 vs 20, +DI 20.12 vs -DI 22.81",
-      "price_above_vwap20": "Close 80.00 vs 20d VWAP 83.64",
-      "price_above_bb_mid": "Close 80.00 vs BB mid 82.19"
+      "price_above_ema20": "Close 79.95 vs EMA20 80.86",
+      "ema20_above_ema50": "EMA20 80.86 vs EMA50 80.84",
+      "ema50_above_ema200": "EMA50 80.84 vs EMA200 90.85",
+      "rsi_above_50": "RSI(14) 47.12 vs 50",
+      "macd_bullish": "MACD 0.09 vs signal 0.54",
+      "adx_trending_up": "ADX(14) 17.69 vs 20, +DI 21.77 vs -DI 21.75",
+      "price_above_vwap20": "Close 79.95 vs 20d VWAP 83.59",
+      "price_above_bb_mid": "Close 79.95 vs BB mid 82.17"
     },
     "flags_on": [
       "ema20_above_ema50"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:18:17.447662+00:00"
+  "updated_at": "2026-12-08T22:25:50.716922+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Oracle Financial Services Software",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 9744.0,
-    "prev_close": 9453.0,
-    "change_pct": 3.078387813392574,
-    "ema20": 9718.643477983771,
-    "ema50": 10083.411404637274,
-    "ema200": 9954.48458622296,
-    "rsi14": 48.35056452318251,
-    "macd": -157.61345726144282,
-    "macd_signal": -188.50014166374737,
-    "atr14": 285.0362503395355,
-    "adx14": 25.035136304145965,
-    "adx_pos": 21.0706544669436,
-    "adx_neg": 22.206387827524686,
-    "bb_high": 10240.657022915824,
-    "bb_low": 9212.942977084174,
-    "bb_mid": 9726.8,
-    "vwap20": 9675.479422564424,
+    "date": "2026-12-08",
+    "close": 9700.0,
+    "prev_close": 9744.0,
+    "change_pct": -0.45155993431855496,
+    "ema20": 9716.867908651982,
+    "ema50": 10068.37566327895,
+    "ema200": 9951.952401285418,
+    "rsi14": 47.25758082587109,
+    "macd": -140.8400722813294,
+    "macd_signal": -178.9681277872638,
+    "atr14": 284.10508960099725,
+    "adx14": 23.382801041319556,
+    "adx_pos": 21.49021299502146,
+    "adx_neg": 20.68780048831497,
+    "bb_high": 10183.21818866024,
+    "bb_low": 9226.731811339761,
+    "bb_mid": 9704.975,
+    "vwap20": 9675.595845638143,
     "high_52w": 12540.0,
     "low_52w": 6234.5,
-    "volume": 150074.0,
-    "avg_volume20": 171613.95
+    "volume": 142747.0,
+    "avg_volume20": 178317.8
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 9500.5,
-      "ema50": 9068.02
-    },
     {
       "date": "2026-06-17",
       "close": 9444.5,
@@ -626,42 +621,46 @@
       "date": "2026-12-07",
       "close": 9744.0,
       "ema50": 10083.41
+    },
+    {
+      "date": "2026-12-08",
+      "close": 9700.0,
+      "ema50": 10068.38
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": true,
       "rsi_above_50": false,
       "macd_bullish": true,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 9,744.00 vs EMA20 9,718.64",
-      "ema20_above_ema50": "EMA20 9,718.64 vs EMA50 10,083.41",
-      "ema50_above_ema200": "EMA50 10,083.41 vs EMA200 9,954.48",
-      "rsi_above_50": "RSI(14) 48.35 vs 50",
-      "macd_bullish": "MACD -157.61 vs signal -188.50",
-      "adx_trending_up": "ADX(14) 25.04 vs 20, +DI 21.07 vs -DI 22.21",
-      "price_above_vwap20": "Close 9,744.00 vs 20d VWAP 9,675.48",
-      "price_above_bb_mid": "Close 9,744.00 vs BB mid 9,726.80"
+      "price_above_ema20": "Close 9,700.00 vs EMA20 9,716.87",
+      "ema20_above_ema50": "EMA20 9,716.87 vs EMA50 10,068.38",
+      "ema50_above_ema200": "EMA50 10,068.38 vs EMA200 9,951.95",
+      "rsi_above_50": "RSI(14) 47.26 vs 50",
+      "macd_bullish": "MACD -140.84 vs signal -178.97",
+      "adx_trending_up": "ADX(14) 23.38 vs 20, +DI 21.49 vs -DI 20.69",
+      "price_above_vwap20": "Close 9,700.00 vs 20d VWAP 9,675.60",
+      "price_above_bb_mid": "Close 9,700.00 vs BB mid 9,704.98"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema50_above_ema200",
       "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up",
+      "price_above_vwap20"
     ],
-    "flag_count": 5,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:33:48.510349+00:00"
+  "updated_at": "2026-12-08T22:41:09.291090+00:00"
 }

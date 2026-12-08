@@ -3,35 +3,30 @@
   "name": "Brigade Enterprises",
   "sector": "Realty",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 605.35,
-    "prev_close": 602.25,
-    "change_pct": 0.5147364051473678,
-    "ema20": 591.0763428118621,
-    "ema50": 582.0175725172293,
-    "ema200": 586.1683655093415,
-    "rsi14": 58.425650936472806,
-    "macd": 13.770997283835982,
-    "macd_signal": 11.007000231379633,
-    "atr14": 23.71649189056844,
-    "adx14": 30.60908938757138,
-    "adx_pos": 21.672934707597072,
-    "adx_neg": 11.89859901381101,
-    "bb_high": 641.7542662705513,
-    "bb_low": 525.3207337294488,
-    "bb_mid": 583.5375,
-    "vwap20": 595.1129076618234,
+    "date": "2026-12-08",
+    "close": 630.6,
+    "prev_close": 608.15,
+    "change_pct": 3.691523472827435,
+    "ema20": 595.0817704805737,
+    "ema50": 584.0282636372765,
+    "ema200": 586.6380548008256,
+    "rsi14": 65.98630907597644,
+    "macd": 15.314104760102282,
+    "macd_signal": 11.904159028862065,
+    "atr14": 23.940313898384982,
+    "adx14": 31.42290756359879,
+    "adx_pos": 26.799021281552456,
+    "adx_neg": 10.945402944385076,
+    "bb_high": 647.8210992144091,
+    "bb_low": 526.9439007855908,
+    "bb_mid": 587.3824999999999,
+    "vwap20": 596.7669724111953,
     "high_52w": 735.0,
     "low_52w": 450.75,
-    "volume": 114485.0,
-    "avg_volume20": 698982.65
+    "volume": 814373.0,
+    "avg_volume20": 737612.0
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 540.19,
-      "ema50": 523.57
-    },
     {
       "date": "2026-06-17",
       "close": 565.85,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-07",
-      "close": 605.35,
-      "ema50": 582.02
+      "close": 608.15,
+      "ema50": 582.13
+    },
+    {
+      "date": "2026-12-08",
+      "close": 630.6,
+      "ema50": 584.03
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 605.35 vs EMA20 591.08",
-      "ema20_above_ema50": "EMA20 591.08 vs EMA50 582.02",
-      "ema50_above_ema200": "EMA50 582.02 vs EMA200 586.17",
-      "rsi_above_50": "RSI(14) 58.43 vs 50",
-      "macd_bullish": "MACD 13.77 vs signal 11.01",
-      "adx_trending_up": "ADX(14) 30.61 vs 20, +DI 21.67 vs -DI 11.90",
-      "price_above_vwap20": "Close 605.35 vs 20d VWAP 595.11",
-      "price_above_bb_mid": "Close 605.35 vs BB mid 583.54"
+      "price_above_ema20": "Close 630.60 vs EMA20 595.08",
+      "ema20_above_ema50": "EMA20 595.08 vs EMA50 584.03",
+      "ema50_above_ema200": "EMA50 584.03 vs EMA200 586.64",
+      "rsi_above_50": "RSI(14) 65.99 vs 50",
+      "macd_bullish": "MACD 15.31 vs signal 11.90",
+      "adx_trending_up": "ADX(14) 31.42 vs 20, +DI 26.80 vs -DI 10.95",
+      "price_above_vwap20": "Close 630.60 vs 20d VWAP 596.77",
+      "price_above_bb_mid": "Close 630.60 vs BB mid 587.38"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:58:59.296571+00:00"
+  "updated_at": "2026-12-08T22:06:51.458791+00:00"
 }

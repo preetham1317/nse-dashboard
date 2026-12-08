@@ -3,35 +3,30 @@
   "name": "Infosys",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1221.9,
-    "prev_close": 1171.3,
-    "change_pct": 4.319986339964154,
-    "ema20": 1154.3359586950444,
-    "ema50": 1132.4433227620264,
-    "ema200": 1189.278035526258,
-    "rsi14": 63.65633854119977,
-    "macd": 15.661011122509535,
-    "macd_signal": 10.637413328878978,
-    "atr14": 35.26477232240465,
-    "adx14": 14.460600156119483,
-    "adx_pos": 30.229996391538112,
-    "adx_neg": 15.54742727979763,
-    "bb_high": 1212.0602997935832,
-    "bb_low": 1085.6397002064166,
-    "bb_mid": 1148.85,
-    "vwap20": 1150.447648140097,
+    "date": "2026-12-08",
+    "close": 1228.9,
+    "prev_close": 1221.9,
+    "change_pct": 0.5728783042802192,
+    "ema20": 1161.4372959621828,
+    "ema50": 1136.2259375556725,
+    "ema200": 1189.6722839289819,
+    "rsi14": 64.56756097900589,
+    "macd": 19.667874018506836,
+    "macd_signal": 12.443505466804549,
+    "atr14": 37.11014572794717,
+    "adx14": 16.470800323476404,
+    "adx_pos": 34.08521322777508,
+    "adx_neg": 13.718994288221994,
+    "bb_high": 1223.4143521588217,
+    "bb_low": 1080.0156478411782,
+    "bb_mid": 1151.715,
+    "vwap20": 1158.3794265776305,
     "high_52w": 1728.0,
     "low_52w": 980.4,
-    "volume": 15200229.0,
-    "avg_volume20": 10010491.4
+    "volume": 22316496.0,
+    "avg_volume20": 11076118.3
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1143.6,
-      "ema50": 1208.02
-    },
     {
       "date": "2026-06-17",
       "close": 1157.7,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1221.9,
       "ema50": 1132.44
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1228.9,
+      "ema50": 1136.23
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,221.90 vs EMA20 1,154.34",
-      "ema20_above_ema50": "EMA20 1,154.34 vs EMA50 1,132.44",
-      "ema50_above_ema200": "EMA50 1,132.44 vs EMA200 1,189.28",
-      "rsi_above_50": "RSI(14) 63.66 vs 50",
-      "macd_bullish": "MACD 15.66 vs signal 10.64",
-      "adx_trending_up": "ADX(14) 14.46 vs 20, +DI 30.23 vs -DI 15.55",
-      "price_above_vwap20": "Close 1,221.90 vs 20d VWAP 1,150.45",
-      "price_above_bb_mid": "Close 1,221.90 vs BB mid 1,148.85"
+      "price_above_ema20": "Close 1,228.90 vs EMA20 1,161.44",
+      "ema20_above_ema50": "EMA20 1,161.44 vs EMA50 1,136.23",
+      "ema50_above_ema200": "EMA50 1,136.23 vs EMA200 1,189.67",
+      "rsi_above_50": "RSI(14) 64.57 vs 50",
+      "macd_bullish": "MACD 19.67 vs signal 12.44",
+      "adx_trending_up": "ADX(14) 16.47 vs 20, +DI 34.09 vs -DI 13.72",
+      "price_above_vwap20": "Close 1,228.90 vs 20d VWAP 1,158.38",
+      "price_above_bb_mid": "Close 1,228.90 vs BB mid 1,151.71"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:16:23.890444+00:00"
+  "updated_at": "2026-12-08T22:23:59.185821+00:00"
 }

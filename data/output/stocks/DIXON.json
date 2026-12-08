@@ -3,35 +3,30 @@
   "name": "Dixon Technologies (India)",
   "sector": "Electronics",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 13477.0,
-    "prev_close": 12785.0,
-    "change_pct": 5.412592882283927,
-    "ema20": 12952.657291601276,
-    "ema50": 12869.039262485203,
-    "ema200": 13030.82776868757,
-    "rsi14": 58.630757904347504,
-    "macd": 179.83888699628733,
-    "macd_signal": 159.28847786879007,
-    "atr14": 466.8031749272665,
-    "adx14": 17.93426325572329,
-    "adx_pos": 21.77420229594059,
-    "adx_neg": 18.83448673744556,
-    "bb_high": 13492.108455331734,
-    "bb_low": 12495.391544668266,
-    "bb_mid": 12993.75,
-    "vwap20": 13024.862817248953,
+    "date": "2026-12-08",
+    "close": 13666.0,
+    "prev_close": 13477.0,
+    "change_pct": 1.402389255769088,
+    "ema20": 13020.594692401153,
+    "ema50": 12900.292624740685,
+    "ema200": 13037.14789039217,
+    "rsi14": 60.8028540228458,
+    "macd": 213.69138902359737,
+    "macd_signal": 170.16906009975153,
+    "atr14": 459.1029481467475,
+    "adx14": 17.936031962827727,
+    "adx_pos": 25.567789873913334,
+    "adx_neg": 17.78250034809668,
+    "bb_high": 13591.90569440254,
+    "bb_low": 12501.794305597461,
+    "bb_mid": 13046.85,
+    "vwap20": 13063.848659059051,
     "high_52w": 15000.0,
     "low_52w": 9600.0,
-    "volume": 668923.0,
-    "avg_volume20": 320800.9
+    "volume": 411295.0,
+    "avg_volume20": 339992.6
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 12235.0,
-      "ema50": 11280.34
-    },
     {
       "date": "2026-06-17",
       "close": 12833.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 13477.0,
       "ema50": 12869.04
+    },
+    {
+      "date": "2026-12-08",
+      "close": 13666.0,
+      "ema50": 12900.29
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 13,477.00 vs EMA20 12,952.66",
-      "ema20_above_ema50": "EMA20 12,952.66 vs EMA50 12,869.04",
-      "ema50_above_ema200": "EMA50 12,869.04 vs EMA200 13,030.83",
-      "rsi_above_50": "RSI(14) 58.63 vs 50",
-      "macd_bullish": "MACD 179.84 vs signal 159.29",
-      "adx_trending_up": "ADX(14) 17.93 vs 20, +DI 21.77 vs -DI 18.83",
-      "price_above_vwap20": "Close 13,477.00 vs 20d VWAP 13,024.86",
-      "price_above_bb_mid": "Close 13,477.00 vs BB mid 12,993.75"
+      "price_above_ema20": "Close 13,666.00 vs EMA20 13,020.59",
+      "ema20_above_ema50": "EMA20 13,020.59 vs EMA50 12,900.29",
+      "ema50_above_ema200": "EMA50 12,900.29 vs EMA200 13,037.15",
+      "rsi_above_50": "RSI(14) 60.80 vs 50",
+      "macd_bullish": "MACD 213.69 vs signal 170.17",
+      "adx_trending_up": "ADX(14) 17.94 vs 20, +DI 25.57 vs -DI 17.78",
+      "price_above_vwap20": "Close 13,666.00 vs 20d VWAP 13,063.85",
+      "price_above_bb_mid": "Close 13,666.00 vs BB mid 13,046.85"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:05:24.698080+00:00"
+  "updated_at": "2026-12-08T22:13:11.331460+00:00"
 }

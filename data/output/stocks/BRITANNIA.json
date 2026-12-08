@@ -3,35 +3,30 @@
   "name": "Britannia Industries",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 4944.0,
-    "prev_close": 4898.0,
-    "change_pct": 0.9391588403429971,
-    "ema20": 4893.304534917031,
-    "ema50": 4896.762883064433,
-    "ema200": 5249.392467427229,
-    "rsi14": 53.41071855879589,
-    "macd": 36.7200969520909,
-    "macd_signal": 37.681590295418204,
-    "atr14": 124.16415807388206,
-    "adx14": 19.935447419208575,
-    "adx_pos": 24.802029006535065,
-    "adx_neg": 20.10544261599298,
-    "bb_high": 5138.066444027552,
-    "bb_low": 4615.983555972447,
-    "bb_mid": 4877.025,
-    "vwap20": 4931.626913267897,
+    "date": "2026-12-08",
+    "close": 4904.2,
+    "prev_close": 4944.0,
+    "change_pct": -0.8050161812297771,
+    "ema20": 4894.342198258266,
+    "ema50": 4897.054534708965,
+    "ema200": 5245.957716507555,
+    "rsi14": 51.224035098555625,
+    "macd": 32.87572625678877,
+    "macd_signal": 36.720417487692316,
+    "atr14": 123.53100392574764,
+    "adx14": 19.78112298647638,
+    "adx_pos": 26.878041124612658,
+    "adx_neg": 18.765028665571496,
+    "bb_high": 5140.661968096158,
+    "bb_low": 4625.708031903841,
+    "bb_mid": 4883.1849999999995,
+    "vwap20": 4932.797908125024,
     "high_52w": 6271.0,
     "low_52w": 4499.9,
-    "volume": 395938.0,
-    "avg_volume20": 375726.7
+    "volume": 345757.0,
+    "avg_volume20": 391110.85
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 5217.5,
-      "ema50": 5406.05
-    },
     {
       "date": "2026-06-17",
       "close": 5232.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 4944.0,
       "ema50": 4896.76
+    },
+    {
+      "date": "2026-12-08",
+      "close": 4904.2,
+      "ema50": 4897.05
     }
   ],
   "flags": {
@@ -636,31 +636,30 @@
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
+      "price_above_vwap20": false,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,944.00 vs EMA20 4,893.30",
-      "ema20_above_ema50": "EMA20 4,893.30 vs EMA50 4,896.76",
-      "ema50_above_ema200": "EMA50 4,896.76 vs EMA200 5,249.39",
-      "rsi_above_50": "RSI(14) 53.41 vs 50",
-      "macd_bullish": "MACD 36.72 vs signal 37.68",
-      "adx_trending_up": "ADX(14) 19.94 vs 20, +DI 24.80 vs -DI 20.11",
-      "price_above_vwap20": "Close 4,944.00 vs 20d VWAP 4,931.63",
-      "price_above_bb_mid": "Close 4,944.00 vs BB mid 4,877.02"
+      "price_above_ema20": "Close 4,904.20 vs EMA20 4,894.34",
+      "ema20_above_ema50": "EMA20 4,894.34 vs EMA50 4,897.05",
+      "ema50_above_ema200": "EMA50 4,897.05 vs EMA200 5,245.96",
+      "rsi_above_50": "RSI(14) 51.22 vs 50",
+      "macd_bullish": "MACD 32.88 vs signal 36.72",
+      "adx_trending_up": "ADX(14) 19.78 vs 20, +DI 26.88 vs -DI 18.77",
+      "price_above_vwap20": "Close 4,904.20 vs 20d VWAP 4,932.80",
+      "price_above_bb_mid": "Close 4,904.20 vs BB mid 4,883.18"
     },
     "flags_on": [
       "price_above_ema20",
       "rsi_above_50",
-      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 3,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-07T23:59:22.211003+00:00"
+  "updated_at": "2026-12-08T22:07:13.790582+00:00"
 }

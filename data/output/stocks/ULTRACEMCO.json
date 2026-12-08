@@ -3,35 +3,30 @@
   "name": "UltraTech Cement",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 12070.0,
-    "prev_close": 11869.0,
-    "change_pct": 1.6934872356559105,
-    "ema20": 12268.345132949627,
-    "ema50": 11895.953066733575,
-    "ema200": 11695.348547660971,
-    "rsi14": 48.08184955255373,
-    "macd": 158.86493260349562,
-    "macd_signal": 281.1616624031601,
-    "atr14": 276.33584827126305,
-    "adx14": 34.31745300106782,
-    "adx_pos": 17.959019133767306,
-    "adx_neg": 24.998281548142227,
-    "bb_high": 12977.194885386425,
-    "bb_low": 11903.805114613575,
-    "bb_mid": 12440.5,
-    "vwap20": 12468.829271196024,
+    "date": "2026-12-08",
+    "close": 12307.0,
+    "prev_close": 12070.0,
+    "change_pct": 1.963545981772991,
+    "ema20": 12272.026548859187,
+    "ema50": 11912.07255431265,
+    "ema200": 11701.434631763848,
+    "rsi14": 52.6866053157424,
+    "macd": 144.67033404140966,
+    "macd_signal": 253.86339673081002,
+    "atr14": 273.5261448233157,
+    "adx14": 31.929907944345107,
+    "adx_pos": 23.03654693482616,
+    "adx_neg": 23.451134400470426,
+    "bb_high": 12969.9294611614,
+    "bb_low": 11891.870538838599,
+    "bb_mid": 12430.9,
+    "vwap20": 12457.806163668765,
     "high_52w": 13110.0,
     "low_52w": 10325.0,
-    "volume": 109101.0,
-    "avg_volume20": 236341.1
+    "volume": 227078.0,
+    "avg_volume20": 245910.9
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 11391.0,
-      "ema50": 11459.34
-    },
     {
       "date": "2026-06-17",
       "close": 11373.0,
@@ -626,39 +621,46 @@
       "date": "2026-12-07",
       "close": 12070.0,
       "ema50": 11895.95
+    },
+    {
+      "date": "2026-12-08",
+      "close": 12307.0,
+      "ema50": 11912.07
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 12,070.00 vs EMA20 12,268.35",
-      "ema20_above_ema50": "EMA20 12,268.35 vs EMA50 11,895.95",
-      "ema50_above_ema200": "EMA50 11,895.95 vs EMA200 11,695.35",
-      "rsi_above_50": "RSI(14) 48.08 vs 50",
-      "macd_bullish": "MACD 158.86 vs signal 281.16",
-      "adx_trending_up": "ADX(14) 34.32 vs 20, +DI 17.96 vs -DI 25.00",
-      "price_above_vwap20": "Close 12,070.00 vs 20d VWAP 12,468.83",
-      "price_above_bb_mid": "Close 12,070.00 vs BB mid 12,440.50"
+      "price_above_ema20": "Close 12,307.00 vs EMA20 12,272.03",
+      "ema20_above_ema50": "EMA20 12,272.03 vs EMA50 11,912.07",
+      "ema50_above_ema200": "EMA50 11,912.07 vs EMA200 11,701.43",
+      "rsi_above_50": "RSI(14) 52.69 vs 50",
+      "macd_bullish": "MACD 144.67 vs signal 253.86",
+      "adx_trending_up": "ADX(14) 31.93 vs 20, +DI 23.04 vs -DI 23.45",
+      "price_above_vwap20": "Close 12,307.00 vs 20d VWAP 12,457.81",
+      "price_above_bb_mid": "Close 12,307.00 vs BB mid 12,430.90"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50"
     ],
-    "flag_count": 2,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:52:29.097501+00:00"
+  "updated_at": "2026-12-08T22:59:01.378411+00:00"
 }

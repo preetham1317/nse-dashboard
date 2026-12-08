@@ -3,35 +3,30 @@
   "name": "Ircon International",
   "sector": "Railways",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 106.93,
-    "prev_close": 107.57,
-    "change_pct": -0.5949614204703788,
-    "ema20": 108.03029602401982,
-    "ema50": 108.92185147668299,
-    "ema200": 126.24418555007243,
-    "rsi14": 47.81899529048672,
-    "macd": 0.4138970157174242,
-    "macd_signal": 0.6779817487398226,
-    "atr14": 3.42577021835834,
-    "adx14": 16.64909528375383,
-    "adx_pos": 19.226225195488958,
-    "adx_neg": 16.747749796878495,
-    "bb_high": 113.1435759632667,
-    "bb_low": 105.3634240367333,
-    "bb_mid": 109.2535,
-    "vwap20": 110.77337346520538,
+    "date": "2026-12-08",
+    "close": 106.96,
+    "prev_close": 106.93,
+    "change_pct": 0.028055737398285725,
+    "ema20": 107.92836306935126,
+    "ema50": 108.8449161246562,
+    "ema200": 126.05230310678813,
+    "rsi14": 47.891500290290566,
+    "macd": 0.2768805447971232,
+    "macd_signal": 0.5977615079512828,
+    "atr14": 3.3739294884756013,
+    "adx14": 16.486462492776493,
+    "adx_pos": 21.09113824803814,
+    "adx_neg": 15.790431872352586,
+    "bb_high": 113.17915717806764,
+    "bb_low": 105.1578428219324,
+    "bb_mid": 109.16850000000002,
+    "vwap20": 110.72964686908045,
     "high_52w": 186.44,
     "low_52w": 95.76,
-    "volume": 880519.0,
-    "avg_volume20": 2538435.45
+    "volume": 1093372.0,
+    "avg_volume20": 2563652.6
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 138.92,
-      "ema50": 140.94
-    },
     {
       "date": "2026-06-17",
       "close": 140.72,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 106.93,
       "ema50": 108.92
+    },
+    {
+      "date": "2026-12-08",
+      "close": 106.96,
+      "ema50": 108.84
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 106.93 vs EMA20 108.03",
-      "ema20_above_ema50": "EMA20 108.03 vs EMA50 108.92",
-      "ema50_above_ema200": "EMA50 108.92 vs EMA200 126.24",
-      "rsi_above_50": "RSI(14) 47.82 vs 50",
-      "macd_bullish": "MACD 0.41 vs signal 0.68",
-      "adx_trending_up": "ADX(14) 16.65 vs 20, +DI 19.23 vs -DI 16.75",
-      "price_above_vwap20": "Close 106.93 vs 20d VWAP 110.77",
-      "price_above_bb_mid": "Close 106.93 vs BB mid 109.25"
+      "price_above_ema20": "Close 106.96 vs EMA20 107.93",
+      "ema20_above_ema50": "EMA20 107.93 vs EMA50 108.84",
+      "ema50_above_ema200": "EMA50 108.84 vs EMA200 126.05",
+      "rsi_above_50": "RSI(14) 47.89 vs 50",
+      "macd_bullish": "MACD 0.28 vs signal 0.60",
+      "adx_trending_up": "ADX(14) 16.49 vs 20, +DI 21.09 vs -DI 15.79",
+      "price_above_vwap20": "Close 106.96 vs 20d VWAP 110.73",
+      "price_above_bb_mid": "Close 106.96 vs BB mid 109.17"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:17:31.965764+00:00"
+  "updated_at": "2026-12-08T22:25:06.120552+00:00"
 }

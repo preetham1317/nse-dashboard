@@ -3,35 +3,30 @@
   "name": "Syrma SGS Technology",
   "sector": "Electronics",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 1660.0,
-    "prev_close": 1608.3,
-    "change_pct": 3.2145743953242585,
-    "ema20": 1554.379903910285,
-    "ema50": 1547.0913303780053,
-    "ema200": 1334.7403920462864,
-    "rsi14": 61.91049125940485,
-    "macd": 19.51163985535686,
-    "macd_signal": -1.6364174625435233,
-    "atr14": 64.68219313592648,
-    "adx14": 16.844912735719696,
-    "adx_pos": 30.803258511424623,
-    "adx_neg": 20.525200033923703,
-    "bb_high": 1654.2153237869404,
-    "bb_low": 1394.2446762130596,
-    "bb_mid": 1524.23,
-    "vwap20": 1530.1747206922932,
+    "date": "2026-12-08",
+    "close": 1667.0,
+    "prev_close": 1660.0,
+    "change_pct": 0.42168674698795183,
+    "ema20": 1565.1056273474007,
+    "ema50": 1551.7936311474955,
+    "ema200": 1338.0464577970695,
+    "rsi14": 62.48615802381288,
+    "macd": 25.723892843764133,
+    "macd_signal": 3.835644598718008,
+    "atr14": 63.40489362621745,
+    "adx14": 17.071997068548605,
+    "adx_pos": 29.179237290840838,
+    "adx_neg": 19.44306255812853,
+    "bb_high": 1675.9838910019348,
+    "bb_low": 1388.676108998065,
+    "bb_mid": 1532.33,
+    "vwap20": 1536.7218958335582,
     "high_52w": 1822.6,
     "low_52w": 634.5,
-    "volume": 1939578.0,
-    "avg_volume20": 1118161.95
+    "volume": 1109037.0,
+    "avg_volume20": 1158002.5
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 1299.3,
-      "ema50": 1063.33
-    },
     {
       "date": "2026-06-17",
       "close": 1298.3,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 1660.0,
       "ema50": 1547.09
+    },
+    {
+      "date": "2026-12-08",
+      "close": 1667.0,
+      "ema50": 1551.79
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,660.00 vs EMA20 1,554.38",
-      "ema20_above_ema50": "EMA20 1,554.38 vs EMA50 1,547.09",
-      "ema50_above_ema200": "EMA50 1,547.09 vs EMA200 1,334.74",
-      "rsi_above_50": "RSI(14) 61.91 vs 50",
-      "macd_bullish": "MACD 19.51 vs signal -1.64",
-      "adx_trending_up": "ADX(14) 16.84 vs 20, +DI 30.80 vs -DI 20.53",
-      "price_above_vwap20": "Close 1,660.00 vs 20d VWAP 1,530.17",
-      "price_above_bb_mid": "Close 1,660.00 vs BB mid 1,524.23"
+      "price_above_ema20": "Close 1,667.00 vs EMA20 1,565.11",
+      "ema20_above_ema50": "EMA20 1,565.11 vs EMA50 1,551.79",
+      "ema50_above_ema200": "EMA50 1,551.79 vs EMA200 1,338.05",
+      "rsi_above_50": "RSI(14) 62.49 vs 50",
+      "macd_bullish": "MACD 25.72 vs signal 3.84",
+      "adx_trending_up": "ADX(14) 17.07 vs 20, +DI 29.18 vs -DI 19.44",
+      "price_above_vwap20": "Close 1,667.00 vs 20d VWAP 1,536.72",
+      "price_above_bb_mid": "Close 1,667.00 vs BB mid 1,532.33"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:46:24.493283+00:00"
+  "updated_at": "2026-12-08T22:53:03.902501+00:00"
 }

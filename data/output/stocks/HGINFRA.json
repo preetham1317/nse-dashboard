@@ -3,35 +3,30 @@
   "name": "HG Infra Engineering",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 397.6,
-    "prev_close": 395.2,
-    "change_pct": 0.6072874493927213,
-    "ema20": 398.38169427159966,
-    "ema50": 414.060961829872,
-    "ema200": 529.0311847749292,
-    "rsi14": 47.35608241157811,
-    "macd": -2.997436076641918,
-    "macd_signal": -3.4546120495176753,
-    "atr14": 13.585163540565121,
-    "adx14": 12.584646913165495,
-    "adx_pos": 35.542706786780826,
-    "adx_neg": 11.912725139075716,
-    "bb_high": 413.7623805422453,
-    "bb_low": 387.6026194577547,
-    "bb_mid": 400.6825,
-    "vwap20": 411.02546341658825,
-    "high_52w": 888.9,
+    "date": "2026-12-08",
+    "close": 380.85,
+    "prev_close": 397.6,
+    "change_pct": -4.212776659959759,
+    "ema20": 396.71200910287587,
+    "ema50": 412.75857116987703,
+    "ema200": 527.5567451254275,
+    "rsi14": 36.26824137681249,
+    "macd": -4.073575398765172,
+    "macd_signal": -3.578404719367175,
+    "atr14": 14.600509001953327,
+    "adx14": 13.668989313549039,
+    "adx_pos": 30.708788968424777,
+    "adx_neg": 17.361782922993402,
+    "bb_high": 415.31368411324127,
+    "bb_low": 383.9863158867587,
+    "bb_mid": 399.65,
+    "vwap20": 409.58887929043453,
+    "high_52w": 870.9,
     "low_52w": 373.75,
-    "volume": 16023268.0,
-    "avg_volume20": 854994.75
+    "volume": 1149488.0,
+    "avg_volume20": 910765.85
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 577.6,
-      "ema50": 582.32
-    },
     {
       "date": "2026-06-17",
       "close": 577.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 397.6,
       "ema50": 414.06
+    },
+    {
+      "date": "2026-12-08",
+      "close": 380.85,
+      "ema50": 412.76
     }
   ],
   "flags": {
@@ -634,30 +634,28 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 397.60 vs EMA20 398.38",
-      "ema20_above_ema50": "EMA20 398.38 vs EMA50 414.06",
-      "ema50_above_ema200": "EMA50 414.06 vs EMA200 529.03",
-      "rsi_above_50": "RSI(14) 47.36 vs 50",
-      "macd_bullish": "MACD -3.00 vs signal -3.45",
-      "adx_trending_up": "ADX(14) 12.58 vs 20, +DI 35.54 vs -DI 11.91",
-      "price_above_vwap20": "Close 397.60 vs 20d VWAP 411.03",
-      "price_above_bb_mid": "Close 397.60 vs BB mid 400.68"
+      "price_above_ema20": "Close 380.85 vs EMA20 396.71",
+      "ema20_above_ema50": "EMA20 396.71 vs EMA50 412.76",
+      "ema50_above_ema200": "EMA50 412.76 vs EMA200 527.56",
+      "rsi_above_50": "RSI(14) 36.27 vs 50",
+      "macd_bullish": "MACD -4.07 vs signal -3.58",
+      "adx_trending_up": "ADX(14) 13.67 vs 20, +DI 30.71 vs -DI 17.36",
+      "price_above_vwap20": "Close 380.85 vs 20d VWAP 409.59",
+      "price_above_bb_mid": "Close 380.85 vs BB mid 399.65"
     },
-    "flags_on": [
-      "macd_bullish"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:12:13.856028+00:00"
+  "updated_at": "2026-12-08T22:19:53.523430+00:00"
 }

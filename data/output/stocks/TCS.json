@@ -3,35 +3,30 @@
   "name": "Tata Consultancy Services",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 2664.6,
-    "prev_close": 2546.0,
-    "change_pct": 4.658287509819321,
-    "ema20": 2512.5619158863337,
-    "ema50": 2429.6464545346385,
-    "ema200": 2453.9524346554103,
-    "rsi14": 64.17042979206005,
-    "macd": 51.46512434512488,
-    "macd_signal": 43.59388676350847,
-    "atr14": 78.0831871958482,
-    "adx14": 24.475800885622913,
-    "adx_pos": 29.874586647918168,
-    "adx_neg": 15.484942741486766,
-    "bb_high": 2675.3586099955587,
-    "bb_low": 2310.091390004441,
-    "bb_mid": 2492.725,
-    "vwap20": 2508.6689297714183,
+    "date": "2026-12-08",
+    "close": 2667.1,
+    "prev_close": 2664.6,
+    "change_pct": 0.09382271260226675,
+    "ema20": 2527.2798286590637,
+    "ema50": 2438.958358278378,
+    "ema200": 2456.073305952372,
+    "rsi14": 64.3143777364852,
+    "macd": 57.50108819762636,
+    "macd_signal": 46.375327050332054,
+    "atr14": 79.20581668185905,
+    "adx14": 25.363493993586278,
+    "adx_pos": 30.7563434731674,
+    "adx_neg": 14.175075351516314,
+    "bb_high": 2698.9928079154047,
+    "bb_low": 2303.287192084596,
+    "bb_mid": 2501.1400000000003,
+    "vwap20": 2516.817946539161,
     "high_52w": 3350.0,
     "low_52w": 1976.8,
-    "volume": 6417949.0,
-    "avg_volume20": 3488808.9
+    "volume": 3949184.0,
+    "avg_volume20": 3671177.55
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 2199.0,
-      "ema50": 2352.83
-    },
     {
       "date": "2026-06-17",
       "close": 2223.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 2664.6,
       "ema50": 2429.65
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2667.1,
+      "ema50": 2438.96
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,664.60 vs EMA20 2,512.56",
-      "ema20_above_ema50": "EMA20 2,512.56 vs EMA50 2,429.65",
-      "ema50_above_ema200": "EMA50 2,429.65 vs EMA200 2,453.95",
-      "rsi_above_50": "RSI(14) 64.17 vs 50",
-      "macd_bullish": "MACD 51.47 vs signal 43.59",
-      "adx_trending_up": "ADX(14) 24.48 vs 20, +DI 29.87 vs -DI 15.48",
-      "price_above_vwap20": "Close 2,664.60 vs 20d VWAP 2,508.67",
-      "price_above_bb_mid": "Close 2,664.60 vs BB mid 2,492.72"
+      "price_above_ema20": "Close 2,667.10 vs EMA20 2,527.28",
+      "ema20_above_ema50": "EMA20 2,527.28 vs EMA50 2,438.96",
+      "ema50_above_ema200": "EMA50 2,438.96 vs EMA200 2,456.07",
+      "rsi_above_50": "RSI(14) 64.31 vs 50",
+      "macd_bullish": "MACD 57.50 vs signal 46.38",
+      "adx_trending_up": "ADX(14) 25.36 vs 20, +DI 30.76 vs -DI 14.18",
+      "price_above_vwap20": "Close 2,667.10 vs 20d VWAP 2,516.82",
+      "price_above_bb_mid": "Close 2,667.10 vs BB mid 2,501.14"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:48:40.738021+00:00"
+  "updated_at": "2026-12-08T22:55:17.982578+00:00"
 }

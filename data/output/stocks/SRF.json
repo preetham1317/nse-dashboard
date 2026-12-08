@@ -3,35 +3,30 @@
   "name": "SRF Ltd",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 2622.6,
-    "prev_close": 2602.9,
-    "change_pct": 0.7568481309308778,
-    "ema20": 2542.5312962116413,
-    "ema50": 2512.983469735383,
-    "ema200": 2611.540753515781,
-    "rsi14": 65.16239920241622,
-    "macd": 44.23077909252106,
-    "macd_signal": 33.098229285498995,
-    "atr14": 56.11049770015071,
-    "adx14": 19.725855626191894,
-    "adx_pos": 23.19917062172777,
-    "adx_neg": 11.930050835400023,
-    "bb_high": 2650.11544828366,
-    "bb_low": 2410.5345517163396,
-    "bb_mid": 2530.325,
-    "vwap20": 2538.4101939518505,
+    "date": "2026-12-08",
+    "close": 2722.4,
+    "prev_close": 2622.6,
+    "change_pct": 3.8053839701060084,
+    "ema20": 2559.66164895339,
+    "ema50": 2521.195882686937,
+    "ema200": 2612.643830595226,
+    "rsi14": 73.50431955531235,
+    "macd": 52.911772059411305,
+    "macd_signal": 37.06093784028146,
+    "atr14": 63.202605007282806,
+    "adx14": 22.32234003465083,
+    "adx_pos": 34.946933328806054,
+    "adx_neg": 9.834827636024677,
+    "bb_high": 2685.6455042037346,
+    "bb_low": 2400.2444957962657,
+    "bb_mid": 2542.945,
+    "vwap20": 2573.1689880967697,
     "high_52w": 3143.0,
     "low_52w": 2178.3,
-    "volume": 174796.0,
-    "avg_volume20": 245759.45
+    "volume": 1239538.0,
+    "avg_volume20": 307039.9
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 2744.0,
-      "ema50": 2662.55
-    },
     {
       "date": "2026-06-17",
       "close": 2705.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-07",
       "close": 2622.6,
       "ema50": 2512.98
+    },
+    {
+      "date": "2026-12-08",
+      "close": 2722.4,
+      "ema50": 2521.2
     }
   ],
   "flags": {
@@ -635,34 +635,35 @@
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": true,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,622.60 vs EMA20 2,542.53",
-      "ema20_above_ema50": "EMA20 2,542.53 vs EMA50 2,512.98",
-      "ema50_above_ema200": "EMA50 2,512.98 vs EMA200 2,611.54",
-      "rsi_above_50": "RSI(14) 65.16 vs 50",
-      "macd_bullish": "MACD 44.23 vs signal 33.10",
-      "adx_trending_up": "ADX(14) 19.73 vs 20, +DI 23.20 vs -DI 11.93",
-      "price_above_vwap20": "Close 2,622.60 vs 20d VWAP 2,538.41",
-      "price_above_bb_mid": "Close 2,622.60 vs BB mid 2,530.32"
+      "price_above_ema20": "Close 2,722.40 vs EMA20 2,559.66",
+      "ema20_above_ema50": "EMA20 2,559.66 vs EMA50 2,521.20",
+      "ema50_above_ema200": "EMA50 2,521.20 vs EMA200 2,612.64",
+      "rsi_above_50": "RSI(14) 73.50 vs 50",
+      "macd_bullish": "MACD 52.91 vs signal 37.06",
+      "adx_trending_up": "ADX(14) 22.32 vs 20, +DI 34.95 vs -DI 9.83",
+      "price_above_vwap20": "Close 2,722.40 vs 20d VWAP 2,573.17",
+      "price_above_bb_mid": "Close 2,722.40 vs BB mid 2,542.95"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
       "macd_bullish",
+      "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 6,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:44:47.110076+00:00"
+  "updated_at": "2026-12-08T22:51:56.915583+00:00"
 }

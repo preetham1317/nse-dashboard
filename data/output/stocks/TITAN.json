@@ -3,35 +3,30 @@
   "name": "Titan Company",
   "sector": "Jewellery",
   "indicators": {
-    "date": "2026-12-07",
-    "close": 4668.4,
-    "prev_close": 4575.0,
-    "change_pct": 2.041530054644801,
-    "ema20": 4678.308818524102,
-    "ema50": 4685.197012530432,
-    "ema200": 4509.440786570525,
-    "rsi14": 49.26727698956993,
-    "macd": -12.45185753084752,
-    "macd_signal": 6.6328191530396055,
-    "atr14": 116.83790819870933,
-    "adx14": 19.7038859217058,
-    "adx_pos": 19.934600484190497,
-    "adx_neg": 22.509697814922465,
-    "bb_high": 5036.442605895096,
-    "bb_low": 4470.847394104903,
-    "bb_mid": 4753.6449999999995,
-    "vwap20": 4737.031533703737,
+    "date": "2026-12-08",
+    "close": 4828.7,
+    "prev_close": 4668.4,
+    "change_pct": 3.433724616570992,
+    "ema20": 4692.631788188473,
+    "ema50": 4690.824580666494,
+    "ema200": 4512.617495161864,
+    "rsi14": 58.14996016875048,
+    "macd": 1.3768557111470727,
+    "macd_signal": 5.5816264646611,
+    "atr14": 121.40662904165868,
+    "adx14": 19.354408258674255,
+    "adx_pos": 27.109911331662083,
+    "adx_neg": 20.11529257347474,
+    "bb_high": 5009.40966814138,
+    "bb_low": 4481.7003318586185,
+    "bb_mid": 4745.554999999999,
+    "vwap20": 4738.496765341835,
     "high_52w": 5186.7,
     "low_52w": 3751.0,
-    "volume": 809287.0,
-    "avg_volume20": 1031728.05
+    "volume": 2072977.0,
+    "avg_volume20": 1125916.5
   },
   "price_history": [
-    {
-      "date": "2026-06-16",
-      "close": 4338.0,
-      "ema50": 4196.24
-    },
     {
       "date": "2026-06-17",
       "close": 4380.5,
@@ -626,38 +621,48 @@
       "date": "2026-12-07",
       "close": 4668.4,
       "ema50": 4685.2
+    },
+    {
+      "date": "2026-12-08",
+      "close": 4828.7,
+      "ema50": 4690.82
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
-      "ema20_above_ema50": false,
+      "price_above_ema20": true,
+      "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,668.40 vs EMA20 4,678.31",
-      "ema20_above_ema50": "EMA20 4,678.31 vs EMA50 4,685.20",
-      "ema50_above_ema200": "EMA50 4,685.20 vs EMA200 4,509.44",
-      "rsi_above_50": "RSI(14) 49.27 vs 50",
-      "macd_bullish": "MACD -12.45 vs signal 6.63",
-      "adx_trending_up": "ADX(14) 19.70 vs 20, +DI 19.93 vs -DI 22.51",
-      "price_above_vwap20": "Close 4,668.40 vs 20d VWAP 4,737.03",
-      "price_above_bb_mid": "Close 4,668.40 vs BB mid 4,753.64"
+      "price_above_ema20": "Close 4,828.70 vs EMA20 4,692.63",
+      "ema20_above_ema50": "EMA20 4,692.63 vs EMA50 4,690.82",
+      "ema50_above_ema200": "EMA50 4,690.82 vs EMA200 4,512.62",
+      "rsi_above_50": "RSI(14) 58.15 vs 50",
+      "macd_bullish": "MACD 1.38 vs signal 5.58",
+      "adx_trending_up": "ADX(14) 19.35 vs 20, +DI 27.11 vs -DI 20.12",
+      "price_above_vwap20": "Close 4,828.70 vs 20d VWAP 4,738.50",
+      "price_above_bb_mid": "Close 4,828.70 vs BB mid 4,745.55"
     },
     "flags_on": [
-      "ema50_above_ema200"
+      "price_above_ema20",
+      "ema20_above_ema50",
+      "ema50_above_ema200",
+      "rsi_above_50",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 1,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T00:50:13.147155+00:00"
+  "updated_at": "2026-12-08T22:56:47.339775+00:00"
 }
