@@ -3,35 +3,30 @@
   "name": "Dabur India",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-08",
-    "close": 407.9,
-    "prev_close": 408.0,
-    "change_pct": -0.0245098039215742,
-    "ema20": 400.81411566350397,
-    "ema50": 393.43259039890256,
-    "ema200": 421.8661594178986,
-    "rsi14": 56.58285008573178,
-    "macd": 7.671874807764425,
-    "macd_signal": 7.653085049986355,
-    "atr14": 10.259722580022828,
-    "adx14": 34.89226633554838,
-    "adx_pos": 32.45756759181454,
-    "adx_neg": 12.013407486994842,
-    "bb_high": 429.5159565950504,
-    "bb_low": 367.8640434049496,
-    "bb_mid": 398.69,
-    "vwap20": 406.7041576872224,
+    "date": "2026-12-09",
+    "close": 402.4,
+    "prev_close": 407.9,
+    "change_pct": -1.3483696984555038,
+    "ema20": 400.96515226697943,
+    "ema50": 393.7842245296742,
+    "ema200": 421.3998976190931,
+    "rsi14": 52.87749349903544,
+    "macd": 6.845623931295165,
+    "macd_signal": 7.491592826718853,
+    "atr14": 10.509028110252544,
+    "adx14": 33.91098505134229,
+    "adx_pos": 29.424178791356038,
+    "adx_neg": 19.14887531075355,
+    "bb_high": 428.9565725378719,
+    "bb_low": 371.1384274621281,
+    "bb_mid": 400.0475,
+    "vwap20": 407.39444263806286,
     "high_52w": 534.0,
     "low_52w": 354.3,
-    "volume": 1163475.0,
-    "avg_volume20": 3107815.75
+    "volume": 2548287.0,
+    "avg_volume20": 3136718.8
   },
   "price_history": [
-    {
-      "date": "2026-06-17",
-      "close": 429.0,
-      "ema50": 444.43
-    },
     {
       "date": "2026-06-18",
       "close": 428.7,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-19",
       "close": 423.5,
-      "ema50": 443.02
+      "ema50": 443.01
     },
     {
       "date": "2026-06-22",
@@ -65,7 +60,7 @@
     {
       "date": "2026-06-29",
       "close": 426.3,
-      "ema50": 439.46
+      "ema50": 439.45
     },
     {
       "date": "2026-06-30",
@@ -80,7 +75,7 @@
     {
       "date": "2026-07-02",
       "close": 447.0,
-      "ema50": 439.33
+      "ema50": 439.32
     },
     {
       "date": "2026-07-03",
@@ -95,7 +90,7 @@
     {
       "date": "2026-07-07",
       "close": 453.5,
-      "ema50": 440.46
+      "ema50": 440.45
     },
     {
       "date": "2026-07-08",
@@ -105,12 +100,12 @@
     {
       "date": "2026-07-09",
       "close": 443.15,
-      "ema50": 440.42
+      "ema50": 440.41
     },
     {
       "date": "2026-07-10",
       "close": 443.5,
-      "ema50": 440.54
+      "ema50": 440.53
     },
     {
       "date": "2026-07-13",
@@ -120,17 +115,17 @@
     {
       "date": "2026-07-14",
       "close": 434.45,
-      "ema50": 440.24
+      "ema50": 440.23
     },
     {
       "date": "2026-07-15",
       "close": 431.3,
-      "ema50": 439.89
+      "ema50": 439.88
     },
     {
       "date": "2026-07-16",
       "close": 429.45,
-      "ema50": 439.48
+      "ema50": 439.47
     },
     {
       "date": "2026-07-17",
@@ -175,7 +170,7 @@
     {
       "date": "2026-07-29",
       "close": 433.7,
-      "ema50": 435.58
+      "ema50": 435.57
     },
     {
       "date": "2026-07-30",
@@ -205,7 +200,7 @@
     {
       "date": "2026-08-06",
       "close": 411.3,
-      "ema50": 431.76
+      "ema50": 431.75
     },
     {
       "date": "2026-08-07",
@@ -255,7 +250,7 @@
     {
       "date": "2026-08-20",
       "close": 400.0,
-      "ema50": 423.54
+      "ema50": 423.53
     },
     {
       "date": "2026-08-21",
@@ -320,7 +315,7 @@
     {
       "date": "2026-09-08",
       "close": 375.0,
-      "ema50": 407.75
+      "ema50": 407.74
     },
     {
       "date": "2026-09-09",
@@ -400,7 +395,7 @@
     {
       "date": "2026-10-01",
       "close": 374.25,
-      "ema50": 396.01
+      "ema50": 396.0
     },
     {
       "date": "2026-10-05",
@@ -626,6 +621,11 @@
       "date": "2026-12-08",
       "close": 407.9,
       "ema50": 393.43
+    },
+    {
+      "date": "2026-12-09",
+      "close": 402.4,
+      "ema50": 393.78
     }
   ],
   "flags": {
@@ -634,36 +634,34 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
+      "price_above_vwap20": false,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 407.90 vs EMA20 400.81",
-      "ema20_above_ema50": "EMA20 400.81 vs EMA50 393.43",
-      "ema50_above_ema200": "EMA50 393.43 vs EMA200 421.87",
-      "rsi_above_50": "RSI(14) 56.58 vs 50",
-      "macd_bullish": "MACD 7.67 vs signal 7.65",
-      "adx_trending_up": "ADX(14) 34.89 vs 20, +DI 32.46 vs -DI 12.01",
-      "price_above_vwap20": "Close 407.90 vs 20d VWAP 406.70",
-      "price_above_bb_mid": "Close 407.90 vs BB mid 398.69"
+      "price_above_ema20": "Close 402.40 vs EMA20 400.97",
+      "ema20_above_ema50": "EMA20 400.97 vs EMA50 393.78",
+      "ema50_above_ema200": "EMA50 393.78 vs EMA200 421.40",
+      "rsi_above_50": "RSI(14) 52.88 vs 50",
+      "macd_bullish": "MACD 6.85 vs signal 7.49",
+      "adx_trending_up": "ADX(14) 33.91 vs 20, +DI 29.42 vs -DI 19.15",
+      "price_above_vwap20": "Close 402.40 vs 20d VWAP 407.39",
+      "price_above_bb_mid": "Close 402.40 vs BB mid 400.05"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
-      "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 5,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T22:11:19.649785+00:00"
+  "updated_at": "2026-12-10T01:07:20.940435+00:00"
 }

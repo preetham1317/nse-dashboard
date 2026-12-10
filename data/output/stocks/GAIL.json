@@ -3,35 +3,30 @@
   "name": "GAIL (India) Ltd",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-08",
-    "close": 201.0,
-    "prev_close": 196.41,
-    "change_pct": 2.3369482205590364,
-    "ema20": 189.10808781851853,
-    "ema50": 182.49802610042812,
-    "ema200": 174.10183254159466,
-    "rsi14": 72.63118996780284,
-    "macd": 4.469822230212827,
-    "macd_signal": 3.9924431552807262,
-    "atr14": 4.364728691545327,
-    "adx14": 32.28890835636383,
-    "adx_pos": 31.446622585829637,
-    "adx_neg": 10.30395898972255,
-    "bb_high": 197.11746464707664,
-    "bb_low": 182.69153535292332,
-    "bb_mid": 189.90449999999998,
-    "vwap20": 189.8256815320093,
-    "high_52w": 201.0,
+    "date": "2026-12-09",
+    "close": 198.5,
+    "prev_close": 201.0,
+    "change_pct": -1.2437810945273633,
+    "ema20": 190.00255564532637,
+    "ema50": 183.12556274465578,
+    "ema200": 174.4233831580664,
+    "rsi14": 67.17536839569686,
+    "macd": 4.672552941784744,
+    "macd_signal": 4.128465112450046,
+    "atr14": 4.374390927858157,
+    "adx14": 33.8742098568815,
+    "adx_pos": 32.401697560898704,
+    "adx_neg": 9.546828027421913,
+    "bb_high": 198.49023563640299,
+    "bb_low": 182.368764363597,
+    "bb_mid": 190.4295,
+    "vwap20": 190.380446488358,
+    "high_52w": 203.0,
     "low_52w": 134.36,
-    "volume": 12056672.0,
-    "avg_volume20": 11621049.55
+    "volume": 8920315.0,
+    "avg_volume20": 11486395.8
   },
   "price_history": [
-    {
-      "date": "2026-06-17",
-      "close": 175.03,
-      "ema50": 164.0
-    },
     {
       "date": "2026-06-18",
       "close": 176.44,
@@ -110,7 +105,7 @@
     {
       "date": "2026-07-10",
       "close": 173.73,
-      "ema50": 168.51
+      "ema50": 168.52
     },
     {
       "date": "2026-07-13",
@@ -310,7 +305,7 @@
     {
       "date": "2026-09-04",
       "close": 173.4,
-      "ema50": 172.85
+      "ema50": 172.86
     },
     {
       "date": "2026-09-07",
@@ -626,6 +621,11 @@
       "date": "2026-12-08",
       "close": 201.0,
       "ema50": 182.5
+    },
+    {
+      "date": "2026-12-09",
+      "close": 198.5,
+      "ema50": 183.13
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 201.00 vs EMA20 189.11",
-      "ema20_above_ema50": "EMA20 189.11 vs EMA50 182.50",
-      "ema50_above_ema200": "EMA50 182.50 vs EMA200 174.10",
-      "rsi_above_50": "RSI(14) 72.63 vs 50",
-      "macd_bullish": "MACD 4.47 vs signal 3.99",
-      "adx_trending_up": "ADX(14) 32.29 vs 20, +DI 31.45 vs -DI 10.30",
-      "price_above_vwap20": "Close 201.00 vs 20d VWAP 189.83",
-      "price_above_bb_mid": "Close 201.00 vs BB mid 189.90"
+      "price_above_ema20": "Close 198.50 vs EMA20 190.00",
+      "ema20_above_ema50": "EMA20 190.00 vs EMA50 183.13",
+      "ema50_above_ema200": "EMA50 183.13 vs EMA200 174.42",
+      "rsi_above_50": "RSI(14) 67.18 vs 50",
+      "macd_bullish": "MACD 4.67 vs signal 4.13",
+      "adx_trending_up": "ADX(14) 33.87 vs 20, +DI 32.40 vs -DI 9.55",
+      "price_above_vwap20": "Close 198.50 vs 20d VWAP 190.38",
+      "price_above_bb_mid": "Close 198.50 vs BB mid 190.43"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-08T22:16:10.070522+00:00"
+  "updated_at": "2026-12-10T01:12:11.960574+00:00"
 }
