@@ -3,40 +3,30 @@
   "name": "Samvardhana Motherson International",
   "sector": "Auto Ancillary",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 169.8,
+    "date": "2026-12-11",
+    "close": 166.87,
     "prev_close": 165.0,
-    "change_pct": 2.909090909090916,
-    "ema20": 165.279657870185,
-    "ema50": 162.78079346106324,
-    "ema200": 148.42943177351242,
-    "rsi14": 55.914423489005586,
-    "macd": 1.5883988725170468,
-    "macd_signal": 1.5481671261518608,
-    "atr14": 5.587970023880281,
-    "adx14": 9.543407860996298,
-    "adx_pos": 25.98379675578764,
-    "adx_neg": 19.41084989004598,
-    "bb_high": 172.02491264761642,
-    "bb_low": 159.37508735238356,
-    "bb_mid": 165.7,
-    "vwap20": 165.71002368200539,
-    "high_52w": 173.27,
+    "change_pct": 1.133333333333336,
+    "ema20": 165.4070215218521,
+    "ema50": 163.02476754992432,
+    "ema200": 148.75911190130148,
+    "rsi14": 52.40109044377666,
+    "macd": 1.3354738477368926,
+    "macd_signal": 1.477394659057178,
+    "atr14": 5.670851704247854,
+    "adx14": 11.015039145625241,
+    "adx_pos": 25.585760485485114,
+    "adx_neg": 17.436970426013264,
+    "bb_high": 171.6048372668169,
+    "bb_low": 159.43016273318307,
+    "bb_mid": 165.51749999999998,
+    "vwap20": 165.82051657405137,
+    "high_52w": 174.5,
     "low_52w": 102.82,
-    "volume": 21246339.0,
-    "avg_volume20": 17962745.4
+    "volume": 1759860.0,
+    "avg_volume20": 17705347.65
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 144.68,
-      "ema50": 134.19
-    },
-    {
-      "date": "2026-06-19",
-      "close": 145.54,
-      "ema50": 134.63
-    },
     {
       "date": "2026-06-22",
       "close": 145.85,
@@ -45,7 +35,7 @@
     {
       "date": "2026-06-23",
       "close": 143.61,
-      "ema50": 135.41
+      "ema50": 135.4
     },
     {
       "date": "2026-06-24",
@@ -110,7 +100,7 @@
     {
       "date": "2026-07-13",
       "close": 144.06,
-      "ema50": 139.5
+      "ema50": 139.49
     },
     {
       "date": "2026-07-14",
@@ -626,6 +616,16 @@
       "date": "2026-12-09",
       "close": 169.8,
       "ema50": 162.78
+    },
+    {
+      "date": "2026-12-10",
+      "close": 165.0,
+      "ema50": 162.87
+    },
+    {
+      "date": "2026-12-11",
+      "close": 166.87,
+      "ema50": 163.02
     }
   ],
   "flags": {
@@ -634,36 +634,35 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 169.80 vs EMA20 165.28",
-      "ema20_above_ema50": "EMA20 165.28 vs EMA50 162.78",
-      "ema50_above_ema200": "EMA50 162.78 vs EMA200 148.43",
-      "rsi_above_50": "RSI(14) 55.91 vs 50",
-      "macd_bullish": "MACD 1.59 vs signal 1.55",
-      "adx_trending_up": "ADX(14) 9.54 vs 20, +DI 25.98 vs -DI 19.41",
-      "price_above_vwap20": "Close 169.80 vs 20d VWAP 165.71",
-      "price_above_bb_mid": "Close 169.80 vs BB mid 165.70"
+      "price_above_ema20": "Close 166.87 vs EMA20 165.41",
+      "ema20_above_ema50": "EMA20 165.41 vs EMA50 163.02",
+      "ema50_above_ema200": "EMA50 163.02 vs EMA200 148.76",
+      "rsi_above_50": "RSI(14) 52.40 vs 50",
+      "macd_bullish": "MACD 1.34 vs signal 1.48",
+      "adx_trending_up": "ADX(14) 11.02 vs 20, +DI 25.59 vs -DI 17.44",
+      "price_above_vwap20": "Close 166.87 vs 20d VWAP 165.82",
+      "price_above_bb_mid": "Close 166.87 vs BB mid 165.52"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 7,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:32:35.688336+00:00"
+  "updated_at": "2026-12-11T04:01:41.526872+00:00"
 }

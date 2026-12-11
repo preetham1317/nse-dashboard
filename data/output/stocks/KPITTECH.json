@@ -3,49 +3,39 @@
   "name": "KPIT Technologies",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 588.0,
-    "prev_close": 555.75,
-    "change_pct": 5.802968960863698,
-    "ema20": 535.1826689851623,
-    "ema50": 537.9523467852566,
-    "ema200": 671.153319174996,
-    "rsi14": 69.6270845871141,
-    "macd": 4.812326161065357,
-    "macd_signal": -0.772117061448537,
-    "atr14": 20.549530504479687,
-    "adx14": 17.679118748981754,
-    "adx_pos": 33.059460083268846,
-    "adx_neg": 14.399379211717905,
-    "bb_high": 571.1941862505893,
-    "bb_low": 494.6358137494109,
-    "bb_mid": 532.9150000000001,
-    "vwap20": 545.1453179383868,
-    "high_52w": 1284.9,
+    "date": "2026-12-11",
+    "close": 566.55,
+    "prev_close": 576.3,
+    "change_pct": -1.691827173347215,
+    "ema20": 541.7130238177863,
+    "ema50": 540.5187018126289,
+    "ema200": 669.391176935691,
+    "rsi14": 59.9302201789492,
+    "macd": 8.617338093286207,
+    "macd_signal": 2.418013757520896,
+    "atr14": 20.17280946565597,
+    "adx14": 20.518394472176958,
+    "adx_pos": 29.037679478213807,
+    "adx_neg": 13.249594156116515,
+    "bb_high": 578.3562517062142,
+    "bb_low": 491.3537482937858,
+    "bb_mid": 534.855,
+    "vwap20": 547.107109166964,
+    "high_52w": 1275.0,
     "low_52w": 470.1,
-    "volume": 10051820.0,
-    "avg_volume20": 2096229.0
+    "volume": 195379.0,
+    "avg_volume20": 2111220.05
   },
   "price_history": [
     {
-      "date": "2026-06-18",
-      "close": 745.95,
-      "ema50": 758.19
-    },
-    {
-      "date": "2026-06-19",
-      "close": 760.05,
-      "ema50": 758.27
-    },
-    {
       "date": "2026-06-22",
       "close": 756.4,
-      "ema50": 758.19
+      "ema50": 758.2
     },
     {
       "date": "2026-06-23",
       "close": 741.15,
-      "ema50": 757.52
+      "ema50": 757.53
     },
     {
       "date": "2026-06-24",
@@ -105,7 +95,7 @@
     {
       "date": "2026-07-10",
       "close": 561.75,
-      "ema50": 698.09
+      "ema50": 698.1
     },
     {
       "date": "2026-07-13",
@@ -155,7 +145,7 @@
     {
       "date": "2026-07-24",
       "close": 583.2,
-      "ema50": 652.67
+      "ema50": 652.68
     },
     {
       "date": "2026-07-27",
@@ -195,7 +185,7 @@
     {
       "date": "2026-08-05",
       "close": 623.0,
-      "ema50": 641.29
+      "ema50": 641.3
     },
     {
       "date": "2026-08-06",
@@ -220,7 +210,7 @@
     {
       "date": "2026-08-12",
       "close": 609.2,
-      "ema50": 638.0
+      "ema50": 638.01
     },
     {
       "date": "2026-08-13",
@@ -626,42 +616,54 @@
       "date": "2026-12-09",
       "close": 588.0,
       "ema50": 537.95
+    },
+    {
+      "date": "2026-12-10",
+      "close": 576.3,
+      "ema50": 539.46
+    },
+    {
+      "date": "2026-12-11",
+      "close": 566.55,
+      "ema50": 540.52
     }
   ],
   "flags": {
     "flags": {
       "price_above_ema20": true,
-      "ema20_above_ema50": false,
+      "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": true,
-      "adx_trending_up": false,
+      "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 588.00 vs EMA20 535.18",
-      "ema20_above_ema50": "EMA20 535.18 vs EMA50 537.95",
-      "ema50_above_ema200": "EMA50 537.95 vs EMA200 671.15",
-      "rsi_above_50": "RSI(14) 69.63 vs 50",
-      "macd_bullish": "MACD 4.81 vs signal -0.77",
-      "adx_trending_up": "ADX(14) 17.68 vs 20, +DI 33.06 vs -DI 14.40",
-      "price_above_vwap20": "Close 588.00 vs 20d VWAP 545.15",
-      "price_above_bb_mid": "Close 588.00 vs BB mid 532.92"
+      "price_above_ema20": "Close 566.55 vs EMA20 541.71",
+      "ema20_above_ema50": "EMA20 541.71 vs EMA50 540.52",
+      "ema50_above_ema200": "EMA50 540.52 vs EMA200 669.39",
+      "rsi_above_50": "RSI(14) 59.93 vs 50",
+      "macd_bullish": "MACD 8.62 vs signal 2.42",
+      "adx_trending_up": "ADX(14) 20.52 vs 20, +DI 29.04 vs -DI 13.25",
+      "price_above_vwap20": "Close 566.55 vs 20d VWAP 547.11",
+      "price_above_bb_mid": "Close 566.55 vs BB mid 534.86"
     },
     "flags_on": [
       "price_above_ema20",
+      "ema20_above_ema50",
       "rsi_above_50",
       "macd_bullish",
+      "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 5,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:27:24.313305+00:00"
+  "updated_at": "2026-12-11T03:57:02.207911+00:00"
 }

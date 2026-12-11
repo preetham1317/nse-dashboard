@@ -3,40 +3,30 @@
   "name": "NMDC Ltd",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 67.5,
-    "prev_close": 67.73,
-    "change_pct": -0.3395836409272168,
-    "ema20": 68.39857638920871,
-    "ema50": 71.02469970896924,
-    "ema200": 77.9829159271109,
-    "rsi14": 42.17742074393047,
-    "macd": -0.8257836621202728,
-    "macd_signal": -0.9235702530337317,
-    "atr14": 1.3670573588927064,
-    "adx14": 24.07804552727873,
-    "adx_pos": 16.94164035826333,
-    "adx_neg": 24.98469945725193,
-    "bb_high": 70.99352902567843,
-    "bb_low": 65.96347097432157,
-    "bb_mid": 68.4785,
-    "vwap20": 68.88349114172209,
+    "date": "2026-12-11",
+    "close": 66.5,
+    "prev_close": 66.71,
+    "change_pct": -0.31479538300104,
+    "ema20": 68.07225867688068,
+    "ema50": 70.68469726516587,
+    "ema200": 77.80685787167984,
+    "rsi14": 37.84460232501903,
+    "macd": -0.9049827293134314,
+    "macd_signal": -0.9106948699591818,
+    "atr14": 1.3027178247732647,
+    "adx14": 24.95052780048022,
+    "adx_pos": 15.329305270883747,
+    "adx_neg": 30.25966751571485,
+    "bb_high": 69.84469603079644,
+    "bb_low": 66.15630396920356,
+    "bb_mid": 68.0005,
+    "vwap20": 68.17080804057346,
     "high_52w": 97.49,
     "low_52w": 65.15,
-    "volume": 8009162.0,
-    "avg_volume20": 15428211.3
+    "volume": 1143475.0,
+    "avg_volume20": 13695800.1
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 88.53,
-      "ema50": 88.39
-    },
-    {
-      "date": "2026-06-19",
-      "close": 88.42,
-      "ema50": 88.39
-    },
     {
       "date": "2026-06-22",
       "close": 88.19,
@@ -115,7 +105,7 @@
     {
       "date": "2026-07-14",
       "close": 84.99,
-      "ema50": 86.78
+      "ema50": 86.79
     },
     {
       "date": "2026-07-15",
@@ -626,6 +616,16 @@
       "date": "2026-12-09",
       "close": 67.5,
       "ema50": 71.02
+    },
+    {
+      "date": "2026-12-10",
+      "close": 66.71,
+      "ema50": 70.86
+    },
+    {
+      "date": "2026-12-11",
+      "close": 66.5,
+      "ema50": 70.68
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 67.50 vs EMA20 68.40",
-      "ema20_above_ema50": "EMA20 68.40 vs EMA50 71.02",
-      "ema50_above_ema200": "EMA50 71.02 vs EMA200 77.98",
-      "rsi_above_50": "RSI(14) 42.18 vs 50",
-      "macd_bullish": "MACD -0.83 vs signal -0.92",
-      "adx_trending_up": "ADX(14) 24.08 vs 20, +DI 16.94 vs -DI 24.98",
-      "price_above_vwap20": "Close 67.50 vs 20d VWAP 68.88",
-      "price_above_bb_mid": "Close 67.50 vs BB mid 68.48"
+      "price_above_ema20": "Close 66.50 vs EMA20 68.07",
+      "ema20_above_ema50": "EMA20 68.07 vs EMA50 70.68",
+      "ema50_above_ema200": "EMA50 70.68 vs EMA200 77.81",
+      "rsi_above_50": "RSI(14) 37.84 vs 50",
+      "macd_bullish": "MACD -0.90 vs signal -0.91",
+      "adx_trending_up": "ADX(14) 24.95 vs 20, +DI 15.33 vs -DI 30.26",
+      "price_above_vwap20": "Close 66.50 vs 20d VWAP 68.17",
+      "price_above_bb_mid": "Close 66.50 vs BB mid 68.00"
     },
     "flags_on": [
       "macd_bullish"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:35:56.973674+00:00"
+  "updated_at": "2026-12-11T04:04:43.944384+00:00"
 }

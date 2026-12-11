@@ -3,40 +3,30 @@
   "name": "Larsen & Toubro",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 4137.5,
-    "prev_close": 4160.0,
-    "change_pct": -0.5408653846153846,
-    "ema20": 4111.362687437708,
-    "ema50": 4020.8262129607656,
-    "ema200": 3948.6563974122205,
-    "rsi14": 55.720286493880685,
-    "macd": 47.88199844574774,
-    "macd_signal": 62.39011402456975,
-    "atr14": 71.26969124092919,
-    "adx14": 38.707582291234715,
-    "adx_pos": 22.600419620548763,
-    "adx_neg": 10.841403464092581,
-    "bb_high": 4218.0322700337965,
-    "bb_low": 4083.637729966204,
-    "bb_mid": 4150.835,
-    "vwap20": 4159.525131231038,
+    "date": "2026-12-11",
+    "close": 4121.1,
+    "prev_close": 4113.0,
+    "change_pct": 0.1969365426695931,
+    "ema20": 4112.4311341610255,
+    "ema50": 4028.231427854776,
+    "ema200": 3952.0149215009023,
+    "rsi14": 53.75991872573772,
+    "macd": 38.46594102072504,
+    "macd_signal": 54.42473767394235,
+    "atr14": 67.44529499922045,
+    "adx14": 36.85571360888964,
+    "adx_pos": 20.59208654176313,
+    "adx_neg": 14.0612921700986,
+    "bb_high": 4207.449791239575,
+    "bb_low": 4080.5102087604264,
+    "bb_mid": 4143.9800000000005,
+    "vwap20": 4151.286821062031,
     "high_52w": 4440.0,
     "low_52w": 3288.1,
-    "volume": 2054366.0,
-    "avg_volume20": 1719915.15
+    "volume": 72951.0,
+    "avg_volume20": 1509313.45
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 4190.0,
-      "ema50": 3984.86
-    },
-    {
-      "date": "2026-06-19",
-      "close": 4209.4,
-      "ema50": 3993.67
-    },
     {
       "date": "2026-06-22",
       "close": 4201.3,
@@ -626,6 +616,16 @@
       "date": "2026-12-09",
       "close": 4137.5,
       "ema50": 4020.83
+    },
+    {
+      "date": "2026-12-10",
+      "close": 4113.0,
+      "ema50": 4024.44
+    },
+    {
+      "date": "2026-12-11",
+      "close": 4121.1,
+      "ema50": 4028.23
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,137.50 vs EMA20 4,111.36",
-      "ema20_above_ema50": "EMA20 4,111.36 vs EMA50 4,020.83",
-      "ema50_above_ema200": "EMA50 4,020.83 vs EMA200 3,948.66",
-      "rsi_above_50": "RSI(14) 55.72 vs 50",
-      "macd_bullish": "MACD 47.88 vs signal 62.39",
-      "adx_trending_up": "ADX(14) 38.71 vs 20, +DI 22.60 vs -DI 10.84",
-      "price_above_vwap20": "Close 4,137.50 vs 20d VWAP 4,159.53",
-      "price_above_bb_mid": "Close 4,137.50 vs BB mid 4,150.84"
+      "price_above_ema20": "Close 4,121.10 vs EMA20 4,112.43",
+      "ema20_above_ema50": "EMA20 4,112.43 vs EMA50 4,028.23",
+      "ema50_above_ema200": "EMA50 4,028.23 vs EMA200 3,952.01",
+      "rsi_above_50": "RSI(14) 53.76 vs 50",
+      "macd_bullish": "MACD 38.47 vs signal 54.42",
+      "adx_trending_up": "ADX(14) 36.86 vs 20, +DI 20.59 vs -DI 14.06",
+      "price_above_vwap20": "Close 4,121.10 vs 20d VWAP 4,151.29",
+      "price_above_bb_mid": "Close 4,121.10 vs BB mid 4,143.98"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,5 +663,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:28:30.688859+00:00"
+  "updated_at": "2026-12-11T03:58:13.611848+00:00"
 }

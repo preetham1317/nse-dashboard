@@ -3,40 +3,30 @@
   "name": "Transport Corporation of India",
   "sector": "Logistics",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 790.15,
-    "prev_close": 799.55,
-    "change_pct": -1.1756613094865835,
-    "ema20": 794.1047907285193,
-    "ema50": 825.343800792517,
-    "ema200": 911.4404668041916,
-    "rsi14": 45.54570391134487,
-    "macd": -18.297841831500023,
-    "macd_signal": -22.591871316970614,
-    "atr14": 29.53347147648061,
-    "adx14": 33.12275138949028,
-    "adx_pos": 14.92302285928927,
-    "adx_neg": 22.397041119077716,
-    "bb_high": 866.7903995018473,
-    "bb_low": 719.9196004981527,
-    "bb_mid": 793.355,
-    "vwap20": 759.4488760766209,
+    "date": "2026-12-11",
+    "close": 784.55,
+    "prev_close": 783.65,
+    "change_pct": 0.11484718943405568,
+    "ema20": 792.2939443378584,
+    "ema50": 822.1731401572562,
+    "ema200": 909.1794478333679,
+    "rsi14": 43.96259028689638,
+    "macd": -15.616880277456744,
+    "macd_signal": -20.293075687462128,
+    "atr14": 27.892891222291205,
+    "adx14": 31.89423298031146,
+    "adx_pos": 13.624118203174257,
+    "adx_neg": 23.850737529431303,
+    "bb_high": 843.3824194367771,
+    "bb_low": 727.8675805632229,
+    "bb_mid": 785.625,
+    "vwap20": 758.2816760040819,
     "high_52w": 1129.0,
     "low_52w": 702.05,
-    "volume": 45357.0,
-    "avg_volume20": 196105.45
+    "volume": 2781.0,
+    "avg_volume20": 195004.0
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 939.75,
-      "ema50": 943.17
-    },
-    {
-      "date": "2026-06-19",
-      "close": 948.05,
-      "ema50": 943.36
-    },
     {
       "date": "2026-06-22",
       "close": 946.35,
@@ -55,7 +45,7 @@
     {
       "date": "2026-06-25",
       "close": 928.65,
-      "ema50": 942.27
+      "ema50": 942.28
     },
     {
       "date": "2026-06-29",
@@ -85,12 +75,12 @@
     {
       "date": "2026-07-06",
       "close": 932.4,
-      "ema50": 939.83
+      "ema50": 939.84
     },
     {
       "date": "2026-07-07",
       "close": 954.6,
-      "ema50": 940.41
+      "ema50": 940.42
     },
     {
       "date": "2026-07-08",
@@ -110,7 +100,7 @@
     {
       "date": "2026-07-13",
       "close": 934.4,
-      "ema50": 939.18
+      "ema50": 939.19
     },
     {
       "date": "2026-07-14",
@@ -335,7 +325,7 @@
     {
       "date": "2026-09-15",
       "close": 845.4,
-      "ema50": 900.99
+      "ema50": 901.0
     },
     {
       "date": "2026-09-16",
@@ -626,6 +616,16 @@
       "date": "2026-12-09",
       "close": 790.15,
       "ema50": 825.34
+    },
+    {
+      "date": "2026-12-10",
+      "close": 783.65,
+      "ema50": 823.71
+    },
+    {
+      "date": "2026-12-11",
+      "close": 784.55,
+      "ema50": 822.17
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 790.15 vs EMA20 794.10",
-      "ema20_above_ema50": "EMA20 794.10 vs EMA50 825.34",
-      "ema50_above_ema200": "EMA50 825.34 vs EMA200 911.44",
-      "rsi_above_50": "RSI(14) 45.55 vs 50",
-      "macd_bullish": "MACD -18.30 vs signal -22.59",
-      "adx_trending_up": "ADX(14) 33.12 vs 20, +DI 14.92 vs -DI 22.40",
-      "price_above_vwap20": "Close 790.15 vs 20d VWAP 759.45",
-      "price_above_bb_mid": "Close 790.15 vs BB mid 793.36"
+      "price_above_ema20": "Close 784.55 vs EMA20 792.29",
+      "ema20_above_ema50": "EMA20 792.29 vs EMA50 822.17",
+      "ema50_above_ema200": "EMA50 822.17 vs EMA200 909.18",
+      "rsi_above_50": "RSI(14) 43.96 vs 50",
+      "macd_bullish": "MACD -15.62 vs signal -20.29",
+      "adx_trending_up": "ADX(14) 31.89 vs 20, +DI 13.62 vs -DI 23.85",
+      "price_above_vwap20": "Close 784.55 vs 20d VWAP 758.28",
+      "price_above_bb_mid": "Close 784.55 vs BB mid 785.62"
     },
     "flags_on": [
       "macd_bullish",
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:51:05.047764+00:00"
+  "updated_at": "2026-12-11T04:17:47.976999+00:00"
 }
