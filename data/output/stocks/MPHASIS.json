@@ -4,33 +4,33 @@
   "sector": "IT",
   "indicators": {
     "date": "2026-12-11",
-    "close": 2433.0,
+    "close": 2401.0,
     "prev_close": 2459.0,
-    "change_pct": -1.0573403822692151,
-    "ema20": 2451.58974971352,
-    "ema50": 2438.9185677572245,
-    "ema200": 2443.0449282148797,
-    "rsi14": 48.46717265712701,
-    "macd": 0.8954494823256027,
-    "macd_signal": -0.25842597202257067,
-    "atr14": 86.05390629122314,
-    "adx14": 16.258419864160494,
-    "adx_pos": 23.130848259603347,
-    "adx_neg": 17.94056957414431,
-    "bb_high": 2537.279774891538,
-    "bb_low": 2352.480225108462,
-    "bb_mid": 2444.88,
-    "vwap20": 2445.858814381214,
+    "change_pct": -2.3586823912159414,
+    "ema20": 2448.542130665901,
+    "ema50": 2437.6636302510146,
+    "ema200": 2442.4012512464956,
+    "rsi14": 46.05371905366081,
+    "macd": -1.6572570699108837,
+    "macd_signal": -0.768967281872688,
+    "atr14": 86.83962057739423,
+    "adx14": 16.08345160219518,
+    "adx_pos": 22.921563168623734,
+    "adx_neg": 18.683033283590877,
+    "bb_high": 2537.5367896758635,
+    "bb_low": 2349.023210324137,
+    "bb_mid": 2443.28,
+    "vwap20": 2443.7345105398267,
     "high_52w": 2975.0,
     "low_52w": 2013.0,
-    "volume": 147839.0,
-    "avg_volume20": 744173.15
+    "volume": 1496759.0,
+    "avg_volume20": 811619.15
   },
   "price_history": [
     {
       "date": "2026-06-22",
       "close": 2280.1,
-      "ema50": 2287.69
+      "ema50": 2287.68
     },
     {
       "date": "2026-06-23",
@@ -85,22 +85,22 @@
     {
       "date": "2026-07-08",
       "close": 2241.9,
-      "ema50": 2274.8
+      "ema50": 2274.79
     },
     {
       "date": "2026-07-09",
       "close": 2261.3,
-      "ema50": 2274.27
+      "ema50": 2274.26
     },
     {
       "date": "2026-07-10",
       "close": 2321.9,
-      "ema50": 2276.14
+      "ema50": 2276.13
     },
     {
       "date": "2026-07-13",
       "close": 2390.4,
-      "ema50": 2280.62
+      "ema50": 2280.61
     },
     {
       "date": "2026-07-14",
@@ -130,7 +130,7 @@
     {
       "date": "2026-07-21",
       "close": 2380.1,
-      "ema50": 2301.02
+      "ema50": 2301.01
     },
     {
       "date": "2026-07-22",
@@ -190,7 +190,7 @@
     {
       "date": "2026-08-06",
       "close": 2421.9,
-      "ema50": 2325.16
+      "ema50": 2325.15
     },
     {
       "date": "2026-08-07",
@@ -210,7 +210,7 @@
     {
       "date": "2026-08-12",
       "close": 2537.6,
-      "ema50": 2353.04
+      "ema50": 2353.03
     },
     {
       "date": "2026-08-13",
@@ -220,7 +220,7 @@
     {
       "date": "2026-08-14",
       "close": 2545.0,
-      "ema50": 2367.65
+      "ema50": 2367.64
     },
     {
       "date": "2026-08-17",
@@ -390,7 +390,7 @@
     {
       "date": "2026-10-05",
       "close": 2297.1,
-      "ema50": 2332.48
+      "ema50": 2332.47
     },
     {
       "date": "2026-10-06",
@@ -624,8 +624,8 @@
     },
     {
       "date": "2026-12-11",
-      "close": 2433.0,
-      "ema50": 2438.92
+      "close": 2401.0,
+      "ema50": 2437.66
     }
   ],
   "flags": {
@@ -634,31 +634,30 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,433.00 vs EMA20 2,451.59",
-      "ema20_above_ema50": "EMA20 2,451.59 vs EMA50 2,438.92",
-      "ema50_above_ema200": "EMA50 2,438.92 vs EMA200 2,443.04",
-      "rsi_above_50": "RSI(14) 48.47 vs 50",
-      "macd_bullish": "MACD 0.90 vs signal -0.26",
-      "adx_trending_up": "ADX(14) 16.26 vs 20, +DI 23.13 vs -DI 17.94",
-      "price_above_vwap20": "Close 2,433.00 vs 20d VWAP 2,445.86",
-      "price_above_bb_mid": "Close 2,433.00 vs BB mid 2,444.88"
+      "price_above_ema20": "Close 2,401.00 vs EMA20 2,448.54",
+      "ema20_above_ema50": "EMA20 2,448.54 vs EMA50 2,437.66",
+      "ema50_above_ema200": "EMA50 2,437.66 vs EMA200 2,442.40",
+      "rsi_above_50": "RSI(14) 46.05 vs 50",
+      "macd_bullish": "MACD -1.66 vs signal -0.77",
+      "adx_trending_up": "ADX(14) 16.08 vs 20, +DI 22.92 vs -DI 18.68",
+      "price_above_vwap20": "Close 2,401.00 vs 20d VWAP 2,443.73",
+      "price_above_bb_mid": "Close 2,401.00 vs BB mid 2,443.28"
     },
     "flags_on": [
-      "ema20_above_ema50",
-      "macd_bullish"
+      "ema20_above_ema50"
     ],
-    "flag_count": 2,
+    "flag_count": 1,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-11T04:02:03.862264+00:00"
+  "updated_at": "2026-12-12T04:00:53.334090+00:00"
 }

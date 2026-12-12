@@ -3,35 +3,30 @@
   "name": "Dabur India",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-10",
-    "close": 397.65,
-    "prev_close": 402.4,
-    "change_pct": -1.1804174950298212,
-    "ema20": 400.64942347964814,
-    "ema50": 393.9358295790847,
-    "ema200": 421.21858895917364,
-    "rsi14": 49.84182246138746,
-    "macd": 5.741346190861634,
-    "macd_signal": 7.141543499446443,
-    "atr14": 10.240526102498668,
-    "adx14": 32.9997952926979,
-    "adx_pos": 28.038834181940302,
-    "adx_neg": 18.247310942975915,
-    "bb_high": 428.6161104398141,
-    "bb_low": 372.9838895601859,
-    "bb_mid": 400.8,
-    "vwap20": 408.04595941074734,
+    "date": "2026-12-11",
+    "close": 401.25,
+    "prev_close": 397.65,
+    "change_pct": 0.9053187476424048,
+    "ema20": 400.70662124349116,
+    "ema50": 394.2226553484915,
+    "ema200": 420.97923790569615,
+    "rsi14": 52.08690171404249,
+    "macd": 5.097922363686564,
+    "macd_signal": 6.732819272369083,
+    "atr14": 10.059059952480675,
+    "adx14": 31.8816384224986,
+    "adx_pos": 26.505752672824634,
+    "adx_neg": 18.66978514051186,
+    "bb_high": 428.3302706970179,
+    "bb_low": 375.0647293029821,
+    "bb_mid": 401.6975,
+    "vwap20": 408.49504365291295,
     "high_52w": 534.0,
     "low_52w": 354.3,
-    "volume": 1168986.0,
-    "avg_volume20": 3098820.3
+    "volume": 707825.0,
+    "avg_volume20": 3064875.65
   },
   "price_history": [
-    {
-      "date": "2026-06-19",
-      "close": 423.5,
-      "ema50": 443.02
-    },
     {
       "date": "2026-06-22",
       "close": 422.25,
@@ -626,39 +621,46 @@
       "date": "2026-12-10",
       "close": 397.65,
       "ema50": 393.94
+    },
+    {
+      "date": "2026-12-11",
+      "close": 401.25,
+      "ema50": 394.22
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 397.65 vs EMA20 400.65",
-      "ema20_above_ema50": "EMA20 400.65 vs EMA50 393.94",
-      "ema50_above_ema200": "EMA50 393.94 vs EMA200 421.22",
-      "rsi_above_50": "RSI(14) 49.84 vs 50",
-      "macd_bullish": "MACD 5.74 vs signal 7.14",
-      "adx_trending_up": "ADX(14) 33.00 vs 20, +DI 28.04 vs -DI 18.25",
-      "price_above_vwap20": "Close 397.65 vs 20d VWAP 408.05",
-      "price_above_bb_mid": "Close 397.65 vs BB mid 400.80"
+      "price_above_ema20": "Close 401.25 vs EMA20 400.71",
+      "ema20_above_ema50": "EMA20 400.71 vs EMA50 394.22",
+      "ema50_above_ema200": "EMA50 394.22 vs EMA200 420.98",
+      "rsi_above_50": "RSI(14) 52.09 vs 50",
+      "macd_bullish": "MACD 5.10 vs signal 6.73",
+      "adx_trending_up": "ADX(14) 31.88 vs 20, +DI 26.51 vs -DI 18.67",
+      "price_above_vwap20": "Close 401.25 vs 20d VWAP 408.50",
+      "price_above_bb_mid": "Close 401.25 vs BB mid 401.70"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
+      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 2,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-11T03:37:15.060117+00:00"
+  "updated_at": "2026-12-12T03:34:15.931128+00:00"
 }

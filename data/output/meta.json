@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T03:22:00.489974+00:00",
+  "run_at": "2026-12-12T03:18:24.535365+00:00",
   "symbols": {
     "AARTIIND": {
       "status": "ok",
@@ -461,8 +461,11 @@
       "shareholding_available": false
     },
     "HINDPETRO": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "HINDUNILVR": {
       "status": "ok",
@@ -472,8 +475,11 @@
       "shareholding_available": false
     },
     "ICICIBANK": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "IDEA": {
       "status": "ok",
@@ -525,8 +531,11 @@
       "shareholding_available": false
     },
     "IOC": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "IRB": {
       "status": "ok",
@@ -550,8 +559,11 @@
       "shareholding_available": false
     },
     "IRFC": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "ITC": {
       "status": "ok",
@@ -610,8 +622,11 @@
       "shareholding_available": false
     },
     "KALYANKJIL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "KAYNES": {
       "status": "ok",
@@ -688,8 +703,11 @@
       "shareholding_available": false
     },
     "LUPIN": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "M&M": {
       "status": "ok",
@@ -720,8 +738,11 @@
       "shareholding_available": false
     },
     "MAXHEALTH": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "MAZDOCK": {
       "status": "ok",
@@ -731,8 +752,11 @@
       "shareholding_available": false
     },
     "MEDANTA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "MGL": {
       "status": "ok",
@@ -756,8 +780,11 @@
       "shareholding_available": false
     },
     "MUTHOOTFIN": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "NALCO": {
       "status": "skipped",
@@ -789,8 +816,11 @@
       "shareholding_available": false
     },
     "NESTLEIND": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "NHPC": {
       "status": "ok",
@@ -870,12 +900,18 @@
       "shareholding_available": false
     },
     "PFC": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "PGEL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "PHOENIXLTD": {
       "status": "ok",
@@ -920,12 +956,18 @@
       "shareholding_available": false
     },
     "PRESTIGE": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "RAILTEL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "RAMCOCEM": {
       "status": "ok",
@@ -1013,12 +1055,18 @@
       "shareholding_available": false
     },
     "SJVN": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SONACOMS": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SPICEJET": {
       "status": "skipped",
@@ -1032,12 +1080,18 @@
       "shareholding_available": false
     },
     "SUNPHARMA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SUZLON": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SYMBIOX": {
       "status": "skipped",
@@ -1058,8 +1112,11 @@
       "shareholding_available": false
     },
     "TATACONSUM": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "TATAPOWER": {
       "status": "ok",
@@ -1069,8 +1126,11 @@
       "shareholding_available": false
     },
     "TATASTEEL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "TCI": {
       "status": "ok",
@@ -1087,8 +1147,11 @@
       "shareholding_available": false
     },
     "TECHM": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "TEXRAIL": {
       "status": "ok",
@@ -1105,8 +1168,11 @@
       "shareholding_available": false
     },
     "TITAN": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "TMPV": {
       "status": "ok",
@@ -1158,8 +1224,11 @@
       "shareholding_available": false
     },
     "UPL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "VBL": {
       "status": "ok",
@@ -1183,8 +1252,11 @@
       "shareholding_available": false
     },
     "YESBANK": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "ZYDUSLIFE": {
       "status": "ok",
@@ -1196,7 +1268,7 @@
   },
   "summary": {
     "total": 184,
-    "ok": 152,
-    "skipped": 32
+    "ok": 176,
+    "skipped": 8
   }
 }

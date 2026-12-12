@@ -3,40 +3,30 @@
   "name": "Yes Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-09",
-    "close": 18.29,
-    "prev_close": 17.73,
-    "change_pct": 3.1584884376762474,
-    "ema20": 17.660505825292077,
-    "ema50": 18.336571862682142,
-    "ema200": 20.49875808195525,
-    "rsi14": 58.768000973565684,
-    "macd": 0.010093040511325313,
-    "macd_signal": -0.08254797467483455,
-    "atr14": 0.4925827610733271,
-    "adx14": 16.208602361344816,
-    "adx_pos": 29.401159710050536,
-    "adx_neg": 19.366864019509414,
-    "bb_high": 18.16977870689176,
-    "bb_low": 17.26622129310824,
-    "bb_mid": 17.718,
-    "vwap20": 17.737418920645435,
+    "date": "2026-12-11",
+    "close": 18.06,
+    "prev_close": 18.07,
+    "change_pct": -0.05534034311013593,
+    "ema20": 17.73383810188308,
+    "ema50": 18.31568218257472,
+    "ema200": 20.451560300557368,
+    "rsi14": 54.84415821779742,
+    "macd": 0.05743860836428638,
+    "macd_signal": -0.03537088239729493,
+    "atr14": 0.4773800337856738,
+    "adx14": 16.69298946028928,
+    "adx_pos": 26.158332292604374,
+    "adx_neg": 17.829283184221495,
+    "bb_high": 18.21620543127452,
+    "bb_low": 17.339794568725477,
+    "bb_mid": 17.778,
+    "vwap20": 17.82128989428447,
     "high_52w": 25.78,
     "low_52w": 15.1,
-    "volume": 237368400.0,
-    "avg_volume20": 115784385.05
+    "volume": 84724899.0,
+    "avg_volume20": 107086269.65
   },
   "price_history": [
-    {
-      "date": "2026-06-18",
-      "close": 25.48,
-      "ema50": 22.08
-    },
-    {
-      "date": "2026-06-19",
-      "close": 25.41,
-      "ema50": 22.21
-    },
     {
       "date": "2026-06-22",
       "close": 24.96,
@@ -626,6 +616,16 @@
       "date": "2026-12-09",
       "close": 18.29,
       "ema50": 18.34
+    },
+    {
+      "date": "2026-12-10",
+      "close": 18.07,
+      "ema50": 18.33
+    },
+    {
+      "date": "2026-12-11",
+      "close": 18.06,
+      "ema50": 18.32
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 18.29 vs EMA20 17.66",
-      "ema20_above_ema50": "EMA20 17.66 vs EMA50 18.34",
-      "ema50_above_ema200": "EMA50 18.34 vs EMA200 20.50",
-      "rsi_above_50": "RSI(14) 58.77 vs 50",
-      "macd_bullish": "MACD 0.01 vs signal -0.08",
-      "adx_trending_up": "ADX(14) 16.21 vs 20, +DI 29.40 vs -DI 19.37",
-      "price_above_vwap20": "Close 18.29 vs 20d VWAP 17.74",
-      "price_above_bb_mid": "Close 18.29 vs BB mid 17.72"
+      "price_above_ema20": "Close 18.06 vs EMA20 17.73",
+      "ema20_above_ema50": "EMA20 17.73 vs EMA50 18.32",
+      "ema50_above_ema200": "EMA50 18.32 vs EMA200 20.45",
+      "rsi_above_50": "RSI(14) 54.84 vs 50",
+      "macd_bullish": "MACD 0.06 vs signal -0.04",
+      "adx_trending_up": "ADX(14) 16.69 vs 20, +DI 26.16 vs -DI 17.83",
+      "price_above_vwap20": "Close 18.06 vs 20d VWAP 17.82",
+      "price_above_bb_mid": "Close 18.06 vs BB mid 17.78"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,5 +663,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-10T01:57:23.710147+00:00"
+  "updated_at": "2026-12-12T04:25:56.404409+00:00"
 }
