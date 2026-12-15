@@ -3,44 +3,34 @@
   "name": "Oberoi Realty",
   "sector": "Realty",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 1888.0,
-    "prev_close": 1866.9,
-    "change_pct": 1.1302158658739037,
-    "ema20": 1871.5033715673007,
-    "ema50": 1818.4324048569101,
-    "ema200": 1750.6003883957846,
-    "rsi14": 54.9783648991356,
-    "macd": 38.6038574881768,
-    "macd_signal": 46.759226823463855,
-    "atr14": 54.734881306801775,
-    "adx14": 34.78855719225656,
-    "adx_pos": 22.11463261259499,
-    "adx_neg": 16.405789665152984,
-    "bb_high": 1994.02778799505,
-    "bb_low": 1765.0522120049504,
-    "bb_mid": 1879.5400000000002,
-    "vwap20": 1897.5058376292664,
+    "date": "2026-12-15",
+    "close": 1865.2,
+    "prev_close": 1905.2,
+    "change_pct": -2.099517111064455,
+    "ema20": 1873.8066148203984,
+    "ema50": 1823.5356602823272,
+    "ema200": 1753.4389046848514,
+    "rsi14": 51.123893085753615,
+    "macd": 31.511719030309905,
+    "macd_signal": 42.092345227175656,
+    "atr14": 53.92956602485115,
+    "adx14": 32.4130509097938,
+    "adx_pos": 22.993394546232874,
+    "adx_neg": 17.933136865497264,
+    "bb_high": 1985.9156211409718,
+    "bb_low": 1793.0843788590282,
+    "bb_mid": 1889.5,
+    "vwap20": 1903.0752746697524,
     "high_52w": 2002.3,
     "low_52w": 1391.2,
-    "volume": 172429.0,
-    "avg_volume20": 520356.5
+    "volume": 155371.0,
+    "avg_volume20": 519872.8
   },
   "price_history": [
     {
-      "date": "2026-06-22",
-      "close": 1691.1,
-      "ema50": 1642.12
-    },
-    {
-      "date": "2026-06-23",
-      "close": 1704.4,
-      "ema50": 1644.56
-    },
-    {
       "date": "2026-06-24",
       "close": 1753.1,
-      "ema50": 1648.81
+      "ema50": 1648.82
     },
     {
       "date": "2026-06-25",
@@ -65,7 +55,7 @@
     {
       "date": "2026-07-02",
       "close": 1864.7,
-      "ema50": 1674.52
+      "ema50": 1674.53
     },
     {
       "date": "2026-07-03",
@@ -85,7 +75,7 @@
     {
       "date": "2026-07-08",
       "close": 1870.1,
-      "ema50": 1710.06
+      "ema50": 1710.07
     },
     {
       "date": "2026-07-09",
@@ -170,7 +160,7 @@
     {
       "date": "2026-07-31",
       "close": 1827.7,
-      "ema50": 1782.83
+      "ema50": 1782.84
     },
     {
       "date": "2026-08-03",
@@ -210,7 +200,7 @@
     {
       "date": "2026-08-12",
       "close": 1799.9,
-      "ema50": 1786.76
+      "ema50": 1786.77
     },
     {
       "date": "2026-08-13",
@@ -626,43 +616,51 @@
       "date": "2026-12-11",
       "close": 1888.0,
       "ema50": 1818.43
+    },
+    {
+      "date": "2026-12-14",
+      "close": 1905.2,
+      "ema50": 1821.84
+    },
+    {
+      "date": "2026-12-15",
+      "close": 1865.2,
+      "ema50": 1823.54
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
-      "price_above_bb_mid": true
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,888.00 vs EMA20 1,871.50",
-      "ema20_above_ema50": "EMA20 1,871.50 vs EMA50 1,818.43",
-      "ema50_above_ema200": "EMA50 1,818.43 vs EMA200 1,750.60",
-      "rsi_above_50": "RSI(14) 54.98 vs 50",
-      "macd_bullish": "MACD 38.60 vs signal 46.76",
-      "adx_trending_up": "ADX(14) 34.79 vs 20, +DI 22.11 vs -DI 16.41",
-      "price_above_vwap20": "Close 1,888.00 vs 20d VWAP 1,897.51",
-      "price_above_bb_mid": "Close 1,888.00 vs BB mid 1,879.54"
+      "price_above_ema20": "Close 1,865.20 vs EMA20 1,873.81",
+      "ema20_above_ema50": "EMA20 1,873.81 vs EMA50 1,823.54",
+      "ema50_above_ema200": "EMA50 1,823.54 vs EMA200 1,753.44",
+      "rsi_above_50": "RSI(14) 51.12 vs 50",
+      "macd_bullish": "MACD 31.51 vs signal 42.09",
+      "adx_trending_up": "ADX(14) 32.41 vs 20, +DI 22.99 vs -DI 17.93",
+      "price_above_vwap20": "Close 1,865.20 vs 20d VWAP 1,903.08",
+      "price_above_bb_mid": "Close 1,865.20 vs BB mid 1,889.50"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "adx_trending_up",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 6,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T04:04:44.423923+00:00"
+  "updated_at": "2026-12-15T08:17:59.281838+00:00"
 }

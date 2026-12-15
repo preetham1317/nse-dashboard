@@ -3,40 +3,30 @@
   "name": "Zydus Lifesciences",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 1254.9,
-    "prev_close": 1249.0,
-    "change_pct": 0.4723779023218648,
-    "ema20": 1208.458141612599,
-    "ema50": 1188.0672665086768,
-    "ema200": 1107.287847364576,
-    "rsi14": 63.69436174425072,
-    "macd": 13.000677206579667,
-    "macd_signal": 8.069133803414358,
-    "atr14": 30.31595589231411,
-    "adx14": 9.734344668176728,
-    "adx_pos": 22.733224874982362,
-    "adx_neg": 14.065180188129728,
-    "bb_high": 1249.2544643620377,
-    "bb_low": 1159.4555356379624,
-    "bb_mid": 1204.355,
-    "vwap20": 1204.334638334201,
-    "high_52w": 1266.6,
+    "date": "2026-12-15",
+    "close": 1266.6,
+    "prev_close": 1254.6,
+    "change_pct": 0.9564801530368245,
+    "ema20": 1217.971403905098,
+    "ema50": 1193.65378161731,
+    "ema200": 1110.248478123,
+    "rsi14": 65.9146746835498,
+    "macd": 17.455455783673415,
+    "macd_signal": 11.064610414675176,
+    "atr14": 29.479574213169283,
+    "adx14": 12.228691720501526,
+    "adx_pos": 22.3176536672658,
+    "adx_neg": 12.714008222607772,
+    "bb_high": 1266.359970930205,
+    "bb_low": 1156.2800290697949,
+    "bb_mid": 1211.32,
+    "vwap20": 1207.68585597514,
+    "high_52w": 1273.1,
     "low_52w": 835.5,
-    "volume": 1524192.0,
-    "avg_volume20": 1270443.6
+    "volume": 457179.0,
+    "avg_volume20": 1211052.5
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 1085.5,
-      "ema50": 1020.39
-    },
-    {
-      "date": "2026-06-23",
-      "close": 1112.2,
-      "ema50": 1023.99
-    },
     {
       "date": "2026-06-24",
       "close": 1099.3,
@@ -95,7 +85,7 @@
     {
       "date": "2026-07-10",
       "close": 1150.8,
-      "ema50": 1064.9
+      "ema50": 1064.89
     },
     {
       "date": "2026-07-13",
@@ -165,7 +155,7 @@
     {
       "date": "2026-07-30",
       "close": 1115.1,
-      "ema50": 1091.47
+      "ema50": 1091.46
     },
     {
       "date": "2026-07-31",
@@ -626,6 +616,16 @@
       "date": "2026-12-11",
       "close": 1254.9,
       "ema50": 1188.07
+    },
+    {
+      "date": "2026-12-14",
+      "close": 1254.6,
+      "ema50": 1190.68
+    },
+    {
+      "date": "2026-12-15",
+      "close": 1266.6,
+      "ema50": 1193.65
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,254.90 vs EMA20 1,208.46",
-      "ema20_above_ema50": "EMA20 1,208.46 vs EMA50 1,188.07",
-      "ema50_above_ema200": "EMA50 1,188.07 vs EMA200 1,107.29",
-      "rsi_above_50": "RSI(14) 63.69 vs 50",
-      "macd_bullish": "MACD 13.00 vs signal 8.07",
-      "adx_trending_up": "ADX(14) 9.73 vs 20, +DI 22.73 vs -DI 14.07",
-      "price_above_vwap20": "Close 1,254.90 vs 20d VWAP 1,204.33",
-      "price_above_bb_mid": "Close 1,254.90 vs BB mid 1,204.36"
+      "price_above_ema20": "Close 1,266.60 vs EMA20 1,217.97",
+      "ema20_above_ema50": "EMA20 1,217.97 vs EMA50 1,193.65",
+      "ema50_above_ema200": "EMA50 1,193.65 vs EMA200 1,110.25",
+      "rsi_above_50": "RSI(14) 65.91 vs 50",
+      "macd_bullish": "MACD 17.46 vs signal 11.06",
+      "adx_trending_up": "ADX(14) 12.23 vs 20, +DI 22.32 vs -DI 12.71",
+      "price_above_vwap20": "Close 1,266.60 vs 20d VWAP 1,207.69",
+      "price_above_bb_mid": "Close 1,266.60 vs BB mid 1,211.32"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T04:26:19.484308+00:00"
+  "updated_at": "2026-12-15T08:38:04.388276+00:00"
 }

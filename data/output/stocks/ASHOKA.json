@@ -3,40 +3,30 @@
   "name": "Ashoka Buildcon",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 106.78,
-    "prev_close": 105.52,
-    "change_pct": 1.1940864291129691,
-    "ema20": 108.84483732691572,
-    "ema50": 108.95948224881538,
-    "ema200": 123.29062041778108,
-    "rsi14": 45.94970300583175,
-    "macd": -0.2056373892470873,
-    "macd_signal": 0.7789522665996504,
-    "atr14": 3.5588317653150816,
-    "adx14": 17.629454072495996,
-    "adx_pos": 25.10850946863289,
-    "adx_neg": 27.985406446797136,
-    "bb_high": 117.8121345868065,
-    "bb_low": 103.71886541319351,
-    "bb_mid": 110.7655,
-    "vwap20": 114.43092995599086,
+    "date": "2026-12-15",
+    "close": 104.5,
+    "prev_close": 105.54,
+    "change_pct": -0.9854083759712017,
+    "ema20": 108.14627273246384,
+    "ema50": 108.65575784997769,
+    "ema200": 122.88995009431576,
+    "rsi14": 41.83948810775218,
+    "macd": -0.6831809182447586,
+    "macd_signal": 0.29315325820148963,
+    "atr14": 3.388380450709462,
+    "adx14": 15.856900842053761,
+    "adx_pos": 24.108993105519083,
+    "adx_neg": 27.662988137878703,
+    "bb_high": 118.03716685300483,
+    "bb_low": 102.53383314699516,
+    "bb_mid": 110.2855,
+    "vwap20": 114.43031885124027,
     "high_52w": 177.9,
     "low_52w": 95.31,
-    "volume": 550077.0,
-    "avg_volume20": 3665438.15
+    "volume": 539925.0,
+    "avg_volume20": 3607910.8
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 135.53,
-      "ema50": 128.18
-    },
-    {
-      "date": "2026-06-23",
-      "close": 134.48,
-      "ema50": 128.43
-    },
     {
       "date": "2026-06-24",
       "close": 134.41,
@@ -626,6 +616,16 @@
       "date": "2026-12-11",
       "close": 106.78,
       "ema50": 108.96
+    },
+    {
+      "date": "2026-12-14",
+      "close": 105.54,
+      "ema50": 108.83
+    },
+    {
+      "date": "2026-12-15",
+      "close": 104.5,
+      "ema50": 108.66
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 106.78 vs EMA20 108.84",
-      "ema20_above_ema50": "EMA20 108.84 vs EMA50 108.96",
-      "ema50_above_ema200": "EMA50 108.96 vs EMA200 123.29",
-      "rsi_above_50": "RSI(14) 45.95 vs 50",
-      "macd_bullish": "MACD -0.21 vs signal 0.78",
-      "adx_trending_up": "ADX(14) 17.63 vs 20, +DI 25.11 vs -DI 27.99",
-      "price_above_vwap20": "Close 106.78 vs 20d VWAP 114.43",
-      "price_above_bb_mid": "Close 106.78 vs BB mid 110.77"
+      "price_above_ema20": "Close 104.50 vs EMA20 108.15",
+      "ema20_above_ema50": "EMA20 108.15 vs EMA50 108.66",
+      "ema50_above_ema200": "EMA50 108.66 vs EMA200 122.89",
+      "rsi_above_50": "RSI(14) 41.84 vs 50",
+      "macd_bullish": "MACD -0.68 vs signal 0.29",
+      "adx_trending_up": "ADX(14) 15.86 vs 20, +DI 24.11 vs -DI 27.66",
+      "price_above_vwap20": "Close 104.50 vs 20d VWAP 114.43",
+      "price_above_bb_mid": "Close 104.50 vs BB mid 110.29"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T03:21:55.928370+00:00"
+  "updated_at": "2026-12-15T07:39:55.591854+00:00"
 }

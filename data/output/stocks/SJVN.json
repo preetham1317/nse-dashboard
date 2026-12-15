@@ -3,40 +3,30 @@
   "name": "SJVN Ltd",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 52.98,
-    "prev_close": 53.87,
-    "change_pct": -1.6521254872842037,
-    "ema20": 54.63896912848359,
-    "ema50": 56.30054789012797,
-    "ema200": 65.65427734391221,
-    "rsi14": 38.77525904317267,
-    "macd": -0.6326129229491997,
-    "macd_signal": -0.47680229475193214,
-    "atr14": 1.3867052096448833,
-    "adx14": 11.953774196042415,
-    "adx_pos": 16.777370232361456,
-    "adx_neg": 21.903752246381686,
-    "bb_high": 57.00575130130348,
-    "bb_low": 52.82724869869652,
-    "bb_mid": 54.9165,
-    "vwap20": 55.24317013842622,
+    "date": "2026-12-15",
+    "close": 55.25,
+    "prev_close": 51.96,
+    "change_pct": 6.331793687451884,
+    "ema20": 54.46632166753417,
+    "ema50": 56.0958044038996,
+    "ema200": 65.38601120155678,
+    "rsi14": 52.15269303304595,
+    "macd": -0.6043519233707002,
+    "macd_signal": -0.5490376356251676,
+    "atr14": 1.7972611246571122,
+    "adx14": 13.7642358619385,
+    "adx_pos": 31.19210488998263,
+    "adx_neg": 19.111318969988226,
+    "bb_high": 56.54695550850295,
+    "bb_low": 52.608044491497054,
+    "bb_mid": 54.5775,
+    "vwap20": 55.07626064665374,
     "high_52w": 88.8,
     "low_52w": 46.08,
-    "volume": 1736410.0,
-    "avg_volume20": 2046227.05
+    "volume": 149669498.0,
+    "avg_volume20": 9383597.8
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 74.14,
-      "ema50": 74.07
-    },
-    {
-      "date": "2026-06-23",
-      "close": 72.96,
-      "ema50": 74.02
-    },
     {
       "date": "2026-06-24",
       "close": 72.91,
@@ -45,7 +35,7 @@
     {
       "date": "2026-06-25",
       "close": 72.09,
-      "ema50": 73.91
+      "ema50": 73.9
     },
     {
       "date": "2026-06-29",
@@ -626,36 +616,51 @@
       "date": "2026-12-11",
       "close": 52.98,
       "ema50": 56.3
+    },
+    {
+      "date": "2026-12-14",
+      "close": 51.96,
+      "ema50": 56.13
+    },
+    {
+      "date": "2026-12-15",
+      "close": 55.25,
+      "ema50": 56.1
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 52.98 vs EMA20 54.64",
-      "ema20_above_ema50": "EMA20 54.64 vs EMA50 56.30",
-      "ema50_above_ema200": "EMA50 56.30 vs EMA200 65.65",
-      "rsi_above_50": "RSI(14) 38.78 vs 50",
-      "macd_bullish": "MACD -0.63 vs signal -0.48",
-      "adx_trending_up": "ADX(14) 11.95 vs 20, +DI 16.78 vs -DI 21.90",
-      "price_above_vwap20": "Close 52.98 vs 20d VWAP 55.24",
-      "price_above_bb_mid": "Close 52.98 vs BB mid 54.92"
+      "price_above_ema20": "Close 55.25 vs EMA20 54.47",
+      "ema20_above_ema50": "EMA20 54.47 vs EMA50 56.10",
+      "ema50_above_ema200": "EMA50 56.10 vs EMA200 65.39",
+      "rsi_above_50": "RSI(14) 52.15 vs 50",
+      "macd_bullish": "MACD -0.60 vs signal -0.55",
+      "adx_trending_up": "ADX(14) 13.76 vs 20, +DI 31.19 vs -DI 19.11",
+      "price_above_vwap20": "Close 55.25 vs 20d VWAP 55.08",
+      "price_above_bb_mid": "Close 55.25 vs BB mid 54.58"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "price_above_ema20",
+      "rsi_above_50",
+      "price_above_vwap20",
+      "price_above_bb_mid"
+    ],
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T04:15:31.847292+00:00"
+  "updated_at": "2026-12-15T08:28:08.630200+00:00"
 }

@@ -3,40 +3,30 @@
   "name": "Indraprastha Gas",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 151.15,
-    "prev_close": 152.0,
-    "change_pct": -0.5592105263157857,
-    "ema20": 148.64391841544327,
-    "ema50": 147.21192221626487,
-    "ema200": 157.33851289131508,
-    "rsi14": 56.447801146403556,
-    "macd": 1.544992511792998,
-    "macd_signal": 1.556571468324338,
-    "atr14": 3.719463474791642,
-    "adx14": 14.51545251967147,
-    "adx_pos": 27.119232147673117,
-    "adx_neg": 19.561388834601285,
-    "bb_high": 155.1609144886204,
-    "bb_low": 143.75608551137964,
-    "bb_mid": 149.45850000000002,
-    "vwap20": 149.42781589724544,
+    "date": "2026-12-15",
+    "close": 147.36,
+    "prev_close": 149.82,
+    "change_pct": -1.6419703644373111,
+    "ema20": 148.6229808344103,
+    "ema50": 147.31597793408065,
+    "ema200": 156.99609045823922,
+    "rsi14": 48.616829973176614,
+    "macd": 1.1605636773492733,
+    "macd_signal": 1.4601154636321587,
+    "atr14": 3.8820884043773605,
+    "adx14": 15.587112599526813,
+    "adx_pos": 28.042001810295563,
+    "adx_neg": 19.472056862103905,
+    "bb_high": 154.50633913208748,
+    "bb_low": 145.15566086791256,
+    "bb_mid": 149.83100000000002,
+    "vwap20": 150.10783714188346,
     "high_52w": 199.2,
     "low_52w": 125.63,
-    "volume": 1397163.0,
-    "avg_volume20": 1310062.6
+    "volume": 705399.0,
+    "avg_volume20": 1282334.0
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 169.74,
-      "ema50": 163.71
-    },
-    {
-      "date": "2026-06-23",
-      "close": 169.33,
-      "ema50": 163.93
-    },
     {
       "date": "2026-06-24",
       "close": 167.94,
@@ -75,7 +65,7 @@
     {
       "date": "2026-07-06",
       "close": 152.22,
-      "ema50": 162.95
+      "ema50": 162.94
     },
     {
       "date": "2026-07-07",
@@ -105,7 +95,7 @@
     {
       "date": "2026-07-14",
       "close": 151.79,
-      "ema50": 160.66
+      "ema50": 160.65
     },
     {
       "date": "2026-07-15",
@@ -170,7 +160,7 @@
     {
       "date": "2026-07-31",
       "close": 151.98,
-      "ema50": 157.09
+      "ema50": 157.08
     },
     {
       "date": "2026-08-03",
@@ -185,7 +175,7 @@
     {
       "date": "2026-08-05",
       "close": 154.08,
-      "ema50": 156.82
+      "ema50": 156.81
     },
     {
       "date": "2026-08-06",
@@ -626,42 +616,48 @@
       "date": "2026-12-11",
       "close": 151.15,
       "ema50": 147.21
+    },
+    {
+      "date": "2026-12-14",
+      "close": 149.82,
+      "ema50": 147.31
+    },
+    {
+      "date": "2026-12-15",
+      "close": 147.36,
+      "ema50": 147.32
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 151.15 vs EMA20 148.64",
-      "ema20_above_ema50": "EMA20 148.64 vs EMA50 147.21",
-      "ema50_above_ema200": "EMA50 147.21 vs EMA200 157.34",
-      "rsi_above_50": "RSI(14) 56.45 vs 50",
-      "macd_bullish": "MACD 1.54 vs signal 1.56",
-      "adx_trending_up": "ADX(14) 14.52 vs 20, +DI 27.12 vs -DI 19.56",
-      "price_above_vwap20": "Close 151.15 vs 20d VWAP 149.43",
-      "price_above_bb_mid": "Close 151.15 vs BB mid 149.46"
+      "price_above_ema20": "Close 147.36 vs EMA20 148.62",
+      "ema20_above_ema50": "EMA20 148.62 vs EMA50 147.32",
+      "ema50_above_ema200": "EMA50 147.32 vs EMA200 157.00",
+      "rsi_above_50": "RSI(14) 48.62 vs 50",
+      "macd_bullish": "MACD 1.16 vs signal 1.46",
+      "adx_trending_up": "ADX(14) 15.59 vs 20, +DI 28.04 vs -DI 19.47",
+      "price_above_vwap20": "Close 147.36 vs 20d VWAP 150.11",
+      "price_above_bb_mid": "Close 147.36 vs BB mid 149.83"
     },
     "flags_on": [
-      "price_above_ema20",
-      "ema20_above_ema50",
-      "rsi_above_50",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "ema20_above_ema50"
     ],
-    "flag_count": 5,
+    "flag_count": 1,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T03:45:51.403201+00:00"
+  "updated_at": "2026-12-15T08:01:03.172776+00:00"
 }

@@ -3,40 +3,30 @@
   "name": "Asian Paints",
   "sector": "Consumer Durables",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 2616.6,
-    "prev_close": 2572.7,
-    "change_pct": 1.7063785128464297,
-    "ema20": 2561.142705977773,
-    "ema50": 2520.4367500009366,
-    "ema200": 2534.3612653199657,
-    "rsi14": 59.91922516582857,
-    "macd": 30.368684823324656,
-    "macd_signal": 34.404726426633715,
-    "atr14": 58.732994639182394,
-    "adx14": 17.940338830196218,
-    "adx_pos": 30.592983265210144,
-    "adx_neg": 17.220014838965618,
-    "bb_high": 2631.026818792738,
-    "bb_low": 2528.553181207262,
-    "bb_mid": 2579.79,
-    "vwap20": 2580.180178482252,
-    "high_52w": 2974.5,
+    "date": "2026-12-15",
+    "close": 2615.3,
+    "prev_close": 2628.7,
+    "change_pct": -0.5097576748963227,
+    "ema20": 2572.1218069341858,
+    "ema50": 2528.2360053114935,
+    "ema200": 2536.143337224558,
+    "rsi14": 58.92879787791498,
+    "macd": 32.10695794012145,
+    "macd_signal": 33.5841156812896,
+    "atr14": 56.046816806203665,
+    "adx14": 19.504101693529122,
+    "adx_pos": 29.05116481578873,
+    "adx_neg": 16.196712015767012,
+    "bb_high": 2640.8195932226886,
+    "bb_low": 2530.870406777312,
+    "bb_mid": 2585.8450000000003,
+    "vwap20": 2584.3405174695135,
+    "high_52w": 2914.5,
     "low_52w": 2115.0,
-    "volume": 719468.0,
-    "avg_volume20": 883615.4
+    "volume": 209530.0,
+    "avg_volume20": 850477.8
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 2674.0,
-      "ema50": 2599.28
-    },
-    {
-      "date": "2026-06-23",
-      "close": 2661.2,
-      "ema50": 2601.71
-    },
     {
       "date": "2026-06-24",
       "close": 2667.5,
@@ -45,12 +35,12 @@
     {
       "date": "2026-06-25",
       "close": 2645.2,
-      "ema50": 2605.89
+      "ema50": 2605.9
     },
     {
       "date": "2026-06-29",
       "close": 2656.9,
-      "ema50": 2607.89
+      "ema50": 2607.9
     },
     {
       "date": "2026-06-30",
@@ -626,6 +616,16 @@
       "date": "2026-12-11",
       "close": 2616.6,
       "ema50": 2520.44
+    },
+    {
+      "date": "2026-12-14",
+      "close": 2628.7,
+      "ema50": 2524.68
+    },
+    {
+      "date": "2026-12-15",
+      "close": 2615.3,
+      "ema50": 2528.24
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,616.60 vs EMA20 2,561.14",
-      "ema20_above_ema50": "EMA20 2,561.14 vs EMA50 2,520.44",
-      "ema50_above_ema200": "EMA50 2,520.44 vs EMA200 2,534.36",
-      "rsi_above_50": "RSI(14) 59.92 vs 50",
-      "macd_bullish": "MACD 30.37 vs signal 34.40",
-      "adx_trending_up": "ADX(14) 17.94 vs 20, +DI 30.59 vs -DI 17.22",
-      "price_above_vwap20": "Close 2,616.60 vs 20d VWAP 2,580.18",
-      "price_above_bb_mid": "Close 2,616.60 vs BB mid 2,579.79"
+      "price_above_ema20": "Close 2,615.30 vs EMA20 2,572.12",
+      "ema20_above_ema50": "EMA20 2,572.12 vs EMA50 2,528.24",
+      "ema50_above_ema200": "EMA50 2,528.24 vs EMA200 2,536.14",
+      "rsi_above_50": "RSI(14) 58.93 vs 50",
+      "macd_bullish": "MACD 32.11 vs signal 33.58",
+      "adx_trending_up": "ADX(14) 19.50 vs 20, +DI 29.05 vs -DI 16.20",
+      "price_above_vwap20": "Close 2,615.30 vs 20d VWAP 2,584.34",
+      "price_above_bb_mid": "Close 2,615.30 vs BB mid 2,585.85"
     },
     "flags_on": [
       "price_above_ema20",
@@ -663,5 +663,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T03:22:42.165730+00:00"
+  "updated_at": "2026-12-15T07:40:27.197024+00:00"
 }

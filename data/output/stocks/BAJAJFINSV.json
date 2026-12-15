@@ -3,40 +3,30 @@
   "name": "Bajaj Finserv",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 1865.0,
-    "prev_close": 1835.5,
-    "change_pct": 1.6071915009534188,
-    "ema20": 1834.2824651481892,
-    "ema50": 1824.5341998733593,
-    "ema200": 1862.8706250002017,
-    "rsi14": 55.694645336028294,
-    "macd": 7.546833529464493,
-    "macd_signal": 11.805682186933634,
-    "atr14": 48.34547893759031,
-    "adx14": 25.249357313895977,
-    "adx_pos": 24.747113189981018,
-    "adx_neg": 17.0274972352475,
-    "bb_high": 1922.0102912335183,
-    "bb_low": 1783.289708766482,
-    "bb_mid": 1852.65,
-    "vwap20": 1864.6430584562784,
+    "date": "2026-12-15",
+    "close": 1885.7,
+    "prev_close": 1890.9,
+    "change_pct": -0.2750013221217434,
+    "ema20": 1844.0579816745949,
+    "ema50": 1829.4333881716311,
+    "ema200": 1863.4780940826774,
+    "rsi14": 58.129075605969305,
+    "macd": 13.580610198552904,
+    "macd_signal": 12.069256619965586,
+    "atr14": 46.84227520670088,
+    "adx14": 25.40095407622403,
+    "adx_pos": 26.06918911594649,
+    "adx_neg": 15.153024916577243,
+    "bb_high": 1928.2579900328446,
+    "bb_low": 1783.3820099671557,
+    "bb_mid": 1855.8200000000002,
+    "vwap20": 1866.782453991443,
     "high_52w": 2118.5,
     "low_52w": 1597.0,
-    "volume": 938505.0,
-    "avg_volume20": 1279853.4
+    "volume": 365917.0,
+    "avg_volume20": 1321887.25
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 1782.2,
-      "ema50": 1767.47
-    },
-    {
-      "date": "2026-06-23",
-      "close": 1765.0,
-      "ema50": 1767.37
-    },
     {
       "date": "2026-06-24",
       "close": 1780.5,
@@ -70,7 +60,7 @@
     {
       "date": "2026-07-03",
       "close": 1895.6,
-      "ema50": 1777.31
+      "ema50": 1777.32
     },
     {
       "date": "2026-07-06",
@@ -100,7 +90,7 @@
     {
       "date": "2026-07-13",
       "close": 1908.1,
-      "ema50": 1801.23
+      "ema50": 1801.24
     },
     {
       "date": "2026-07-14",
@@ -280,7 +270,7 @@
     {
       "date": "2026-09-01",
       "close": 1972.0,
-      "ema50": 1947.28
+      "ema50": 1947.29
     },
     {
       "date": "2026-09-02",
@@ -626,6 +616,16 @@
       "date": "2026-12-11",
       "close": 1865.0,
       "ema50": 1824.53
+    },
+    {
+      "date": "2026-12-14",
+      "close": 1890.9,
+      "ema50": 1827.14
+    },
+    {
+      "date": "2026-12-15",
+      "close": 1885.7,
+      "ema50": 1829.43
     }
   ],
   "flags": {
@@ -634,35 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
-      "macd_bullish": false,
+      "macd_bullish": true,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,865.00 vs EMA20 1,834.28",
-      "ema20_above_ema50": "EMA20 1,834.28 vs EMA50 1,824.53",
-      "ema50_above_ema200": "EMA50 1,824.53 vs EMA200 1,862.87",
-      "rsi_above_50": "RSI(14) 55.69 vs 50",
-      "macd_bullish": "MACD 7.55 vs signal 11.81",
-      "adx_trending_up": "ADX(14) 25.25 vs 20, +DI 24.75 vs -DI 17.03",
-      "price_above_vwap20": "Close 1,865.00 vs 20d VWAP 1,864.64",
-      "price_above_bb_mid": "Close 1,865.00 vs BB mid 1,852.65"
+      "price_above_ema20": "Close 1,885.70 vs EMA20 1,844.06",
+      "ema20_above_ema50": "EMA20 1,844.06 vs EMA50 1,829.43",
+      "ema50_above_ema200": "EMA50 1,829.43 vs EMA200 1,863.48",
+      "rsi_above_50": "RSI(14) 58.13 vs 50",
+      "macd_bullish": "MACD 13.58 vs signal 12.07",
+      "adx_trending_up": "ADX(14) 25.40 vs 20, +DI 26.07 vs -DI 15.15",
+      "price_above_vwap20": "Close 1,885.70 vs 20d VWAP 1,866.78",
+      "price_above_bb_mid": "Close 1,885.70 vs BB mid 1,855.82"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
+      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 6,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T03:25:01.059766+00:00"
+  "updated_at": "2026-12-15T07:42:26.649583+00:00"
 }

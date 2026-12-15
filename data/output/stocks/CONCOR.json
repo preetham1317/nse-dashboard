@@ -3,40 +3,30 @@
   "name": "Container Corporation of India",
   "sector": "Logistics",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 404.55,
-    "prev_close": 405.45,
-    "change_pct": -0.22197558268589895,
-    "ema20": 419.00252808663487,
-    "ema50": 434.3159855428809,
-    "ema200": 471.5485869102634,
-    "rsi14": 32.88999529600282,
-    "macd": -8.693954031694716,
-    "macd_signal": -7.129836963175973,
-    "atr14": 9.54624452546995,
-    "adx14": 26.39961047681549,
-    "adx_pos": 10.578009167138001,
-    "adx_neg": 27.836578879115663,
-    "bb_high": 450.1497394379718,
-    "bb_low": 395.94026056202813,
-    "bb_mid": 423.04499999999996,
-    "vwap20": 420.21740950386487,
+    "date": "2026-12-15",
+    "close": 402.8,
+    "prev_close": 402.1,
+    "change_pct": 0.17408604824670196,
+    "ema20": 416.00297650629284,
+    "ema50": 431.86621847822386,
+    "ema200": 470.0098787864036,
+    "rsi14": 32.36052833906048,
+    "macd": -9.025289469674476,
+    "macd_signal": -7.80308961763833,
+    "atr14": 9.248037371453,
+    "adx14": 28.05848866171658,
+    "adx_pos": 11.279648812764329,
+    "adx_neg": 25.934448777938425,
+    "bb_high": 445.47782676441716,
+    "bb_low": 392.6871732355828,
+    "bb_mid": 419.0825,
+    "vwap20": 418.20199038019786,
     "high_52w": 543.7,
     "low_52w": 399.6,
-    "volume": 1741649.0,
-    "avg_volume20": 1282021.6
+    "volume": 489655.0,
+    "avg_volume20": 1303076.0
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 473.65,
-      "ema50": 478.74
-    },
-    {
-      "date": "2026-06-23",
-      "close": 479.25,
-      "ema50": 478.76
-    },
     {
       "date": "2026-06-24",
       "close": 473.95,
@@ -60,7 +50,7 @@
     {
       "date": "2026-07-01",
       "close": 480.25,
-      "ema50": 477.94
+      "ema50": 477.93
     },
     {
       "date": "2026-07-02",
@@ -90,7 +80,7 @@
     {
       "date": "2026-07-09",
       "close": 457.1,
-      "ema50": 476.38
+      "ema50": 476.37
     },
     {
       "date": "2026-07-10",
@@ -130,7 +120,7 @@
     {
       "date": "2026-07-21",
       "close": 491.65,
-      "ema50": 479.03
+      "ema50": 479.02
     },
     {
       "date": "2026-07-22",
@@ -375,7 +365,7 @@
     {
       "date": "2026-09-29",
       "close": 443.5,
-      "ema50": 492.28
+      "ema50": 492.27
     },
     {
       "date": "2026-09-30",
@@ -626,6 +616,16 @@
       "date": "2026-12-11",
       "close": 404.55,
       "ema50": 434.32
+    },
+    {
+      "date": "2026-12-14",
+      "close": 402.1,
+      "ema50": 433.05
+    },
+    {
+      "date": "2026-12-15",
+      "close": 402.8,
+      "ema50": 431.87
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 404.55 vs EMA20 419.00",
-      "ema20_above_ema50": "EMA20 419.00 vs EMA50 434.32",
-      "ema50_above_ema200": "EMA50 434.32 vs EMA200 471.55",
-      "rsi_above_50": "RSI(14) 32.89 vs 50",
-      "macd_bullish": "MACD -8.69 vs signal -7.13",
-      "adx_trending_up": "ADX(14) 26.40 vs 20, +DI 10.58 vs -DI 27.84",
-      "price_above_vwap20": "Close 404.55 vs 20d VWAP 420.22",
-      "price_above_bb_mid": "Close 404.55 vs BB mid 423.04"
+      "price_above_ema20": "Close 402.80 vs EMA20 416.00",
+      "ema20_above_ema50": "EMA20 416.00 vs EMA50 431.87",
+      "ema50_above_ema200": "EMA50 431.87 vs EMA200 470.01",
+      "rsi_above_50": "RSI(14) 32.36 vs 50",
+      "macd_bullish": "MACD -9.03 vs signal -7.80",
+      "adx_trending_up": "ADX(14) 28.06 vs 20, +DI 11.28 vs -DI 25.93",
+      "price_above_vwap20": "Close 402.80 vs 20d VWAP 418.20",
+      "price_above_bb_mid": "Close 402.80 vs BB mid 419.08"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T03:33:29.668222+00:00"
+  "updated_at": "2026-12-15T07:50:04.041233+00:00"
 }
