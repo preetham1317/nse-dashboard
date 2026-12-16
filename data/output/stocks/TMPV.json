@@ -3,35 +3,30 @@
   "name": "Tata Motors Passenger Vehicles",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 262.9,
-    "prev_close": 262.8,
-    "change_pct": 0.038051750380504526,
-    "ema20": 264.7114512451337,
-    "ema50": 274.5985329079957,
-    "ema200": 316.4512134278003,
-    "rsi14": 46.407776829353196,
-    "macd": -3.6056747591812837,
-    "macd_signal": -4.511707323028063,
-    "atr14": 7.69211578961447,
-    "adx14": 15.652056660071008,
-    "adx_pos": 21.58789808389254,
-    "adx_neg": 22.46688209348995,
-    "bb_high": 268.62217003430203,
-    "bb_low": 254.30282996569804,
-    "bb_mid": 261.46250000000003,
-    "vwap20": 262.1780069004968,
+    "date": "2026-12-16",
+    "close": 258.85,
+    "prev_close": 261.6,
+    "change_pct": -1.0512232415902139,
+    "ema20": 264.04119965262686,
+    "ema50": 273.9319777399372,
+    "ema200": 316.01159576874454,
+    "rsi14": 43.19464173755408,
+    "macd": -3.7369213751318284,
+    "macd_signal": -4.373342726292495,
+    "atr14": 7.421250376116116,
+    "adx14": 14.877222419112536,
+    "adx_pos": 20.777553290484175,
+    "adx_neg": 22.87477600652652,
+    "bb_high": 268.53299937089906,
+    "bb_low": 254.2270006291009,
+    "bb_mid": 261.38,
+    "vwap20": 262.1452980519732,
     "high_52w": 408.0,
     "low_52w": 251.5,
-    "volume": 4385006.0,
-    "avg_volume20": 12036978.65
+    "volume": 2064342.0,
+    "avg_volume20": 11334290.0
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 349.7,
-      "ema50": 365.8
-    },
     {
       "date": "2026-06-25",
       "close": 353.2,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-29",
       "close": 345.05,
-      "ema50": 364.51
+      "ema50": 364.52
     },
     {
       "date": "2026-06-30",
@@ -210,7 +205,7 @@
     {
       "date": "2026-08-14",
       "close": 334.5,
-      "ema50": 345.87
+      "ema50": 345.88
     },
     {
       "date": "2026-08-17",
@@ -530,7 +525,7 @@
     {
       "date": "2026-11-17",
       "close": 259.2,
-      "ema50": 289.25
+      "ema50": 289.26
     },
     {
       "date": "2026-11-18",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 262.9,
-      "ema50": 274.6
+      "close": 261.6,
+      "ema50": 274.55
+    },
+    {
+      "date": "2026-12-16",
+      "close": 258.85,
+      "ema50": 273.93
     }
   ],
   "flags": {
@@ -636,30 +636,28 @@
       "rsi_above_50": false,
       "macd_bullish": true,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 262.90 vs EMA20 264.71",
-      "ema20_above_ema50": "EMA20 264.71 vs EMA50 274.60",
-      "ema50_above_ema200": "EMA50 274.60 vs EMA200 316.45",
-      "rsi_above_50": "RSI(14) 46.41 vs 50",
-      "macd_bullish": "MACD -3.61 vs signal -4.51",
-      "adx_trending_up": "ADX(14) 15.65 vs 20, +DI 21.59 vs -DI 22.47",
-      "price_above_vwap20": "Close 262.90 vs 20d VWAP 262.18",
-      "price_above_bb_mid": "Close 262.90 vs BB mid 261.46"
+      "price_above_ema20": "Close 258.85 vs EMA20 264.04",
+      "ema20_above_ema50": "EMA20 264.04 vs EMA50 273.93",
+      "ema50_above_ema200": "EMA50 273.93 vs EMA200 316.01",
+      "rsi_above_50": "RSI(14) 43.19 vs 50",
+      "macd_bullish": "MACD -3.74 vs signal -4.37",
+      "adx_trending_up": "ADX(14) 14.88 vs 20, +DI 20.78 vs -DI 22.87",
+      "price_above_vwap20": "Close 258.85 vs 20d VWAP 262.15",
+      "price_above_bb_mid": "Close 258.85 vs BB mid 261.38"
     },
     "flags_on": [
-      "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "macd_bullish"
     ],
-    "flag_count": 3,
+    "flag_count": 1,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:34:08.799357+00:00"
+  "updated_at": "2026-12-16T05:40:14.108058+00:00"
 }

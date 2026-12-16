@@ -3,35 +3,30 @@
   "name": "Mahanagar Gas",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 1111.9,
-    "prev_close": 1117.7,
-    "change_pct": -0.518922787867939,
-    "ema20": 1086.888753163081,
-    "ema50": 1084.2987339187673,
-    "ema200": 1104.820368763805,
-    "rsi14": 58.22605480939523,
-    "macd": 1.17262337675038,
-    "macd_signal": -0.8621624931363727,
-    "atr14": 26.8371663365818,
-    "adx14": 14.017663006141309,
-    "adx_pos": 25.67960562463484,
-    "adx_neg": 17.199530605432088,
-    "bb_high": 1123.2221384840097,
-    "bb_low": 1049.4878615159903,
-    "bb_mid": 1086.355,
-    "vwap20": 1092.7990678780993,
+    "date": "2026-12-16",
+    "close": 1122.1,
+    "prev_close": 1110.2,
+    "change_pct": 1.0718789407313876,
+    "ema20": 1090.0957199820166,
+    "ema50": 1085.717093262706,
+    "ema200": 1105.060802180028,
+    "rsi14": 60.61025304598755,
+    "macd": 3.744992462162145,
+    "macd_signal": 0.03757049207901397,
+    "atr14": 26.31308302642044,
+    "adx14": 14.222527387031535,
+    "adx_pos": 24.320280985169898,
+    "adx_neg": 17.29347939782113,
+    "bb_high": 1126.314608824194,
+    "bb_low": 1048.0253911758061,
+    "bb_mid": 1087.17,
+    "vwap20": 1093.1200813747032,
     "high_52w": 1252.0,
     "low_52w": 900.0,
-    "volume": 363632.0,
-    "avg_volume20": 155006.55
+    "volume": 48590.0,
+    "avg_volume20": 156461.4
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 1196.0,
-      "ema50": 1116.2
-    },
     {
       "date": "2026-06-25",
       "close": 1174.6,
@@ -50,7 +45,7 @@
     {
       "date": "2026-07-01",
       "close": 1162.0,
-      "ema50": 1123.14
+      "ema50": 1123.15
     },
     {
       "date": "2026-07-02",
@@ -95,7 +90,7 @@
     {
       "date": "2026-07-14",
       "close": 1123.3,
-      "ema50": 1123.1
+      "ema50": 1123.11
     },
     {
       "date": "2026-07-15",
@@ -150,7 +145,7 @@
     {
       "date": "2026-07-29",
       "close": 1105.0,
-      "ema50": 1111.42
+      "ema50": 1111.43
     },
     {
       "date": "2026-07-30",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 1111.9,
-      "ema50": 1084.3
+      "close": 1110.2,
+      "ema50": 1084.23
+    },
+    {
+      "date": "2026-12-16",
+      "close": 1122.1,
+      "ema50": 1085.72
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,111.90 vs EMA20 1,086.89",
-      "ema20_above_ema50": "EMA20 1,086.89 vs EMA50 1,084.30",
-      "ema50_above_ema200": "EMA50 1,084.30 vs EMA200 1,104.82",
-      "rsi_above_50": "RSI(14) 58.23 vs 50",
-      "macd_bullish": "MACD 1.17 vs signal -0.86",
-      "adx_trending_up": "ADX(14) 14.02 vs 20, +DI 25.68 vs -DI 17.20",
-      "price_above_vwap20": "Close 1,111.90 vs 20d VWAP 1,092.80",
-      "price_above_bb_mid": "Close 1,111.90 vs BB mid 1,086.36"
+      "price_above_ema20": "Close 1,122.10 vs EMA20 1,090.10",
+      "ema20_above_ema50": "EMA20 1,090.10 vs EMA50 1,085.72",
+      "ema50_above_ema200": "EMA50 1,085.72 vs EMA200 1,105.06",
+      "rsi_above_50": "RSI(14) 60.61 vs 50",
+      "macd_bullish": "MACD 3.74 vs signal 0.04",
+      "adx_trending_up": "ADX(14) 14.22 vs 20, +DI 24.32 vs -DI 17.29",
+      "price_above_vwap20": "Close 1,122.10 vs 20d VWAP 1,093.12",
+      "price_above_bb_mid": "Close 1,122.10 vs BB mid 1,087.17"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:14:08.798638+00:00"
+  "updated_at": "2026-12-16T05:19:45.672823+00:00"
 }

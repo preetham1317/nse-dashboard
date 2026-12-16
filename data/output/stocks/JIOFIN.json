@@ -3,35 +3,30 @@
   "name": "Jio Financial Services",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 212.48,
-    "prev_close": 212.49,
-    "change_pct": -0.004706103816659291,
-    "ema20": 217.8590301257372,
-    "ema50": 220.93690386076517,
-    "ema200": 238.60257479687948,
-    "rsi14": 38.75461933688288,
-    "macd": -2.5167688125897314,
-    "macd_signal": -1.3814870043461118,
-    "atr14": 4.447235600468686,
-    "adx14": 16.752849132344497,
-    "adx_pos": 15.599791909719515,
-    "adx_neg": 22.344386196410365,
-    "bb_high": 230.40825386226834,
-    "bb_low": 209.3227461377316,
-    "bb_mid": 219.86549999999997,
-    "vwap20": 221.2831297544824,
+    "date": "2026-12-16",
+    "close": 212.8,
+    "prev_close": 212.45,
+    "change_pct": 0.16474464579902226,
+    "ema20": 217.37463269879618,
+    "ema50": 220.61667272826816,
+    "ema200": 238.28397218497327,
+    "rsi14": 39.4807520293061,
+    "macd": -2.5938937024639017,
+    "macd_signal": -1.6243512498469272,
+    "atr14": 4.329575914714882,
+    "adx14": 16.825863011395832,
+    "adx_pos": 14.879176671795083,
+    "adx_neg": 21.312211838135493,
+    "bb_high": 229.1584539593296,
+    "bb_low": 208.95354604067037,
+    "bb_mid": 219.05599999999998,
+    "vwap20": 220.5712566024245,
     "high_52w": 306.0,
     "low_52w": 202.51,
-    "volume": 3678190.0,
-    "avg_volume20": 9964204.65
+    "volume": 2819062.0,
+    "avg_volume20": 9525733.65
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 238.87,
-      "ema50": 240.42
-    },
     {
       "date": "2026-06-25",
       "close": 239.43,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 212.48,
+      "close": 212.45,
       "ema50": 220.94
+    },
+    {
+      "date": "2026-12-16",
+      "close": 212.8,
+      "ema50": 220.62
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 212.48 vs EMA20 217.86",
-      "ema20_above_ema50": "EMA20 217.86 vs EMA50 220.94",
-      "ema50_above_ema200": "EMA50 220.94 vs EMA200 238.60",
-      "rsi_above_50": "RSI(14) 38.75 vs 50",
-      "macd_bullish": "MACD -2.52 vs signal -1.38",
-      "adx_trending_up": "ADX(14) 16.75 vs 20, +DI 15.60 vs -DI 22.34",
-      "price_above_vwap20": "Close 212.48 vs 20d VWAP 221.28",
-      "price_above_bb_mid": "Close 212.48 vs BB mid 219.87"
+      "price_above_ema20": "Close 212.80 vs EMA20 217.37",
+      "ema20_above_ema50": "EMA20 217.37 vs EMA50 220.62",
+      "ema50_above_ema200": "EMA50 220.62 vs EMA200 238.28",
+      "rsi_above_50": "RSI(14) 39.48 vs 50",
+      "macd_bullish": "MACD -2.59 vs signal -1.62",
+      "adx_trending_up": "ADX(14) 16.83 vs 20, +DI 14.88 vs -DI 21.31",
+      "price_above_vwap20": "Close 212.80 vs 20d VWAP 220.57",
+      "price_above_bb_mid": "Close 212.80 vs BB mid 219.06"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:04:55.728115+00:00"
+  "updated_at": "2026-12-16T05:11:46.208264+00:00"
 }

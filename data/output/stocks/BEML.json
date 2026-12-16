@@ -3,39 +3,34 @@
   "name": "BEML Ltd",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 2357.0,
-    "prev_close": 2289.1,
-    "change_pct": 2.966231269931418,
-    "ema20": 2284.1875826809896,
-    "ema50": 2153.948686366229,
-    "ema200": 1970.5631891078458,
-    "rsi14": 59.47192135290591,
-    "macd": 88.63524424613706,
-    "macd_signal": 93.85218482023149,
-    "atr14": 99.6495465470916,
-    "adx14": 40.12241325833787,
-    "adx_pos": 27.536772116902668,
-    "adx_neg": 17.221770922236203,
-    "bb_high": 2599.912019408082,
-    "bb_low": 1923.337980591918,
-    "bb_mid": 2261.625,
-    "vwap20": 2335.8861185512856,
+    "date": "2026-12-16",
+    "close": 2377.8,
+    "prev_close": 2370.8,
+    "change_pct": 0.2952589843090939,
+    "ema20": 2294.2921666433444,
+    "ema50": 2163.247140193469,
+    "ema200": 1974.9122600592548,
+    "rsi14": 60.77044414142695,
+    "macd": 86.1312319887088,
+    "macd_signal": 92.48413100578698,
+    "atr14": 96.41335444550748,
+    "adx14": 39.05564937912673,
+    "adx_pos": 27.65795651972888,
+    "adx_neg": 16.528416887386342,
+    "bb_high": 2607.7597998058172,
+    "bb_low": 1948.4002001941826,
+    "bb_mid": 2278.08,
+    "vwap20": 2338.2031459564487,
     "high_52w": 2607.0,
     "low_52w": 1355.0,
-    "volume": 550877.0,
-    "avg_volume20": 1230313.95
+    "volume": 162639.0,
+    "avg_volume20": 1236048.05
   },
   "price_history": [
     {
-      "date": "2026-06-24",
-      "close": 1752.8,
-      "ema50": 1761.52
-    },
-    {
       "date": "2026-06-25",
       "close": 1748.7,
-      "ema50": 1761.01
+      "ema50": 1761.02
     },
     {
       "date": "2026-06-29",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-21",
       "close": 1786.3,
-      "ema50": 1790.59
+      "ema50": 1790.6
     },
     {
       "date": "2026-07-22",
@@ -135,7 +130,7 @@
     {
       "date": "2026-07-24",
       "close": 1713.2,
-      "ema50": 1783.34
+      "ema50": 1783.35
     },
     {
       "date": "2026-07-27",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 2357.0,
-      "ema50": 2153.95
+      "close": 2370.8,
+      "ema50": 2154.49
+    },
+    {
+      "date": "2026-12-16",
+      "close": 2377.8,
+      "ema50": 2163.25
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,357.00 vs EMA20 2,284.19",
-      "ema20_above_ema50": "EMA20 2,284.19 vs EMA50 2,153.95",
-      "ema50_above_ema200": "EMA50 2,153.95 vs EMA200 1,970.56",
-      "rsi_above_50": "RSI(14) 59.47 vs 50",
-      "macd_bullish": "MACD 88.64 vs signal 93.85",
-      "adx_trending_up": "ADX(14) 40.12 vs 20, +DI 27.54 vs -DI 17.22",
-      "price_above_vwap20": "Close 2,357.00 vs 20d VWAP 2,335.89",
-      "price_above_bb_mid": "Close 2,357.00 vs BB mid 2,261.62"
+      "price_above_ema20": "Close 2,377.80 vs EMA20 2,294.29",
+      "ema20_above_ema50": "EMA20 2,294.29 vs EMA50 2,163.25",
+      "ema50_above_ema200": "EMA50 2,163.25 vs EMA200 1,974.91",
+      "rsi_above_50": "RSI(14) 60.77 vs 50",
+      "macd_bullish": "MACD 86.13 vs signal 92.48",
+      "adx_trending_up": "ADX(14) 39.06 vs 20, +DI 27.66 vs -DI 16.53",
+      "price_above_vwap20": "Close 2,377.80 vs 20d VWAP 2,338.20",
+      "price_above_bb_mid": "Close 2,377.80 vs BB mid 2,278.08"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T07:45:14.981344+00:00"
+  "updated_at": "2026-12-16T04:52:21.984989+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Sona BLW Precision Forgings",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 1004.55,
-    "prev_close": 980.0,
-    "change_pct": 2.505102040816322,
-    "ema20": 947.1564013363989,
-    "ema50": 896.8679218705416,
-    "ema200": 742.2752534823613,
-    "rsi14": 72.51345053476402,
-    "macd": 30.893381899953056,
-    "macd_signal": 27.273562562889406,
-    "atr14": 26.370944272310872,
-    "adx14": 27.586582107277586,
-    "adx_pos": 26.700203592418646,
-    "adx_neg": 10.405702666356031,
-    "bb_high": 1021.1680584775224,
-    "bb_low": 851.1069415224777,
-    "bb_mid": 936.1375,
-    "vwap20": 931.0834306283447,
+    "date": "2026-12-16",
+    "close": 978.85,
+    "prev_close": 999.0,
+    "change_pct": -2.0170170170170145,
+    "ema20": 949.6966080118439,
+    "ema50": 899.8737972132609,
+    "ema200": 744.6100749609154,
+    "rsi14": 63.266544700398434,
+    "macd": 29.28657103398689,
+    "macd_signal": 27.605326650210515,
+    "atr14": 26.462305395548885,
+    "adx14": 27.91755253285107,
+    "adx_pos": 24.707448188240953,
+    "adx_neg": 12.665743097663581,
+    "bb_high": 1024.2547209099714,
+    "bb_low": 855.3802790900284,
+    "bb_mid": 939.8174999999999,
+    "vwap20": 934.4092481571018,
     "high_52w": 1013.4,
     "low_52w": 437.7,
-    "volume": 2958191.0,
-    "avg_volume20": 1997139.05
+    "volume": 780510.0,
+    "avg_volume20": 1992864.25
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 621.1,
-      "ema50": 585.52
-    },
     {
       "date": "2026-06-25",
       "close": 619.25,
@@ -80,7 +75,7 @@
     {
       "date": "2026-07-09",
       "close": 670.75,
-      "ema50": 606.64
+      "ema50": 606.65
     },
     {
       "date": "2026-07-10",
@@ -155,7 +150,7 @@
     {
       "date": "2026-07-30",
       "close": 763.75,
-      "ema50": 653.4
+      "ema50": 653.41
     },
     {
       "date": "2026-07-31",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 1004.55,
-      "ema50": 896.87
+      "close": 999.0,
+      "ema50": 896.65
+    },
+    {
+      "date": "2026-12-16",
+      "close": 978.85,
+      "ema50": 899.87
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,004.55 vs EMA20 947.16",
-      "ema20_above_ema50": "EMA20 947.16 vs EMA50 896.87",
-      "ema50_above_ema200": "EMA50 896.87 vs EMA200 742.28",
-      "rsi_above_50": "RSI(14) 72.51 vs 50",
-      "macd_bullish": "MACD 30.89 vs signal 27.27",
-      "adx_trending_up": "ADX(14) 27.59 vs 20, +DI 26.70 vs -DI 10.41",
-      "price_above_vwap20": "Close 1,004.55 vs 20d VWAP 931.08",
-      "price_above_bb_mid": "Close 1,004.55 vs BB mid 936.14"
+      "price_above_ema20": "Close 978.85 vs EMA20 949.70",
+      "ema20_above_ema50": "EMA20 949.70 vs EMA50 899.87",
+      "ema50_above_ema200": "EMA50 899.87 vs EMA200 744.61",
+      "rsi_above_50": "RSI(14) 63.27 vs 50",
+      "macd_bullish": "MACD 29.29 vs signal 27.61",
+      "adx_trending_up": "ADX(14) 27.92 vs 20, +DI 24.71 vs -DI 12.67",
+      "price_above_vwap20": "Close 978.85 vs 20d VWAP 934.41",
+      "price_above_bb_mid": "Close 978.85 vs BB mid 939.82"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:28:31.122638+00:00"
+  "updated_at": "2026-12-16T05:34:39.418280+00:00"
 }

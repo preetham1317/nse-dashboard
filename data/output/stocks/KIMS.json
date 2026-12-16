@@ -3,35 +3,30 @@
   "name": "Krishna Institute of Medical Sciences",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 757.05,
-    "prev_close": 764.45,
-    "change_pct": -0.9680162208123606,
-    "ema20": 761.6103899261662,
-    "ema50": 753.1547583345737,
-    "ema200": 743.4546875643506,
-    "rsi14": 49.327051228402716,
-    "macd": 4.42384124461762,
-    "macd_signal": 8.729585670120363,
-    "atr14": 19.075591425945166,
-    "adx14": 26.257099723844384,
-    "adx_pos": 18.470169316660346,
-    "adx_neg": 14.575713891467018,
-    "bb_high": 798.7274862376692,
-    "bb_low": 746.0475137623309,
-    "bb_mid": 772.3875,
-    "vwap20": 779.242945550024,
+    "date": "2026-12-16",
+    "close": 746.55,
+    "prev_close": 748.95,
+    "change_pct": -0.3204486280793231,
+    "ema20": 759.4781078923816,
+    "ema50": 752.5905440811243,
+    "ema200": 743.2754579066095,
+    "rsi14": 45.20829779890832,
+    "macd": 2.255717029126572,
+    "macd_signal": 7.3314273267604,
+    "atr14": 18.911008364930247,
+    "adx14": 23.92883472752496,
+    "adx_pos": 17.300136047009378,
+    "adx_neg": 16.493294317750003,
+    "bb_high": 800.5239368692261,
+    "bb_low": 741.2660631307739,
+    "bb_mid": 770.895,
+    "vwap20": 779.2540857096992,
     "high_52w": 858.0,
     "low_52w": 575.8,
-    "volume": 72464.0,
-    "avg_volume20": 299435.7
+    "volume": 38719.0,
+    "avg_volume20": 290710.0
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 797.2,
-      "ema50": 746.74
-    },
     {
       "date": "2026-06-25",
       "close": 795.35,
@@ -50,7 +45,7 @@
     {
       "date": "2026-07-01",
       "close": 831.0,
-      "ema50": 756.42
+      "ema50": 756.41
     },
     {
       "date": "2026-07-02",
@@ -65,7 +60,7 @@
     {
       "date": "2026-07-06",
       "close": 824.25,
-      "ema50": 765.58
+      "ema50": 765.57
     },
     {
       "date": "2026-07-07",
@@ -100,7 +95,7 @@
     {
       "date": "2026-07-15",
       "close": 807.95,
-      "ema50": 775.93
+      "ema50": 775.92
     },
     {
       "date": "2026-07-16",
@@ -135,7 +130,7 @@
     {
       "date": "2026-07-24",
       "close": 797.85,
-      "ema50": 779.94
+      "ema50": 779.93
     },
     {
       "date": "2026-07-27",
@@ -165,7 +160,7 @@
     {
       "date": "2026-08-03",
       "close": 820.6,
-      "ema50": 785.35
+      "ema50": 785.34
     },
     {
       "date": "2026-08-04",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 757.05,
-      "ema50": 753.15
+      "close": 748.95,
+      "ema50": 752.84
+    },
+    {
+      "date": "2026-12-16",
+      "close": 746.55,
+      "ema50": 752.59
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 757.05 vs EMA20 761.61",
-      "ema20_above_ema50": "EMA20 761.61 vs EMA50 753.15",
-      "ema50_above_ema200": "EMA50 753.15 vs EMA200 743.45",
-      "rsi_above_50": "RSI(14) 49.33 vs 50",
-      "macd_bullish": "MACD 4.42 vs signal 8.73",
-      "adx_trending_up": "ADX(14) 26.26 vs 20, +DI 18.47 vs -DI 14.58",
-      "price_above_vwap20": "Close 757.05 vs 20d VWAP 779.24",
-      "price_above_bb_mid": "Close 757.05 vs BB mid 772.39"
+      "price_above_ema20": "Close 746.55 vs EMA20 759.48",
+      "ema20_above_ema50": "EMA20 759.48 vs EMA50 752.59",
+      "ema50_above_ema200": "EMA50 752.59 vs EMA200 743.28",
+      "rsi_above_50": "RSI(14) 45.21 vs 50",
+      "macd_bullish": "MACD 2.26 vs signal 7.33",
+      "adx_trending_up": "ADX(14) 23.93 vs 20, +DI 17.30 vs -DI 16.49",
+      "price_above_vwap20": "Close 746.55 vs 20d VWAP 779.25",
+      "price_above_bb_mid": "Close 746.55 vs BB mid 770.89"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -661,5 +661,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:08:26.325663+00:00"
+  "updated_at": "2026-12-16T05:14:54.242664+00:00"
 }

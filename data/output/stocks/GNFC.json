@@ -3,35 +3,30 @@
   "name": "Gujarat Narmada Valley Fertilizers & Chemicals",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 436.5,
-    "prev_close": 437.9,
-    "change_pct": -0.31970769582095854,
-    "ema20": 451.5466308179897,
-    "ema50": 483.36753184720527,
-    "ema200": 509.15931252170554,
-    "rsi14": 29.937900419642773,
-    "macd": -14.313685189475507,
-    "macd_signal": -16.462644522252702,
-    "atr14": 10.81786618217878,
-    "adx14": 33.525265593326345,
-    "adx_pos": 14.315975593195574,
-    "adx_neg": 23.8716231939892,
-    "bb_high": 469.12720469747705,
-    "bb_low": 429.33779530252286,
-    "bb_mid": 449.23249999999996,
-    "vwap20": 451.4730810545265,
+    "date": "2026-12-16",
+    "close": 434.4,
+    "prev_close": 433.0,
+    "change_pct": 0.32332563510392087,
+    "ema20": 449.612031057546,
+    "ema50": 481.3153488059164,
+    "ema200": 508.2365183726193,
+    "rsi14": 29.950591187008797,
+    "macd": -14.241277285332217,
+    "macd_signal": -16.063043439293203,
+    "atr14": 10.828324720231794,
+    "adx14": 34.542864401239214,
+    "adx_pos": 11.994257482062766,
+    "adx_neg": 25.97339829265419,
+    "bb_high": 466.5912178102559,
+    "bb_low": 428.09878218974404,
+    "bb_mid": 447.34499999999997,
+    "vwap20": 449.4973013882043,
     "high_52w": 636.0,
     "low_52w": 365.0,
-    "volume": 122854.0,
-    "avg_volume20": 254753.2
+    "volume": 59078.0,
+    "avg_volume20": 252967.1
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 558.0,
-      "ema50": 505.21
-    },
     {
       "date": "2026-06-25",
       "close": 546.85,
@@ -55,7 +50,7 @@
     {
       "date": "2026-07-02",
       "close": 534.15,
-      "ema50": 511.51
+      "ema50": 511.5
     },
     {
       "date": "2026-07-03",
@@ -65,7 +60,7 @@
     {
       "date": "2026-07-06",
       "close": 521.0,
-      "ema50": 512.55
+      "ema50": 512.54
     },
     {
       "date": "2026-07-07",
@@ -110,7 +105,7 @@
     {
       "date": "2026-07-17",
       "close": 502.7,
-      "ema50": 509.71
+      "ema50": 509.7
     },
     {
       "date": "2026-07-20",
@@ -195,7 +190,7 @@
     {
       "date": "2026-08-11",
       "close": 548.4,
-      "ema50": 516.49
+      "ema50": 516.48
     },
     {
       "date": "2026-08-12",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 436.5,
-      "ema50": 483.37
+      "close": 433.0,
+      "ema50": 483.23
+    },
+    {
+      "date": "2026-12-16",
+      "close": 434.4,
+      "ema50": 481.32
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 436.50 vs EMA20 451.55",
-      "ema20_above_ema50": "EMA20 451.55 vs EMA50 483.37",
-      "ema50_above_ema200": "EMA50 483.37 vs EMA200 509.16",
-      "rsi_above_50": "RSI(14) 29.94 vs 50",
-      "macd_bullish": "MACD -14.31 vs signal -16.46",
-      "adx_trending_up": "ADX(14) 33.53 vs 20, +DI 14.32 vs -DI 23.87",
-      "price_above_vwap20": "Close 436.50 vs 20d VWAP 451.47",
-      "price_above_bb_mid": "Close 436.50 vs BB mid 449.23"
+      "price_above_ema20": "Close 434.40 vs EMA20 449.61",
+      "ema20_above_ema50": "EMA20 449.61 vs EMA50 481.32",
+      "ema50_above_ema200": "EMA50 481.32 vs EMA200 508.24",
+      "rsi_above_50": "RSI(14) 29.95 vs 50",
+      "macd_bullish": "MACD -14.24 vs signal -16.06",
+      "adx_trending_up": "ADX(14) 34.54 vs 20, +DI 11.99 vs -DI 25.97",
+      "price_above_vwap20": "Close 434.40 vs 20d VWAP 449.50",
+      "price_above_bb_mid": "Close 434.40 vs BB mid 447.34"
     },
     "flags_on": [
       "macd_bullish"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T07:56:02.768781+00:00"
+  "updated_at": "2026-12-16T05:02:18.028669+00:00"
 }

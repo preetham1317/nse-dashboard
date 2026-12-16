@@ -3,35 +3,30 @@
   "name": "PNC Infratech",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 127.58,
-    "prev_close": 126.11,
-    "change_pct": 1.1656490365553873,
-    "ema20": 123.11261407919038,
-    "ema50": 133.54831964369066,
-    "ema200": 182.12812692122793,
-    "rsi14": 54.165493161771224,
-    "macd": -2.8629300513196227,
-    "macd_signal": -4.1732382312422045,
-    "atr14": 5.4510833403739865,
-    "adx14": 20.264498723799793,
-    "adx_pos": 22.181813155852087,
-    "adx_neg": 18.538509716916586,
-    "bb_high": 133.84169423238694,
-    "bb_low": 111.91930576761308,
-    "bb_mid": 122.88050000000001,
-    "vwap20": 122.03884052466239,
+    "date": "2026-12-16",
+    "close": 128.5,
+    "prev_close": 129.21,
+    "change_pct": -0.549493073291547,
+    "ema20": 123.76615196733995,
+    "ema50": 133.4117513713353,
+    "ema200": 181.5182236860296,
+    "rsi14": 55.07269476129483,
+    "macd": -2.014022083383651,
+    "macd_signal": -3.7205904431075227,
+    "atr14": 5.374934530167596,
+    "adx14": 20.073944790919665,
+    "adx_pos": 22.87594452546675,
+    "adx_neg": 17.458212636425706,
+    "bb_high": 134.00912115501205,
+    "bb_low": 111.86587884498795,
+    "bb_mid": 122.9375,
+    "vwap20": 122.05981337891151,
     "high_52w": 262.22,
     "low_52w": 113.26,
-    "volume": 1315707.0,
-    "avg_volume20": 1537137.05
+    "volume": 207382.0,
+    "avg_volume20": 1523740.8
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 234.09,
-      "ema50": 212.43
-    },
     {
       "date": "2026-06-25",
       "close": 232.3,
@@ -55,7 +50,7 @@
     {
       "date": "2026-07-02",
       "close": 235.9,
-      "ema50": 215.77
+      "ema50": 215.76
     },
     {
       "date": "2026-07-03",
@@ -70,7 +65,7 @@
     {
       "date": "2026-07-07",
       "close": 239.44,
-      "ema50": 218.43
+      "ema50": 218.42
     },
     {
       "date": "2026-07-08",
@@ -80,7 +75,7 @@
     {
       "date": "2026-07-09",
       "close": 241.53,
-      "ema50": 220.08
+      "ema50": 220.07
     },
     {
       "date": "2026-07-10",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 127.58,
-      "ema50": 133.55
+      "close": 129.21,
+      "ema50": 133.61
+    },
+    {
+      "date": "2026-12-16",
+      "close": 128.5,
+      "ema50": 133.41
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 127.58 vs EMA20 123.11",
-      "ema20_above_ema50": "EMA20 123.11 vs EMA50 133.55",
-      "ema50_above_ema200": "EMA50 133.55 vs EMA200 182.13",
-      "rsi_above_50": "RSI(14) 54.17 vs 50",
-      "macd_bullish": "MACD -2.86 vs signal -4.17",
-      "adx_trending_up": "ADX(14) 20.26 vs 20, +DI 22.18 vs -DI 18.54",
-      "price_above_vwap20": "Close 127.58 vs 20d VWAP 122.04",
-      "price_above_bb_mid": "Close 127.58 vs BB mid 122.88"
+      "price_above_ema20": "Close 128.50 vs EMA20 123.77",
+      "ema20_above_ema50": "EMA20 123.77 vs EMA50 133.41",
+      "ema50_above_ema200": "EMA50 133.41 vs EMA200 181.52",
+      "rsi_above_50": "RSI(14) 55.07 vs 50",
+      "macd_bullish": "MACD -2.01 vs signal -3.72",
+      "adx_trending_up": "ADX(14) 20.07 vs 20, +DI 22.88 vs -DI 17.46",
+      "price_above_vwap20": "Close 128.50 vs 20d VWAP 122.06",
+      "price_above_bb_mid": "Close 128.50 vs BB mid 122.94"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:22:46.352407+00:00"
+  "updated_at": "2026-12-16T05:28:41.249672+00:00"
 }

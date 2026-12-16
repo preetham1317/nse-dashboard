@@ -3,45 +3,30 @@
   "name": "Punjab National Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-11",
-    "close": 150.95,
-    "prev_close": 151.18,
-    "change_pct": -0.15213652599551408,
-    "ema20": 146.803163467846,
-    "ema50": 136.66909793966497,
-    "ema200": 121.77027050023464,
-    "rsi14": 61.993498759855264,
-    "macd": 5.17363748660452,
-    "macd_signal": 5.983650826828809,
-    "atr14": 4.299400945700884,
-    "adx14": 42.08239672644443,
-    "adx_pos": 25.59638186926091,
-    "adx_neg": 15.702279232455657,
-    "bb_high": 155.6877818102093,
-    "bb_low": 143.4452181897907,
-    "bb_mid": 149.5665,
-    "vwap20": 149.4560111737268,
+    "date": "2026-12-16",
+    "close": 143.34,
+    "prev_close": 145.15,
+    "change_pct": -1.246985876679299,
+    "ema20": 146.1817361220123,
+    "ema50": 137.54784326468476,
+    "ema200": 122.44698483763852,
+    "rsi14": 48.660826791063414,
+    "macd": 3.1093229004036402,
+    "macd_signal": 4.856258111797515,
+    "atr14": 4.286459139116468,
+    "adx14": 34.60962371240433,
+    "adx_pos": 20.555771913929828,
+    "adx_neg": 22.372840873348103,
+    "bb_high": 155.6278173825669,
+    "bb_low": 143.1031826174331,
+    "bb_mid": 149.3655,
+    "vwap20": 150.15601841081192,
     "high_52w": 156.49,
     "low_52w": 98.5,
-    "volume": 23666840.0,
-    "avg_volume20": 35578538.3
+    "volume": 13494674.0,
+    "avg_volume20": 30038302.3
   },
   "price_history": [
-    {
-      "date": "2026-06-22",
-      "close": 109.8,
-      "ema50": 108.34
-    },
-    {
-      "date": "2026-06-23",
-      "close": 107.43,
-      "ema50": 108.31
-    },
-    {
-      "date": "2026-06-24",
-      "close": 107.71,
-      "ema50": 108.29
-    },
     {
       "date": "2026-06-25",
       "close": 107.87,
@@ -626,44 +611,54 @@
       "date": "2026-12-11",
       "close": 150.95,
       "ema50": 136.67
+    },
+    {
+      "date": "2026-12-14",
+      "close": 144.89,
+      "ema50": 136.99
+    },
+    {
+      "date": "2026-12-15",
+      "close": 145.15,
+      "ema50": 137.31
+    },
+    {
+      "date": "2026-12-16",
+      "close": 143.34,
+      "ema50": 137.55
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
-      "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "adx_trending_up": false,
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 150.95 vs EMA20 146.80",
-      "ema20_above_ema50": "EMA20 146.80 vs EMA50 136.67",
-      "ema50_above_ema200": "EMA50 136.67 vs EMA200 121.77",
-      "rsi_above_50": "RSI(14) 61.99 vs 50",
-      "macd_bullish": "MACD 5.17 vs signal 5.98",
-      "adx_trending_up": "ADX(14) 42.08 vs 20, +DI 25.60 vs -DI 15.70",
-      "price_above_vwap20": "Close 150.95 vs 20d VWAP 149.46",
-      "price_above_bb_mid": "Close 150.95 vs BB mid 149.57"
+      "price_above_ema20": "Close 143.34 vs EMA20 146.18",
+      "ema20_above_ema50": "EMA20 146.18 vs EMA50 137.55",
+      "ema50_above_ema200": "EMA50 137.55 vs EMA200 122.45",
+      "rsi_above_50": "RSI(14) 48.66 vs 50",
+      "macd_bullish": "MACD 3.11 vs signal 4.86",
+      "adx_trending_up": "ADX(14) 34.61 vs 20, +DI 20.56 vs -DI 22.37",
+      "price_above_vwap20": "Close 143.34 vs 20d VWAP 150.16",
+      "price_above_bb_mid": "Close 143.34 vs BB mid 149.37"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "ema50_above_ema200"
     ],
-    "flag_count": 7,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-12T04:09:21.659028+00:00"
+  "updated_at": "2026-12-16T05:28:17.598175+00:00"
 }

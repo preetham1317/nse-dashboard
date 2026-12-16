@@ -3,35 +3,30 @@
   "name": "The Ramco Cements",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 778.95,
-    "prev_close": 785.95,
-    "change_pct": -0.890641898339589,
-    "ema20": 797.7603651719372,
-    "ema50": 811.1709735100048,
-    "ema200": 887.7038446306722,
-    "rsi14": 41.61230154564724,
-    "macd": -8.078704139658726,
-    "macd_signal": -3.978721443606305,
-    "atr14": 26.040140512368506,
-    "adx14": 39.86464542749473,
-    "adx_pos": 13.209251275447206,
-    "adx_neg": 37.646176748076684,
-    "bb_high": 847.8743165261158,
-    "bb_low": 766.260683473884,
-    "bb_mid": 807.0674999999999,
-    "vwap20": 810.4771890144821,
+    "date": "2026-12-16",
+    "close": 768.7,
+    "prev_close": 772.95,
+    "change_pct": -0.5498415162688401,
+    "ema20": 794.4757045433174,
+    "ema50": 809.2793812530831,
+    "ema200": 886.489033958225,
+    "rsi14": 38.67166077664625,
+    "macd": -9.720775611073918,
+    "macd_signal": -5.203713473729652,
+    "atr14": 25.858701904523734,
+    "adx14": 40.87401128352336,
+    "adx_pos": 12.351796331467346,
+    "adx_neg": 39.37346168132982,
+    "bb_high": 848.1381675119101,
+    "bb_low": 759.93683248809,
+    "bb_mid": 804.0375,
+    "vwap20": 808.9721281309705,
     "high_52w": 1214.5,
     "low_52w": 658.8,
-    "volume": 33437.0,
-    "avg_volume20": 149552.65
+    "volume": 42609.0,
+    "avg_volume20": 152482.0
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 913.75,
-      "ema50": 915.49
-    },
     {
       "date": "2026-06-25",
       "close": 919.1,
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 778.95,
-      "ema50": 811.17
+      "close": 772.95,
+      "ema50": 810.94
+    },
+    {
+      "date": "2026-12-16",
+      "close": 768.7,
+      "ema50": 809.28
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 778.95 vs EMA20 797.76",
-      "ema20_above_ema50": "EMA20 797.76 vs EMA50 811.17",
-      "ema50_above_ema200": "EMA50 811.17 vs EMA200 887.70",
-      "rsi_above_50": "RSI(14) 41.61 vs 50",
-      "macd_bullish": "MACD -8.08 vs signal -3.98",
-      "adx_trending_up": "ADX(14) 39.86 vs 20, +DI 13.21 vs -DI 37.65",
-      "price_above_vwap20": "Close 778.95 vs 20d VWAP 810.48",
-      "price_above_bb_mid": "Close 778.95 vs BB mid 807.07"
+      "price_above_ema20": "Close 768.70 vs EMA20 794.48",
+      "ema20_above_ema50": "EMA20 794.48 vs EMA50 809.28",
+      "ema50_above_ema200": "EMA50 809.28 vs EMA200 886.49",
+      "rsi_above_50": "RSI(14) 38.67 vs 50",
+      "macd_bullish": "MACD -9.72 vs signal -5.20",
+      "adx_trending_up": "ADX(14) 40.87 vs 20, +DI 12.35 vs -DI 39.37",
+      "price_above_vwap20": "Close 768.70 vs 20d VWAP 808.97",
+      "price_above_bb_mid": "Close 768.70 vs BB mid 804.04"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T08:24:17.162742+00:00"
+  "updated_at": "2026-12-16T05:30:18.947478+00:00"
 }
