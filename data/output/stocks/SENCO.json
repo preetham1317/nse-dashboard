@@ -4,27 +4,27 @@
   "sector": "Jewellery",
   "indicators": {
     "date": "2026-12-16",
-    "close": 286.35,
+    "close": 284.45,
     "prev_close": 289.9,
-    "change_pct": -1.224560193170043,
-    "ema20": 300.2693046548104,
-    "ema50": 312.5428681598156,
-    "ema200": 331.1299719185977,
-    "rsi14": 33.13348370824646,
-    "macd": -7.589189717772115,
-    "macd_signal": -6.618074976581455,
-    "atr14": 8.274410243808246,
-    "adx14": 21.46460380338135,
-    "adx_pos": 14.414118689076098,
-    "adx_neg": 29.30814796312193,
-    "bb_high": 322.08365484022045,
-    "bb_low": 281.3463451597796,
-    "bb_mid": 301.71500000000003,
-    "vwap20": 303.56003020937146,
+    "change_pct": -1.8799586064160017,
+    "ema20": 300.08835227385805,
+    "ema50": 312.468358355894,
+    "ema200": 331.11106644596083,
+    "rsi14": 32.02970897284014,
+    "macd": -7.740756669339078,
+    "macd_signal": -6.648388366894848,
+    "atr14": 8.531553100951106,
+    "adx14": 21.777140533019274,
+    "adx_pos": 13.97967403180678,
+    "adx_neg": 31.438815684983417,
+    "bb_high": 322.28991533606353,
+    "bb_low": 280.9500846639365,
+    "bb_mid": 301.62,
+    "vwap20": 303.2264362306679,
     "high_52w": 430.0,
     "low_52w": 276.0,
-    "volume": 147921.0,
-    "avg_volume20": 784276.5
+    "volume": 438179.0,
+    "avg_volume20": 798789.4
   },
   "price_history": [
     {
@@ -624,8 +624,8 @@
     },
     {
       "date": "2026-12-16",
-      "close": 286.35,
-      "ema50": 312.54
+      "close": 284.45,
+      "ema50": 312.47
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 286.35 vs EMA20 300.27",
-      "ema20_above_ema50": "EMA20 300.27 vs EMA50 312.54",
-      "ema50_above_ema200": "EMA50 312.54 vs EMA200 331.13",
-      "rsi_above_50": "RSI(14) 33.13 vs 50",
-      "macd_bullish": "MACD -7.59 vs signal -6.62",
-      "adx_trending_up": "ADX(14) 21.46 vs 20, +DI 14.41 vs -DI 29.31",
-      "price_above_vwap20": "Close 286.35 vs 20d VWAP 303.56",
-      "price_above_bb_mid": "Close 286.35 vs BB mid 301.72"
+      "price_above_ema20": "Close 284.45 vs EMA20 300.09",
+      "ema20_above_ema50": "EMA20 300.09 vs EMA50 312.47",
+      "ema50_above_ema200": "EMA50 312.47 vs EMA200 331.11",
+      "rsi_above_50": "RSI(14) 32.03 vs 50",
+      "macd_bullish": "MACD -7.74 vs signal -6.65",
+      "adx_trending_up": "ADX(14) 21.78 vs 20, +DI 13.98 vs -DI 31.44",
+      "price_above_vwap20": "Close 284.45 vs 20d VWAP 303.23",
+      "price_above_bb_mid": "Close 284.45 vs BB mid 301.62"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T05:33:25.656240+00:00"
+  "updated_at": "2026-12-16T20:49:45.867536+00:00"
 }

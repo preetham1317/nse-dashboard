@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T04:44:09.644346+00:00",
+  "run_at": "2026-12-16T19:54:34.405922+00:00",
   "symbols": {
     "AARTIIND": {
       "status": "ok",
@@ -41,12 +41,18 @@
       "reason": "no symboltoken found"
     },
     "AMBER": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "AMBUJACEM": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "APOLLOHOSP": {
       "status": "ok",
@@ -56,8 +62,11 @@
       "shareholding_available": false
     },
     "ASHOKA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "ASHOKLEY": {
       "status": "ok",
@@ -116,8 +125,11 @@
       "shareholding_available": false
     },
     "BAJAJHFL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "BAJFINANCE": {
       "status": "ok",
@@ -218,16 +230,25 @@
       "shareholding_available": false
     },
     "CHAMBLFERT": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "CHOLAFIN": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "CIPLA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "COCHINSHIP": {
       "status": "ok",
@@ -251,12 +272,18 @@
       "shareholding_available": false
     },
     "CONCOR": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "COROMANDEL": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "DABUR": {
       "status": "ok",
@@ -266,8 +293,11 @@
       "shareholding_available": false
     },
     "DALBHARAT": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "DEEPAKNTR": {
       "status": "ok",
@@ -312,12 +342,18 @@
       "shareholding_available": false
     },
     "EICHERMOT": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "EXIDEIND": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "FACT": {
       "status": "ok",
@@ -383,8 +419,11 @@
       "shareholding_available": false
     },
     "HCLTECH": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "HDFCBANK": {
       "status": "ok",
@@ -408,8 +447,11 @@
       "shareholding_available": false
     },
     "HGINFRA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "HINDALCO": {
       "status": "ok",
@@ -447,8 +489,11 @@
       "shareholding_available": false
     },
     "IDFCFIRSTB": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "IGL": {
       "status": "ok",
@@ -486,8 +531,11 @@
       "shareholding_available": false
     },
     "IOC": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "IRB": {
       "status": "ok",
@@ -497,8 +545,11 @@
       "shareholding_available": false
     },
     "IRCON": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "IRCTC": {
       "status": "ok",
@@ -578,8 +629,11 @@
       "shareholding_available": false
     },
     "KAYNES": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "KEC": {
       "status": "ok",
@@ -596,8 +650,11 @@
       "shareholding_available": false
     },
     "KNRCON": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "KOTAKBANK": {
       "status": "ok",
@@ -607,8 +664,11 @@
       "shareholding_available": false
     },
     "KPITTECH": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "LICHSGFIN": {
       "status": "ok",
@@ -618,8 +678,11 @@
       "shareholding_available": false
     },
     "LODHA": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "LT": {
       "status": "ok",
@@ -633,8 +696,11 @@
       "reason": "no symboltoken found"
     },
     "LTTS": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "LUPIN": {
       "status": "ok",
@@ -679,8 +745,11 @@
       "shareholding_available": false
     },
     "MAZDOCK": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "MEDANTA": {
       "status": "ok",
@@ -810,8 +879,11 @@
       "shareholding_available": false
     },
     "PARAS": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "PERSISTENT": {
       "status": "ok",
@@ -828,8 +900,11 @@
       "shareholding_available": false
     },
     "PFC": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "PGEL": {
       "status": "ok",
@@ -846,8 +921,11 @@
       "shareholding_available": false
     },
     "PIDILITIND": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "PIIND": {
       "status": "ok",
@@ -963,8 +1041,11 @@
       "shareholding_available": false
     },
     "SHREECEM": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SHRIRAMFIN": {
       "status": "ok",
@@ -1006,8 +1087,11 @@
       "shareholding_available": false
     },
     "SUZLON": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "SYMBIOX": {
       "status": "skipped",
@@ -1112,8 +1196,11 @@
       "shareholding_available": false
     },
     "TVSMOTOR": {
-      "status": "skipped",
-      "reason": "ohlcv fetch failed"
+      "status": "ok",
+      "fundamentals_available": false,
+      "analyst_available": false,
+      "events_available": false,
+      "shareholding_available": false
     },
     "UJJIVANSFB": {
       "status": "ok",
@@ -1181,7 +1268,7 @@
   },
   "summary": {
     "total": 184,
-    "ok": 147,
-    "skipped": 37
+    "ok": 176,
+    "skipped": 8
   }
 }

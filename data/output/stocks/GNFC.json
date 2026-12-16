@@ -4,27 +4,27 @@
   "sector": "Agri & Fertilizers",
   "indicators": {
     "date": "2026-12-16",
-    "close": 434.4,
+    "close": 431.85,
     "prev_close": 433.0,
-    "change_pct": 0.32332563510392087,
-    "ema20": 449.612031057546,
-    "ema50": 481.3153488059164,
-    "ema200": 508.2365183726193,
-    "rsi14": 29.950591187008797,
-    "macd": -14.241277285332217,
-    "macd_signal": -16.063043439293203,
-    "atr14": 10.828324720231794,
+    "change_pct": -0.26558891454964834,
+    "ema20": 449.3691739146889,
+    "ema50": 481.2153488059164,
+    "ema200": 508.21114523829095,
+    "rsi14": 27.80992921450789,
+    "macd": -14.444696088751016,
+    "macd_signal": -16.103727199976962,
+    "atr14": 10.899753291660366,
     "adx14": 34.542864401239214,
-    "adx_pos": 11.994257482062766,
-    "adx_neg": 25.97339829265419,
-    "bb_high": 466.5912178102559,
-    "bb_low": 428.09878218974404,
-    "bb_mid": 447.34499999999997,
-    "vwap20": 449.4973013882043,
+    "adx_pos": 11.915656374830466,
+    "adx_neg": 25.80318868464459,
+    "bb_high": 466.83525407634147,
+    "bb_low": 427.5997459236586,
+    "bb_mid": 447.21750000000003,
+    "vwap20": 448.9280804631641,
     "high_52w": 636.0,
     "low_52w": 365.0,
-    "volume": 59078.0,
-    "avg_volume20": 252967.1
+    "volume": 242400.0,
+    "avg_volume20": 262133.2
   },
   "price_history": [
     {
@@ -624,8 +624,8 @@
     },
     {
       "date": "2026-12-16",
-      "close": 434.4,
-      "ema50": 481.32
+      "close": 431.85,
+      "ema50": 481.22
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 434.40 vs EMA20 449.61",
-      "ema20_above_ema50": "EMA20 449.61 vs EMA50 481.32",
-      "ema50_above_ema200": "EMA50 481.32 vs EMA200 508.24",
-      "rsi_above_50": "RSI(14) 29.95 vs 50",
-      "macd_bullish": "MACD -14.24 vs signal -16.06",
-      "adx_trending_up": "ADX(14) 34.54 vs 20, +DI 11.99 vs -DI 25.97",
-      "price_above_vwap20": "Close 434.40 vs 20d VWAP 449.50",
-      "price_above_bb_mid": "Close 434.40 vs BB mid 447.34"
+      "price_above_ema20": "Close 431.85 vs EMA20 449.37",
+      "ema20_above_ema50": "EMA20 449.37 vs EMA50 481.22",
+      "ema50_above_ema200": "EMA50 481.22 vs EMA200 508.21",
+      "rsi_above_50": "RSI(14) 27.81 vs 50",
+      "macd_bullish": "MACD -14.44 vs signal -16.10",
+      "adx_trending_up": "ADX(14) 34.54 vs 20, +DI 11.92 vs -DI 25.80",
+      "price_above_vwap20": "Close 431.85 vs 20d VWAP 448.93",
+      "price_above_bb_mid": "Close 431.85 vs BB mid 447.22"
     },
     "flags_on": [
       "macd_bullish"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T05:02:18.028669+00:00"
+  "updated_at": "2026-12-16T20:15:33.031855+00:00"
 }

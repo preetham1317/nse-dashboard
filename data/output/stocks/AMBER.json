@@ -3,35 +3,30 @@
   "name": "Amber Enterprises India",
   "sector": "Electronics",
   "indicators": {
-    "date": "2026-12-15",
-    "close": 6737.0,
-    "prev_close": 6776.5,
-    "change_pct": -0.5828967756216336,
-    "ema20": 6741.408896849837,
-    "ema50": 6705.964956583092,
-    "ema200": 7081.540490393522,
-    "rsi14": 51.02643695526155,
-    "macd": 81.0926540163855,
-    "macd_signal": 92.73626790061029,
-    "atr14": 222.29384600441705,
-    "adx14": 32.781542872983216,
-    "adx_pos": 26.331403254454965,
-    "adx_neg": 15.233606029534878,
-    "bb_high": 7149.124307644978,
-    "bb_low": 6368.275692355021,
-    "bb_mid": 6758.7,
-    "vwap20": 6738.81229997369,
+    "date": "2026-12-16",
+    "close": 6702.0,
+    "prev_close": 6774.0,
+    "change_pct": -1.0628875110717448,
+    "ema20": 6740.843877195202,
+    "ema50": 6707.203497067171,
+    "ema200": 7077.654886822539,
+    "rsi14": 49.70588195093375,
+    "macd": 70.13346905050821,
+    "macd_signal": 88.68795884365402,
+    "atr14": 215.201428433495,
+    "adx14": 31.99242067986028,
+    "adx_pos": 25.256409527048962,
+    "adx_neg": 16.23806911125897,
+    "bb_high": 7096.291102973399,
+    "bb_low": 6470.458897026601,
+    "bb_mid": 6783.375,
+    "vwap20": 6760.441805154994,
     "high_52w": 8974.0,
     "low_52w": 5400.5,
-    "volume": 65125.0,
-    "avg_volume20": 267319.0
+    "volume": 102455.0,
+    "avg_volume20": 263328.45
   },
   "price_history": [
-    {
-      "date": "2026-06-24",
-      "close": 7843.5,
-      "ema50": 7652.79
-    },
     {
       "date": "2026-06-25",
       "close": 7659.0,
@@ -40,7 +35,7 @@
     {
       "date": "2026-06-29",
       "close": 7413.0,
-      "ema50": 7643.62
+      "ema50": 7643.61
     },
     {
       "date": "2026-06-30",
@@ -60,7 +55,7 @@
     {
       "date": "2026-07-03",
       "close": 7484.5,
-      "ema50": 7617.41
+      "ema50": 7617.4
     },
     {
       "date": "2026-07-06",
@@ -70,7 +65,7 @@
     {
       "date": "2026-07-07",
       "close": 7625.0,
-      "ema50": 7617.6
+      "ema50": 7617.59
     },
     {
       "date": "2026-07-08",
@@ -95,7 +90,7 @@
     {
       "date": "2026-07-14",
       "close": 7786.5,
-      "ema50": 7628.78
+      "ema50": 7628.77
     },
     {
       "date": "2026-07-15",
@@ -105,7 +100,7 @@
     {
       "date": "2026-07-16",
       "close": 8016.5,
-      "ema50": 7652.34
+      "ema50": 7652.33
     },
     {
       "date": "2026-07-17",
@@ -140,7 +135,7 @@
     {
       "date": "2026-07-27",
       "close": 7280.5,
-      "ema50": 7619.27
+      "ema50": 7619.26
     },
     {
       "date": "2026-07-28",
@@ -165,7 +160,7 @@
     {
       "date": "2026-08-03",
       "close": 7400.0,
-      "ema50": 7575.1
+      "ema50": 7575.09
     },
     {
       "date": "2026-08-04",
@@ -185,7 +180,7 @@
     {
       "date": "2026-08-07",
       "close": 7435.0,
-      "ema50": 7555.91
+      "ema50": 7555.9
     },
     {
       "date": "2026-08-10",
@@ -210,7 +205,7 @@
     {
       "date": "2026-08-14",
       "close": 7222.0,
-      "ema50": 7475.79
+      "ema50": 7475.78
     },
     {
       "date": "2026-08-17",
@@ -220,7 +215,7 @@
     {
       "date": "2026-08-18",
       "close": 7350.0,
-      "ema50": 7462.69
+      "ema50": 7462.68
     },
     {
       "date": "2026-08-19",
@@ -235,7 +230,7 @@
     {
       "date": "2026-08-21",
       "close": 7350.0,
-      "ema50": 7443.5
+      "ema50": 7443.49
     },
     {
       "date": "2026-08-24",
@@ -624,8 +619,13 @@
     },
     {
       "date": "2026-12-15",
-      "close": 6737.0,
-      "ema50": 6705.96
+      "close": 6774.0,
+      "ema50": 6707.42
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6702.0,
+      "ema50": 6707.2
     }
   ],
   "flags": {
@@ -633,33 +633,32 @@
       "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 6,737.00 vs EMA20 6,741.41",
-      "ema20_above_ema50": "EMA20 6,741.41 vs EMA50 6,705.96",
-      "ema50_above_ema200": "EMA50 6,705.96 vs EMA200 7,081.54",
-      "rsi_above_50": "RSI(14) 51.03 vs 50",
-      "macd_bullish": "MACD 81.09 vs signal 92.74",
-      "adx_trending_up": "ADX(14) 32.78 vs 20, +DI 26.33 vs -DI 15.23",
-      "price_above_vwap20": "Close 6,737.00 vs 20d VWAP 6,738.81",
-      "price_above_bb_mid": "Close 6,737.00 vs BB mid 6,758.70"
+      "price_above_ema20": "Close 6,702.00 vs EMA20 6,740.84",
+      "ema20_above_ema50": "EMA20 6,740.84 vs EMA50 6,707.20",
+      "ema50_above_ema200": "EMA50 6,707.20 vs EMA200 7,077.65",
+      "rsi_above_50": "RSI(14) 49.71 vs 50",
+      "macd_bullish": "MACD 70.13 vs signal 88.69",
+      "adx_trending_up": "ADX(14) 31.99 vs 20, +DI 25.26 vs -DI 16.24",
+      "price_above_vwap20": "Close 6,702.00 vs 20d VWAP 6,760.44",
+      "price_above_bb_mid": "Close 6,702.00 vs BB mid 6,783.38"
     },
     "flags_on": [
       "ema20_above_ema50",
-      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 3,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-15T07:38:44.755142+00:00"
+  "updated_at": "2026-12-16T19:56:54.086447+00:00"
 }

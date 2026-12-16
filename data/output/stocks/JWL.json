@@ -4,27 +4,27 @@
   "sector": "Railways",
   "indicators": {
     "date": "2026-12-16",
-    "close": 198.55,
+    "close": 199.53,
     "prev_close": 198.99,
-    "change_pct": -0.22111663902708564,
-    "ema20": 204.57193458656778,
-    "ema50": 208.651476858033,
-    "ema200": 243.24136927055176,
-    "rsi14": 44.568544201320314,
-    "macd": -1.1113836888722801,
-    "macd_signal": 0.24272015578351588,
+    "change_pct": 0.27137042062414796,
+    "ema20": 204.6652679199011,
+    "ema50": 208.689908230582,
+    "ema200": 243.25112051433285,
+    "rsi14": 45.34655507061246,
+    "macd": -1.0332070506956654,
+    "macd_signal": 0.25835548341883885,
     "atr14": 8.508106155037213,
     "adx14": 11.184641599403042,
     "adx_pos": 25.358748112527042,
     "adx_neg": 25.632555309525344,
-    "bb_high": 229.88104736139937,
-    "bb_low": 182.6959526386007,
-    "bb_mid": 206.28850000000003,
-    "vwap20": 223.6091116804284,
+    "bb_high": 229.8695478284375,
+    "bb_low": 182.8054521715625,
+    "bb_mid": 206.3375,
+    "vwap20": 223.5586825216598,
     "high_52w": 358.25,
     "low_52w": 169.08,
-    "volume": 268953.0,
-    "avg_volume20": 11425360.3
+    "volume": 748454.0,
+    "avg_volume20": 11449335.35
   },
   "price_history": [
     {
@@ -624,8 +624,8 @@
     },
     {
       "date": "2026-12-16",
-      "close": 198.55,
-      "ema50": 208.65
+      "close": 199.53,
+      "ema50": 208.69
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 198.55 vs EMA20 204.57",
-      "ema20_above_ema50": "EMA20 204.57 vs EMA50 208.65",
-      "ema50_above_ema200": "EMA50 208.65 vs EMA200 243.24",
-      "rsi_above_50": "RSI(14) 44.57 vs 50",
-      "macd_bullish": "MACD -1.11 vs signal 0.24",
+      "price_above_ema20": "Close 199.53 vs EMA20 204.67",
+      "ema20_above_ema50": "EMA20 204.67 vs EMA50 208.69",
+      "ema50_above_ema200": "EMA50 208.69 vs EMA200 243.25",
+      "rsi_above_50": "RSI(14) 45.35 vs 50",
+      "macd_bullish": "MACD -1.03 vs signal 0.26",
       "adx_trending_up": "ADX(14) 11.18 vs 20, +DI 25.36 vs -DI 25.63",
-      "price_above_vwap20": "Close 198.55 vs 20d VWAP 223.61",
-      "price_above_bb_mid": "Close 198.55 vs BB mid 206.29"
+      "price_above_vwap20": "Close 199.53 vs 20d VWAP 223.56",
+      "price_above_bb_mid": "Close 199.53 vs BB mid 206.34"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T05:13:40.139522+00:00"
+  "updated_at": "2026-12-16T20:28:05.946584+00:00"
 }
