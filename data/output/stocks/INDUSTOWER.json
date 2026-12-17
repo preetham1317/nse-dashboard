@@ -3,35 +3,30 @@
   "name": "Indus Towers",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 377.0,
-    "prev_close": 381.15,
-    "change_pct": -1.0888101797192649,
-    "ema20": 380.0367530254901,
-    "ema50": 381.7561889454569,
-    "ema200": 391.179444337987,
-    "rsi14": 46.17252968316571,
-    "macd": -1.8231179235305603,
-    "macd_signal": -1.5518502118390902,
-    "atr14": 7.889998343051111,
-    "adx14": 12.998850597877295,
-    "adx_pos": 20.167046045296402,
-    "adx_neg": 17.76710788759107,
-    "bb_high": 389.5621863012359,
-    "bb_low": 371.23281369876406,
-    "bb_mid": 380.3975,
-    "vwap20": 380.4529621320308,
+    "date": "2026-12-17",
+    "close": 375.9,
+    "prev_close": 377.0,
+    "change_pct": -0.29177718832891847,
+    "ema20": 379.64277654687197,
+    "ema50": 381.5265297058442,
+    "ema200": 390.9824202313191,
+    "rsi14": 45.14298178461071,
+    "macd": -1.9190928885602148,
+    "macd_signal": -1.6252987471061116,
+    "atr14": 7.5835698900023,
+    "adx14": 12.388040451359497,
+    "adx_pos": 19.483224056132663,
+    "adx_neg": 17.82398283281366,
+    "bb_high": 387.388930736531,
+    "bb_low": 371.836069263469,
+    "bb_mid": 379.6125,
+    "vwap20": 379.9143251399406,
     "high_52w": 481.5,
     "low_52w": 355.55,
-    "volume": 3098486.0,
-    "avg_volume20": 2845643.75
+    "volume": 1915401.0,
+    "avg_volume20": 2817998.3
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 393.55,
-      "ema50": 419.19
-    },
     {
       "date": "2026-06-29",
       "close": 394.65,
@@ -165,7 +160,7 @@
     {
       "date": "2026-08-04",
       "close": 390.0,
-      "ema50": 402.67
+      "ema50": 402.66
     },
     {
       "date": "2026-08-05",
@@ -626,6 +621,11 @@
       "date": "2026-12-16",
       "close": 377.0,
       "ema50": 381.76
+    },
+    {
+      "date": "2026-12-17",
+      "close": 375.9,
+      "ema50": 381.53
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 377.00 vs EMA20 380.04",
-      "ema20_above_ema50": "EMA20 380.04 vs EMA50 381.76",
-      "ema50_above_ema200": "EMA50 381.76 vs EMA200 391.18",
-      "rsi_above_50": "RSI(14) 46.17 vs 50",
-      "macd_bullish": "MACD -1.82 vs signal -1.55",
-      "adx_trending_up": "ADX(14) 13.00 vs 20, +DI 20.17 vs -DI 17.77",
-      "price_above_vwap20": "Close 377.00 vs 20d VWAP 380.45",
-      "price_above_bb_mid": "Close 377.00 vs BB mid 380.40"
+      "price_above_ema20": "Close 375.90 vs EMA20 379.64",
+      "ema20_above_ema50": "EMA20 379.64 vs EMA50 381.53",
+      "ema50_above_ema200": "EMA50 381.53 vs EMA200 390.98",
+      "rsi_above_50": "RSI(14) 45.14 vs 50",
+      "macd_bullish": "MACD -1.92 vs signal -1.63",
+      "adx_trending_up": "ADX(14) 12.39 vs 20, +DI 19.48 vs -DI 17.82",
+      "price_above_vwap20": "Close 375.90 vs 20d VWAP 379.91",
+      "price_above_bb_mid": "Close 375.90 vs BB mid 379.61"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T20:22:47.021213+00:00"
+  "updated_at": "2026-12-17T16:57:37.436748+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Dabur India",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-16",
-    "close": 401.8,
-    "prev_close": 396.35,
-    "change_pct": 1.3750473066733917,
-    "ema20": 400.38026294234913,
-    "ema50": 394.80900110202396,
-    "ema200": 419.37900502475446,
-    "rsi14": 52.46973376465645,
-    "macd": 3.2956579173218756,
-    "macd_signal": 5.246253469789484,
-    "atr14": 9.516310027355985,
-    "adx14": 29.58018611742278,
-    "adx_pos": 24.956410755871822,
-    "adx_neg": 17.45728005594927,
-    "bb_high": 425.7255680418846,
-    "bb_low": 382.81443195811534,
-    "bb_mid": 404.27,
-    "vwap20": 409.28754694248653,
+    "date": "2026-12-17",
+    "close": 394.35,
+    "prev_close": 401.8,
+    "change_pct": -1.8541562966650045,
+    "ema20": 399.80595218593515,
+    "ema50": 394.7910151211841,
+    "ema200": 419.26256181654816,
+    "rsi14": 47.356926156688544,
+    "macd": 2.4444028188739253,
+    "macd_signal": 4.685883339378859,
+    "atr14": 9.536573596860778,
+    "adx14": 28.3188689120841,
+    "adx_pos": 23.124569649696475,
+    "adx_neg": 18.198177001842243,
+    "bb_high": 423.80111514664156,
+    "bb_low": 386.2488848533584,
+    "bb_mid": 405.025,
+    "vwap20": 409.43277957827956,
     "high_52w": 534.0,
     "low_52w": 354.3,
-    "volume": 1038917.0,
-    "avg_volume20": 3069762.65
+    "volume": 1059301.0,
+    "avg_volume20": 3082859.75
   },
   "price_history": [
-    {
-      "date": "2026-06-25",
-      "close": 423.9,
-      "ema50": 439.98
-    },
     {
       "date": "2026-06-29",
       "close": 426.3,
@@ -50,7 +45,7 @@
     {
       "date": "2026-07-02",
       "close": 447.0,
-      "ema50": 439.31
+      "ema50": 439.32
     },
     {
       "date": "2026-07-03",
@@ -125,7 +120,7 @@
     {
       "date": "2026-07-23",
       "close": 423.15,
-      "ema50": 436.99
+      "ema50": 437.0
     },
     {
       "date": "2026-07-24",
@@ -250,7 +245,7 @@
     {
       "date": "2026-08-27",
       "close": 386.2,
-      "ema50": 418.21
+      "ema50": 418.22
     },
     {
       "date": "2026-08-28",
@@ -540,7 +535,7 @@
     {
       "date": "2026-11-20",
       "close": 393.1,
-      "ema50": 383.8
+      "ema50": 383.81
     },
     {
       "date": "2026-11-23",
@@ -626,41 +621,44 @@
       "date": "2026-12-16",
       "close": 401.8,
       "ema50": 394.81
+    },
+    {
+      "date": "2026-12-17",
+      "close": 394.35,
+      "ema50": 394.79
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 401.80 vs EMA20 400.38",
-      "ema20_above_ema50": "EMA20 400.38 vs EMA50 394.81",
-      "ema50_above_ema200": "EMA50 394.81 vs EMA200 419.38",
-      "rsi_above_50": "RSI(14) 52.47 vs 50",
-      "macd_bullish": "MACD 3.30 vs signal 5.25",
-      "adx_trending_up": "ADX(14) 29.58 vs 20, +DI 24.96 vs -DI 17.46",
-      "price_above_vwap20": "Close 401.80 vs 20d VWAP 409.29",
-      "price_above_bb_mid": "Close 401.80 vs BB mid 404.27"
+      "price_above_ema20": "Close 394.35 vs EMA20 399.81",
+      "ema20_above_ema50": "EMA20 399.81 vs EMA50 394.79",
+      "ema50_above_ema200": "EMA50 394.79 vs EMA200 419.26",
+      "rsi_above_50": "RSI(14) 47.36 vs 50",
+      "macd_bullish": "MACD 2.44 vs signal 4.69",
+      "adx_trending_up": "ADX(14) 28.32 vs 20, +DI 23.12 vs -DI 18.20",
+      "price_above_vwap20": "Close 394.35 vs 20d VWAP 409.43",
+      "price_above_bb_mid": "Close 394.35 vs BB mid 405.02"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 4,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-16T20:10:13.481240+00:00"
+  "updated_at": "2026-12-17T16:45:19.773980+00:00"
 }
