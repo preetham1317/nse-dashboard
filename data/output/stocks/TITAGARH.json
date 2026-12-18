@@ -3,35 +3,30 @@
   "name": "Titagarh Rail Systems",
   "sector": "Railways",
   "indicators": {
-    "date": "2026-12-17",
-    "close": 708.65,
-    "prev_close": 709.25,
-    "change_pct": -0.08459640465280546,
-    "ema20": 725.334905101683,
-    "ema50": 738.794942496635,
-    "ema200": 783.9356980620048,
-    "rsi14": 39.89629633898647,
-    "macd": -5.019337107219599,
-    "macd_signal": -1.4279154063560524,
-    "atr14": 22.011059735532765,
-    "adx14": 15.795640652915255,
-    "adx_pos": 20.78937746503827,
-    "adx_neg": 22.198903975723844,
-    "bb_high": 766.1158400977733,
-    "bb_low": 699.6941599022266,
-    "bb_mid": 732.905,
-    "vwap20": 744.6503837308946,
+    "date": "2026-12-18",
+    "close": 702.95,
+    "prev_close": 708.65,
+    "change_pct": -0.8043462922458099,
+    "ema20": 723.2030093777136,
+    "ema50": 737.389276306244,
+    "ema200": 783.2979901290142,
+    "rsi14": 37.58621922350953,
+    "macd": -6.170295041809254,
+    "macd_signal": -2.3763913337352367,
+    "atr14": 21.72098403990812,
+    "adx14": 14.697489995618652,
+    "adx_pos": 20.71318608248662,
+    "adx_neg": 20.888550536009824,
+    "bb_high": 766.7790421835015,
+    "bb_low": 695.5959578164985,
+    "bb_mid": 731.1875,
+    "vwap20": 744.002086080285,
     "high_52w": 971.0,
     "low_52w": 568.7,
-    "volume": 461596.0,
-    "avg_volume20": 705157.8
+    "volume": 335752.0,
+    "avg_volume20": 700321.8
   },
   "price_history": [
-    {
-      "date": "2026-06-29",
-      "close": 878.35,
-      "ema50": 825.02
-    },
     {
       "date": "2026-06-30",
       "close": 880.7,
@@ -95,7 +90,7 @@
     {
       "date": "2026-07-16",
       "close": 875.75,
-      "ema50": 839.3
+      "ema50": 839.31
     },
     {
       "date": "2026-07-17",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-23",
       "close": 815.5,
-      "ema50": 839.44
+      "ema50": 839.45
     },
     {
       "date": "2026-07-24",
@@ -626,6 +621,11 @@
       "date": "2026-12-17",
       "close": 708.65,
       "ema50": 738.79
+    },
+    {
+      "date": "2026-12-18",
+      "close": 702.95,
+      "ema50": 737.39
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 708.65 vs EMA20 725.33",
-      "ema20_above_ema50": "EMA20 725.33 vs EMA50 738.79",
-      "ema50_above_ema200": "EMA50 738.79 vs EMA200 783.94",
-      "rsi_above_50": "RSI(14) 39.90 vs 50",
-      "macd_bullish": "MACD -5.02 vs signal -1.43",
-      "adx_trending_up": "ADX(14) 15.80 vs 20, +DI 20.79 vs -DI 22.20",
-      "price_above_vwap20": "Close 708.65 vs 20d VWAP 744.65",
-      "price_above_bb_mid": "Close 708.65 vs BB mid 732.90"
+      "price_above_ema20": "Close 702.95 vs EMA20 723.20",
+      "ema20_above_ema50": "EMA20 723.20 vs EMA50 737.39",
+      "ema50_above_ema200": "EMA50 737.39 vs EMA200 783.30",
+      "rsi_above_50": "RSI(14) 37.59 vs 50",
+      "macd_bullish": "MACD -6.17 vs signal -2.38",
+      "adx_trending_up": "ADX(14) 14.70 vs 20, +DI 20.71 vs -DI 20.89",
+      "price_above_vwap20": "Close 702.95 vs 20d VWAP 744.00",
+      "price_above_bb_mid": "Close 702.95 vs BB mid 731.19"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-17T17:30:28.432607+00:00"
+  "updated_at": "2026-12-18T17:13:37.568848+00:00"
 }

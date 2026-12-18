@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-17T17:41:00.796902+00:00",
+  "updated_at": "2026-12-18T17:24:07.916675+00:00",
   "symbols_covered": [
     "APOLLOHOSP",
     "ASTRAMICRO",
     "BAJAJHFL",
+    "BALKRISIND",
     "BEL",
     "BOSCHLTD",
     "CIPLA",
-    "EICHERMOT",
     "HAL",
     "INDUSINDBK",
     "JIOFIN",
     "JSWINFRA",
     "LT",
-    "NAVINFLUOR",
-    "PARAS",
+    "MAXHEALTH",
+    "MEDANTA",
     "RCOM",
     "RTNPOWER",
     "SCTL",
@@ -26,12 +26,111 @@
   "source": "google_news_rss",
   "items": [
     {
-      "symbol": "NAVINFLUOR",
-      "title": "NAVINFLUOR Share Price Today - Navin Fluorine International on NSE/BSE",
+      "symbol": "INDUSINDBK",
+      "title": "IndusInd Bank shareholders approve Priyanka Sinha as independent director",
       "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KVkRzcU5uaGJqRnktQVNCenZKQ1NlZERDM2duMTh3ZVBRWGRheFQxdkdZdzJoZHozc2dpcFhmUUl3Mmg1M1IwY3diN3hNMjBnVTVyRG1VOVdzOEdlVzlaY2taamYyRnYtNTJoQQ?oc=5",
-      "published_at": "2026-12-17T15:09:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd1VGY3MyOWVDVUdtNFh1VlQzUkRuaTA5UjJUeGFKSDVtcE5LUkNzS1drbmVRZG1aaVJoeEpGNTBjQl9UdnB0aWNqOUVYYll4OGQxd0xIdERxT2F5MTlEMnRQazk0Tzhmdndhb0RFM0toT0FpZGFRTGNjSG1UOEI4Q2F0d09OdXhWM2dIdk1rajFrV1JDdW9vSG1TN1N5bXE1YTljS2Z2RUczei1OczlLM0d2aDAtRElGNEJqWWVMTWxIUW5ZdHc?oc=5",
+      "published_at": "2026-12-18T15:51:42+00:00",
       "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "title": "Ujjivan Small Finance Bank Limited Gets RBI Approval for Kotak 9.99% Stake",
+      "publisher": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUdnVHJMS3kzQ05MZy1VR2llaHAwbFQ1YlJBTG1mTG5Jdl8xX21ZTElfbzduNWpscF9nRFVVa1lkbEF1Wm9EXzRWX1FfbzR4Wk0zTGpIT21oV1VocFhXWkZsbHA2QjJvX3lHX2VndXh3UjBGRktBcHNXUWwyQU11U180Y0YtQQ?oc=5",
+      "published_at": "2026-12-18T15:25:37+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenU3Ynd1TUFENzJQTE5lb0hLREJhdEVsOXV0Z3lBcUc1MEF3RnFnejlaaGR2eDlpNlQ2SnNfNHMxVDctQzhCZkxvX3h5aGFmSjROVFpUbVRKc1pxamE1ME5hemNUdVBPaVNXazVKOVZiTDRlM1lvejV2N3RtZGgyZ2hwUTZxeF9oMm1jTUM2ZVVWYnB6YmVUTi1nYVZzV1N4elZ4UDdEX19ZRUQ0RUplcThVQXhoYWd4SFZTejBBUHhaT1JiTzdmY0ZhX2lPSjc5WDRGNmtBdXJUeU9BbkhOekpEWjdIZ9IB6wFBVV95cUxQbUtTRXhUdHZVM1doaWV0RmR0Unk5MG9XNzdoQ0ZHNk5JQjFJc0hFcHNmMHJyUUZvZk1xT3FkR3dQWkRKaWdycGlPUnppa0ZYcnJ3S0c5ckFHd2Rza3B2MTUyY0d2azkxR25jb2lpY0ZoX2JoYnozcW9zM3dUTXB0cmJxVXlFdTNyUldsZmkwd1hhV0JZQXlqYjZtRmhGSEF2S2VIQ1h1dlBpX2tFdzQtVF9XeW45ODZOOGN3WnNHbDd0bGhBRGJESEZzckw5ZlNFZm1yWi1xbUxUQkszU0wybzJvM0hBYUhTeWdR?oc=5",
+      "published_at": "2026-12-18T15:24:32+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "title": "Apollo Hospitals Enterprise - Sun Pharma among 5 stocks that hit 52-week highs and rallied up to 16% in a month",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNem1CWTc2QVh4SHMyQVRlOWZ3bXpxQWZ4cVhoYkZsdDFuVmJMVVpWN0hnNndpRU1LSjEtVjBLWjNTTnFUMzBBTUx4XzJiejFsUElYd1VrWXhPTWhOSno0SDVZYVB3NWZzVW9WOHdKQTJGd1lZeU04andDOUVlZDlMUzFxLTAxZDF4UVpZc2otNm9LZy1VQnBHYmdVUEoyN1FYeUJmQzM2OW9HT1NvNkhYRWVwQktjdVNvOUFwVlRqRHFNWlV6bjhkQ1p3Z0lUUkpkWnUwUjI2ZlpzRl9SNHdkajBMWG9FVF9OWXR3VThZaC1lREJURGp4Uno0ek9hcmNVNldCQ25fSWtfRUEt?oc=5",
+      "published_at": "2026-12-18T12:49:10+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "CIPLA",
+      "title": "Sun Pharma and Cipla Shares Jump Over 4.5% Each as India-US Trade Deal Eases Pharma Tariff Concerns",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUk9DRmdWZENrTDdWSVpBM0JHOG5HVVgwaGdNVHdBWkFwc0Y0V2J3anVmbFJmcFk2NEgzZ0tjUEtkd3hrUm5aSExXdzU3QXN5dmhnVTFjbHE0VWt4eVBXZzBuX1lsdnVMTGl3QjJpbThNUkFzYnpaXzVISUJQQXdrUlVsS0tqTXFDS1F5MlE5X0dRQ1AxYU9IUXdIM1pEcTllTWJGMGpHSW5VdmVNMUJ1Y0Y0TnRtRlViYkpsSWJVT01BdG5MU1JyLVBuM2ZmRFNOOE5yNzVmcHk3YTV2VEE?oc=5",
+      "published_at": "2026-12-18T12:22:25+00:00",
+      "sentiment": "positive",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "CIPLA",
+      "title": "Cipla Share Price Hits Fresh 52-Week High, Valuation View",
+      "publisher": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ySU50SjVDclNNWkJPM3pYd0EzbTNZbmpuSW54ZUN0Rjk1VDNta0NRWE9XVmwtcEdwM20wbXI0ODNtcHZTZWFTMzhMRlBhNjB4YWFqY3ZhWmdrdWRIdTdZSklTX1JyWmY0QUlBV1NYb0NZd3BxYlBBRzZJMkZOSlU?oc=5",
+      "published_at": "2026-12-18T05:54:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "YESBANK",
+      "title": "YES Bank shares rise 5% but Goldman Sachs, Citi maintain 'sell'",
+      "publisher": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNW9NYjBuU1VJeElzcXNHbWlBYnduWWlRVWxVTkNwWWJ5VEtXVXp3R2tDMU5aTmF1cWc0cXBLX3ZhYjRiWEJNWDNJd0twa3VUZFVHNVhxOHZybXRyZXJQcnkxLVFJOWg2ZURwdl9Ya0ZGLXFnSHFHVk1OQTJyYUFNQVhrVTE3LU9CaE5zYmpOSzV0eDJLTHhmX3ZXZ2Q5UjAyNnFiY0VWOTdtcGhUdWVFbmdNY1Z0R05sNi1ETGZ2TGVYSUXSAcgBQVVfeXFMTXdwTEhTS0NKbUZ2dGd3SkUzaDg4M3hNT2NQMVRYTDlnVW5OaXJWY0NPdDh2cTBWcHRmWDJpTTRhTUc3eGhYdUx2Sm9weWZ2Z1p1SnByeUR5OFEyMFJsN2pZaWFyR3JwMkRvcTc0VlAyOWtZb0pTdXJzYm8tVFh3SW1aaEhiV1ZGcEpZbmtrcF9KWlZmbWV2U0JHcWZGNkhhTUdaNG1pTklCbHJrYzF2VWpBMTJEa1lNelAyRTBWM1dzdUVjMC1pVXY?oc=5",
+      "published_at": "2026-12-18T05:10:45+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "JIOFIN",
+      "title": "Stocks to Watch Today, Dec 18: BSE to Raise Options Fees 9.2%, Adani, Jio Financial in Focus",
+      "publisher": "NiftyTrader",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHUzc3NpbHhEQmc5SHBsMDNIWFN5am1DR1FsWmdjQWVudTZBYy1saUxiWHRGQ0ZXU1RNaXRqaVhsZXR0Wk1EWFB4M0FkVVI1Qklha1ZmQlhIY3htcTZraDloVDRmcGxPZTF1VkFnLTdiSHBLZnpwemJ3RDMyVzdmMFFjTlY?oc=5",
+      "published_at": "2026-12-18T02:50:21+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "MAXHEALTH",
+      "title": "Trade Spotlight: How should you trade Physicswallah, Blue Star, Alembic Pharma, GMM Pfaudler, Max...",
+      "publisher": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPUTRDOXlhY0ZURlRCMTh0bGpyRFN1YVRGQWppRVFBaTU0ZVpXV3NTeUNyX2g1Y0VHUEQ5Q05sMTc3U0xKTW5KRVhWclIzTUN1OWJ0amtyQ1lRQkJLUnZCT2E1d2JPNll0Q1BpeWw0UWxoUVdUa2x2MmNYbjRmZWI0R2Y4TEZSVzRJMzRtRlFwcWJpakw0TnZ3bUZDZmlMdHlkcVY5ZDUtQjlTdkRvOEhtV3hRdXZ3SlhCUEo3emJheUJ5YjhOOThrMVo1QUtINHJ2Rm5fY0dGcUo1LWsyUGJqZHVLU2J0bEtqQUp0SnlOY0paVDRhbm8tbjVVcDFZbWstbVFjdEUyaWVjRG5tZjdHOFJFS1dBRHM0c25PRG83NFVxTzJPZ0pOeXlRMkLSAbICQVVfeXFMT2k3eU92WjJEZkhSMjlLaGNBbzlhaW50OWs1SlRYM3hsSnU0cWpwbHVIRUJwdkdXNU9uNWdDTFp4TXFEbWhRNVYwd0p6U3BBME5PZXNrbkxuOVgtZ2w2UHNCRGxHRXd0QXpBWnE0T3FKMjNkV252MFRXVmNLeUxscTdubGV0dFAwWTA2NFF3OFAtR05UNEZRTE0wT2RaVHVzUDlWVGpaWXBsZE1PWHpKUG4yd2hZRXFlMmhOdTZtUDB0MWQ3VW5aWUFvVkhyMTRTeENyc2dpX3FEQkZxQTE2VzlmVUItU2owUTlKckZwRENzU3JDcTN6Z19GNXpWakRmaXRHZUFqZWFaaDd4eElORXlFWnhhVko0cDlaUm14MHI1enF1M3JUSmpjMS11MDJHQzh3?oc=5",
+      "published_at": "2026-12-18T02:46:09+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "UJJIVANSFB",
+      "title": "Ujjivan Small Finance Bank Q2FY27 Results: PAT up to record \u20b9365 crore, ROA at 2.4%",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3h5OV9WTGtGdW0zU21QV2swVkRJMGdnYmxSUUF5dFZ3MDVSUWNTaFM4cENEemNQa3NDUDhCUlVmcHpzaFhIb1dVQlNIaFNKazZ1S1JmYnFubnh2dnQ2NU8zV3I2RExidjd4bHdkVFkyQTdSMU5vWm5FRG9TYXhFQ2hySk1pc2RqcU5ZNnhGbWxoTHZiS2JqcGdRbm92ZzkwMERtd0I2OHlJX25HR2p3ejBrMA?oc=5",
+      "published_at": "2026-12-18T02:33:13+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "title": "Balkrishna Industries Stock Splits: Check Stock Splits History, Ratio, Face Value & Split Date",
+      "publisher": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTcxWGdDMnJTblRvamJtNVZwRHQ5amZmbDMwc2FjanN0QVRhTTZyQk5wcUxNckFPS2FvbGJnMXJMVlpqa0dyM3NGZ1lYMWJpbVhQYXBKaGRIRFlIOTE5c0Etel9zOXV3ZzBaSHJGOTRwMTBmMmoybjBvY1ZsbGw1RVJXeFktdw?oc=5",
+      "published_at": "2026-12-18T02:05:23+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "SUZLON",
+      "title": "Suzlon Energy wins 105 MW order from Sunsure Energy for S175 turbines",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOemJPcnhFRGVQNUJQcjZxNzRucHNwbnF6a2sxZF9hUTFVQlQ2R0stOFpqN3U5T093WmFFdDFUclE2M0ZiNnB1MkdyektHa1kzQmdXZkxhdDBja3NyemROdDRfWXphWUFKNU1iNS1xYWNmbnRObFVZWTJ4ejZwLXotZ3BhYkFTVUlvTTdYb1NyRzBaMGVEeTNXcEFFM2hMUzZ4Y1oyYmlaUlo4cVBwZTRrOWhRYmFfVURoUGotcVJpcTZxVmY4cHVOX1ZiTjVXaU1TWFBrVWQ0UQ?oc=5",
+      "published_at": "2026-12-18T01:58:20+00:00",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -39,26 +138,35 @@
       "title": "Bosch Ltd passes six resolutions including 3:1 bonus issue",
       "publisher": "scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamhsR0FDcktJUllBWkNydlg1dkJhdTZVSDQtVXc1aFE3Q1pYUVBscnZsbDVaRkZFTE94Nk9RR0VDSzlBbTV0WmYxNFVzQ0Y2THFLRnhwRVZHRFhiVjdOZ0IycHE4cDRBTDRXODRwcVhDV2JQOU9CZWtjcEk2eVJwMHN5S0JKSzhadG00cWNFZDZkZkdwS21vQ1JjUl9kU1dTWWtycVBrcENpNjRMbUt0QmdRMDhkQQ?oc=5",
-      "published_at": "2026-12-17T13:41:33+00:00",
+      "published_at": "2026-12-17T14:41:48+00:00",
       "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "SCTL",
-      "title": "Scotland\u2019s share of Burnham\u2019s council housing revolution \u2018should end homelessness for good\u2019",
-      "publisher": "Scottish Housing News",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSWR1aFNMSzdKeHE4YmJ0UEJOUjFXVm9aYXB6d2poZEd4TFhsb3plb19KX0hmZGhkYkx2UXN0cERIMk9BbDZZUVBEZEM1NkdhNENhR0pCMV9oSFJaZjdLZE03SEplTnViNDNXRXhPM2lhbVFlOVZCdlE2a1pxV3NRWmtkcXFnb1FuU3BiMU5EcFFoOHhOQUk2NWVDbDZlZDJSTkJJdGY4WGxtQURoMmdOdjMwUk16SjBORkFiZkRJLWREdkZocVN3aHRFN0I?oc=5",
-      "published_at": "2026-12-17T13:33:15+00:00",
+      "symbol": "SYMBIOX",
+      "title": "Compare RUBRA MEDICAL with",
+      "publisher": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOXB4aTIwVEpGQUJUYUNfMThFREE2TDJ1Yk1ESS1mRWFXYmtFcTlYandYRVRhUDZPaFpzTDZtQ2hhdnZMME5DMXA4T0ZqSGRQOTFXdDRTNHAycE1yVnhTSFlHZVBVZjhQRVBDVXZwNmVOSnd4Rk9zdnFqSVJ2YnltMXVMTGRmaU5KT3FicjZjV2pDd2JteGlOekFmd2Z6SS1EZ0VN?oc=5",
+      "published_at": "2026-12-17T14:22:12+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "JIOFIN",
-      "title": "Jio Financial Services invests \u20b9101 crore in BlackRock joint venture",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeHlGS2FZQmRYdkZVMjBKQjgwVUpVTnVwZk5UMVRLSm1icktsRUJ6REk3ak1zeTZ4aVZXZHZYOVZFZU1OVTFEdnpIT3pfR3ExMVVMb1B2RmlwVnlUZTlueENLSDFzU3l5TXNHVk9CaF9Oa0didzZEa05FSUttT3AwWDFsUlJRR1JCNU9CdWdYUGxwX3c3YXFTQTBSYmhlT1RvZnRkMFFfUHF2NlJZQ25ORlAxYmxtc0JQQUYyUUxR?oc=5",
-      "published_at": "2026-12-17T13:06:32+00:00",
+      "symbol": "RCOM",
+      "title": "Compare HATHWAY CABLE with Reliance Communications",
+      "publisher": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcVcySHFxTGE5bHNPeXRnZU5DME5sODFoZXh4SnhZclNOaHA3MEJCNVV3M2l0d3ZyRS1Kb05ZWlNBMkQ4bzJTMTEtVThCbXdTcFRVcTd6c0taUXJIQXQtX0ZsS3VlWWlpMlZkR1ZsM1pLdDdMNG9LVVp5SDRyU1VBYndaZ3ZKRDhxSlRYZHNLMlJFaVhlX0FGaVFuWWJVQm1pZm1Odm85NUFJZkE?oc=5",
+      "published_at": "2026-12-17T14:08:19+00:00",
       "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "HAL",
+      "title": "Hindustan Aeronautics Edges Higher On Jump In March Quarter Profits",
+      "publisher": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbUQ3MjMwUUd3eldqUVRMQk1yTGVxYVhVM21ldGxnSmhjNmJaek0zRmdKLUNzTnc1cFB5THdvOFNGVm1XVF8zQTlWcUhXX2tjdzd2czN1blg2UThLV0hnTGNVT2FsTnhkclNZcUpGdExTY3BEVG9mUExqcFBUN1NEOXpfLXQ5a0ZZR0dlTkJ1NnEwV2h3QWhZSF9yUDFFajk1ZGZMMEZYUWVQR01VeHNRTlA2Y0F6NzNkbTc4VQ?oc=5",
+      "published_at": "2026-12-17T13:54:25+00:00",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -89,33 +197,6 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "SUZLON",
-      "title": "Suzlon (NSEI:SUZLON) Stock May Be Undervalued On Earnings Power",
-      "publisher": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ3ZYUGdvWm9zSzBHNjdGb29uemhOUFVBcG1uWTg3cjFVSE1FYmx4Mzg1a0FzeEpubGVGNXNiNFJPQVc3TUxEVWFvX1NfUDRkVDdyWloxNUhCTVc5UXRZYVdBYTdJdGxscEJwOGYwWE5QTWN2bXFpYUZMcDFvV3ZiMjdhVnpXQ1hBNUlmRE11dV9MNHZzYmJZME0wVFVFZDFCNEowTjZlb3l3Z0lqN2NWcTZDVEkwek1sOEJhSEVuRmtaOTR2M091aW5yVGUzRXhUbnIxT1owUTMzX3fSAeABQVVfeXFMT2ZfZ0hwd2xfaHJjUElPV2pLSC13c0JiQklQX2ZOLW5Da2pGVXdaN1VsOHpIVHJSVjZHUG01Y0xmcl9UbDJfSHZ6SE53YUZkM2JGc1d6Wk1yb0Joekx2MG50dzMtM0hySkZRQndlUENjY21DUS0tQzY1VmtvMVdsMy15R29VNWhaWkZNRG94RUZiV3czYnNvNjVUMzI3OFp3S1hNUnhvM3Vnc1ZvaXcxTklRNE9GZE4zTmhqWVctZUVxTkFENnBrYkV2cG1ReXVTZWE4T0lzbGx4ZEhFNVV6czU?oc=5",
-      "published_at": "2026-12-17T04:22:31+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "CIPLA",
-      "title": "CIPLA - Comparison Results",
-      "publisher": "Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnhORnluU2h4OHliYVVyS3dUX2w4Q1BWUnBwT0stazBCZnd6dmRGTnh3SFpXWFVHLWhFNDdCb3VTNFZWZjFFUk5wUkFPcXBmSlppTnFwRFk0RnlHLVpfZnYxNDR1bUZwZU9pUzhqejJ5T1pQNTRkTzR6akJnZTV0UXhhYkF1LXZQUGprcUJ5cU1FM05PUHhfMFJJTnprbTQ?oc=5",
-      "published_at": "2026-12-17T03:48:27+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "YESBANK",
-      "title": "Yes Bank share price could fall another 7%, Citi says with 'sell' rating",
-      "publisher": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnRXYUdjWmxSS2xQalkxa1U1c05RMktrNFlyUkdYZHEyX0JacGM0amlSakpPSmxpTFVhalBocnkxUnkyTi1iVmMzZHFwc1BnN3NqUEFxTGdYaV9HeG5wNFRTN1JIMG9wdjgyMzVjX3A2ZHBRaEVEemlaT1YtRGtZSFhmaDFCWWg3NkRpS3V5MXl6MXJPZ29LV3VpV29WWFh2Tmc4UURHcE1HbmNpbW5NSV9CU3VhS2xtZ2tBX18tLVBway1PcGhieGpRRnlBZ9IB0wFBVV95cUxPcUZTMDV3WEI0NXptelRVSDBidlg2X0tqWkV0emFCWDl5cV92aTNtbnF6WExCazIxZlE3ZElKWXdhelV4NFIxTkNVcVhfbjNLcERKUmJQdDdvRHY4cVd1amRfNXh5cDhzbV8xWVZMNUpaVGFzUFgzZUhlWDVwSllSbXF0RGZWX0pBdVJjVzF0S1lFVkxlMjYxRXlmdVRIMUduVW5lS1dlN1lFQUJVdkNrUWNvZnZ5VWNFOUhUVllnaEtwbmhsTlZpZzV3aEhnaHZvSFFr?oc=5",
-      "published_at": "2026-12-17T02:06:31+00:00",
-      "sentiment": "negative",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "JIOFIN",
       "title": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma",
       "publisher": "The Economic Times",
@@ -134,11 +215,11 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "SUZLON",
-      "title": "Suzlon S144 sales cross 10 GW after Ayana Renewable Power order",
+      "symbol": "MEDANTA",
+      "title": "Global Health schedules virtual IIFL meet for Dec 22 alongside Lucknow event",
       "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUk0YlhxZ2ZmREZ1b19keXJ1WER1SEo0ZGVVSTlQcjRTU2tiOTVGY2g5V19kcHlZc3RRalhtLUxTMUNQMTJXMkdvWmRkTEZVT0NHNWZYcG1HZDJ4WEJEM1h4NmE5d25jd0txSUd2UXBLOWVnSlJuYndPRDgwZXNHdHhmWnZ0UXBOU04zSmo5dFRMUVZXd3FxTW1xNDJoTkx3MGFWXzNabENwNFBjMXlnQkJvQUpWTFU1NFVPTXlmTkM?oc=5",
-      "published_at": "2026-12-16T18:13:18+00:00",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVDdrN19ZM242YTBZOVV5T0Zhcl9jaHM0S3ZqS3ZLQTBBV0dHSU9IWFpmSnVHeGtwZkJhOTBPQTk3TEJQSEx0Z1h3bkdmekV5aTlsQWlDMFJYTzVQYzI4OHhXQVlDUmVGTGdPdVMzdnNUeHhjNF9fSXhmdWJzaElfMHJVLVlpMHJlblVGLUdRcjNSOXMwMXhZd09MNmJhY1diTjg2OFJR?oc=5",
+      "published_at": "2026-12-16T23:23:35+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -153,29 +234,11 @@
     },
     {
       "symbol": "INDUSINDBK",
-      "title": "IndusInd Bank eyes doubling share of mid-market, supply chain loans by FY30",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSmFMdVZxMVkxOG9LRzFtcGhKbXRvV2l0R1c5YUFrQjU2aHo4U3hWaUl4UFVMMlFsQk9adEtOMFpDckJUdFM5Zks4Z3Y1Sm5TZVZRT1Jianlnb3pYS2NCN0RvSjFQZ0lfVjVlYWc5S1VLOExIM01PZDJqQTc1X1NqalloSmF0Y1VaMS1SeU1vTVkzYlVCdEJ3RUVJWjU4dnYybFVXLWZrWnN0WVl3U2FrcnFKOFRfVFpsQklSTldKSEdtdkRwY3E1M1llaS1pRFY3QzZoVUxqczRWdnfSAeABQVVfeXFMTTRlQ1dTdHcwb3pDWWJ2T01IVHpOT2FobTRCUVRzNVFzbHkzT1RVLTQ1eWRwbkFRbFFaamFrQjYzYUJkV0stbWNJWjhQY1ptbmtfSEUyMlM3ZDR6bXVxNUZvSXJhZC1BZXprMjR3Z0dGLXJ3b0FqR2JBLUhxWDZjeUVETWdlNEY2Z3FsZzl2aVpWVXhUSnVGZm5OMFdFZkhOeU4tNHRna0tTNEx2OWZpLVk4dXNWdGQ0RjdWNGpEbm4zdUx4TkhacHJua2FhMm1RZDNVczYxT0xkcE1HUkJYVzM?oc=5",
-      "published_at": "2026-12-16T14:24:57+00:00",
+      "title": "IndusInd Bank aims to increase retail asset share to 65% by FY30",
+      "publisher": "BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVURtZ250Q0JKVTZpeFhLMmpHcldCend5X2JZX1BtbDlhTjRsTkhXaE1ZTGhkUXFzc1dxT2tKYV9OVEpxclBiMUxQSnh5WDVfOXdNWGxOQWRkUGN5eElOd3RjNmxuRl9qVDUyQUhrX1lXVl9MazdzN3BKU1BHYjVWemRzUW1oQ0hLWEhWUGJOaVRJOW5pQU1fOE13UG82VkVZUGZrbWd4OUM0RGo4YkdrU2F2bHpoaldNQUYtc1lEQ1pyODlsS1JZRTNBWjF3ZzZSSlpXSdIB2wFBVV95cUxPeGVuOHc1U2NqSVp2SEdEQjMxNjJKWk1VMFFRa2V5aUZaalRtSFRGSWE2RjdJblgxTUlXcElvODU5VTIwa2p2T3pvRmpfT2xXT1JidW9sV1A4MHpuMUpPa0VlcEJlR0p0TDI0UWhxMEIza21FRDFndEVyV3Jqa2FmS2U1bFZENk5rY2gzRXdDX29QZDNDOEF2ZDN3cE14YjdjeFlEUVZfaE9ZSXFaNl9FTkxpV1VDdEVZTVVzcmZSc3Y2N2szSy1jWXd0U2txUFNWVlgtNEZsSXRON1E?oc=5",
+      "published_at": "2026-12-16T14:18:26+00:00",
       "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "title": "IndusInd Bank: Can Motilal Oswal's Buy call and 30% upside target help the stock recover as bank eyes 1.5% RoA by FY30?",
-      "publisher": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSk9PMTZNQ3dVNU5MTmx4S0l4MGNaa3Z5TGZScmNHcEFNXzljTHpBUmpVTW1waU02VXNUX1VQY3pCZ2tjUzlsX3k0U0ZnZlhreUVLUDFLUldQVW1UTWdoaXJOdWx3T0hUYk9sTnV1LU52d3p2NmdvZUZnUm9WdHVldGsyVmlTQUFDSmJGZHp1SndkMk1wakk3WFlnNndqZFJsc3BDRVd2YWNWVFpOQl9xNE9xNmFFZFdRaU1LVjdLMUd2MFlpRnU2LVQ3Z3BHbFdwbE16YmZjYi1JQllta3hBdlFRTXpLTWl3VEh1NFpQbndZNDZDZjZoajN5cUx2RW5YZHFlOUxaYlZhSHRPYlNFV2dR0gGXAkFVX3lxTE5iWUh4Ny1FWGVCRVlnNEtZdUtjY0FTUlNfd2UtMXIyZW43RmtuZGs3WEJ0YzI2WWpybFhWUEpEWUczUVZCbTNfWDEwQUZWYWRPNzBUM3FOX2NRWkVpeXVTNGNEZm1FRjRDZmtubzVyZm9SLVFsVlp2NEpsQjBUeVpnVnM2R2NLenl6QnJYaG95YldrOGlxb3U3MWhGaUpXajdkc2RtNENrazI0OVNTR0tCQ0xYMXU5cDh6dE9yZTlRekZNN3RWaElraUh3bVFsdlZQS3dyeVIyMkkxallrNDN4WXlIM0NCZ3p5YlJETXJ6a1NwSjFnUlVNTmRTRy1EaG9mNmNYRG9Wb0dUOUZVMGxTU0VxeGhKVQ?oc=5",
-      "published_at": "2026-12-16T11:47:34+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "title": "IndusInd Bank shares gain post analyst day - HSBC, Nomura see up to 22% upside",
-      "publisher": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdDBCYU1DMGRkNHlJMWtrV2dDZVd5WG40WnpkemZiREZ2QXVmWk1fNS1YNXQteW9XZmRnOVBXSFRPUVBrSVpKbXM4WElLUVlsSmg4VEFsQ05rMEo0R3Q3STNQZkFmY0FwcDE4UlJEQ2VjM2lXRDNSN2k2RE1fdWtWOW54a2hmUWRxNEhxbWQwZThGZ0VrUEtQOWpDYU13eHJYX1dJVGpPSEJlUk1HWmRoSE5fd21Pa1hReEVxSGxOQUhnWlVLMzVNRV9seG1WMUdSSlhhdEJ5Ml9ValBlbHpaY2ZfZ2RNOHhnT09kT0FR?oc=5",
-      "published_at": "2026-12-16T09:49:47+00:00",
-      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -188,20 +251,20 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "PARAS",
-      "title": "Defence Stocks Jump: Data Patterns, Astra Microwave, Paras Defence, Others Rally Up To 7%",
-      "publisher": "NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMDBCelQ1WkhMeGZBS0FRd2xwR2xIRktvNXhOclktb0hHTC15ejZobW9LS0EyV0dKMEdpVDN5QWdPeUlJU1JGdDZPRWZacEU4TVMzaTctazVpSHEwSl9tNEJXMkdaSG1VWmU1VHlEcVdieTA4bVZZZjc0S2FLaEJPUi1obGlzZHhTbmpDNnBENUpUV0xydnEzb095dGJ1aENXZ242ZHpUUFBmTTB3dm1aNmtnbEJsUTY4QVctVW5hQWFndXVJSGFZ0gHPAUFVX3lxTE55UzRtUUVMbmRxWC1xS0FlRDhFX01fc21KdmJmOTdPSEd5T1Jhd1VrUlJrV2NMSW1ubVM2NHBGVm8zbkwtM0F0QkpEM083X1Y5dzhacVJKNTdlMnl4Ql8yeXkyMnVRN1p6OWluMEN0Qmo2ZUluSi1fRG95RmdoSFNyeWZBUVgyQ0dpLTF4QnkwZVVmemtJd2ozVWtyemtsSGJMWXVlaThCV0xidUZTa0tTMWthaHQ4S1duX18wUTVOX3hhNnlvVVdDTzhQaktkWQ?oc=5",
-      "published_at": "2026-12-16T06:11:18+00:00",
-      "sentiment": "positive",
+      "symbol": "SUZLON",
+      "title": "Suzlon shares stuck below \u20b940 for two months: Can the stock reclaim this crucial mark?",
+      "publisher": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFRyNTVsRllTZU1zMHd5ckJGUFJPTTQ5b0xXRjN6UWw1QUNGN09CZTBsVkU2LXlWS0hwazJwSHNsbjRObHBGUm1mT3ROR191cndoLUJIbXUxRVpLZ3ZJUUlQV1B0a093RWZRN3JSV0N1b1RnTWVaSUZSbVdZcl9QdEJvNWNOMVptYXNBRXh0U1EtSzNuZHh4bEJLTWJpbEFpU2JZUWhFM1BWX0xXTXNVR2xIUzNZR25haWdsMldzYVl2VDBySHJfcXFSMG5HU0lOa3FDR1l1M1ltMGFUWUdHTXloMzhkV0NlamfSAe8BQVVfeXFMT3lPWVZoZV9Gd21hWjBFSHUzVUJpV3JPcENaY2ZkUlhaQ2Y2a25WOXlLZTJjbVNxYTY4VVhvSWNiVlBkcVRkOWRRMm1QMnNFLVQ5OURTbkV5d0J0cDdWbHVQd29henBIN2Iya2VxM192cUJ0TVc1Z1MyUEQ5Qm1JQTVtcDdfR0VsWGljOXBxX2FiT1FPRDV1OUx6VnBzLUJBbk13YnQ1RTJhby1yRXNWd2dNLTZmM1ZBb2E4MHRtd1JLeDI5XzliRDh4ZFhURkFNRWk4a21zb2c3SldCRVJ0MzRNMncxMnFTakhCX280bTA?oc=5",
+      "published_at": "2026-12-16T06:11:57+00:00",
+      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "CIPLA",
-      "title": "Cipla, Laurus: 5 pharma stocks trading in 'overbought' zone; what next?",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR0pqVnctSnlDUjRBVlE4dDFzNFR1NW9LS05RQkUtbFBhQTk4YXhYUGV3MVRoR2tKSXFKSmQ1UTBLczJQYS1YMTRJeWtNdE5OUjRqTFdwdlQzMFFyVDM2NVVuZFdRZVFjRHRfOWdRcTAtSW5PX1VZMl93OFkzUU5BdlNEQjF0aTNtQjlzZXFOWV9jcjV5TGUwMDVVRV9iY3VQR1IwUjZzUHZjWUdmZE02LVNncEFtNmNSRU4ydHd3ZXVMSm1zUjlESkxkU0dQRW9wWldHQmd2SkFtNEtmRFVFVEY2cU1kcDZFMERyOdIB8gFBVV95cUxNNXVvZjc5QnZFTnp5RHczdGtJMG9zaGItVnlqNnN3UHgxN0dLR3VtcnFBUGEtSEtsSTFoYU9SYlFJUEo3bXY1TlFkeDFWallsZ0FTRzBjNkdYc3hhNkxqam5tY1lrQ04ya3FweDBSazRON1NKZU5PVzhxZjFvdjlUZFd5cTcwZ3A5YnkxSmRpTjJwRFU5XzJNbkJQdU9IWDZlSlN5NVRpQ29aTXBiUGpBMXdkYXd1ZWZJLTAxeTF5cU1sRXFqblhMU1ZrZGZHZnRZUFExaEVkT2lEaVhUNHREb0ZFNGpoRXJyWFJKUGtzNDlEUQ?oc=5",
-      "published_at": "2026-12-16T05:40:51+00:00",
+      "symbol": "MEDANTA",
+      "title": "GLOBAL HEALTH LIMITED (MEDANTA-BL.NS) valuation measures and financial statistics",
+      "publisher": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IZDJhMFgwSlRkTV9MUURYc3RIZTlmeWxXb2RhVWZnOGRndzY4VUV1TmVxaXptTW92U3dYNldmWDAyYlU5WWhCZmdYTXdDYTVteFdrV2luUkFqSHpTTDNRR2ZFNmRTQkM1ZzNVNF9NakpTZw?oc=5",
+      "published_at": "2026-12-16T04:55:30+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -215,29 +278,38 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "UJJIVANSFB",
-      "title": "RBI approves Carol Furtado extension as Ujjivan SFB interim CEO",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0tqdjI3RlpQOGRGN1paWVpORTV4Mnk1V2FxSndadkx1eWVTc1hEeDFoQWZvRkJZWkd4R3RCQTRFVV9MOUlBOWJGUlVvTkFsc2lqUWxKSGlHZmh3bEFxRGJ6TUxmYkVleHVkMnNXeVR4OERtSkJiQWJYY3YtQ3JaUHNZTXZLcnEyVzEtSXZEZjI3V29OTGVzeU1KQVo0SFY3TDExQ2dWVTNDREZjVnNyZ2J0UnRQNTAyNkNnNm11UQ?oc=5",
-      "published_at": "2026-12-15T13:49:28+00:00",
+      "symbol": "ASTRAMICRO",
+      "title": "Stock Radar: Astra Microwave Products poised for a breakout; recommend staggered buying on dips: Hemang Go",
+      "publisher": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNakYxQlRjcHRxTU51OEQwczBxVTZ1b016TjRkUm1DelVoLUJQbzRHQmxDcVRERngzRGhuSlYySndVODhvOFFpY09WNjM1VDl1MERBM1haNXd6MW5reWQxaGdPa2tfekFFZ1ZUQjludi1sejc5LUF6bnhKZ3lkRTdXWjN6Z1Zva0hvYzhWLXhXbnVtdGx5Zy1ZVDdHbUVBcmc0bFh5M2N3LWRBaU82WWpGUk5fVTRFVmR3MU81UnZFQk80eFFWSUxJbHBLZEZpWlppcXN1VklpQ05XN1Z0TDhYS0h5aHBfNGVnRE42Q3JzaTJVb2hsdXhrdDR6RmFVQmFhdGg3TTBQSEd1QdIBjwJBVV95cUxPTUxUaUdqbVRWbFFtX3hfUXJwUHByU0kxWW54OHZaTEpPT2JWeTVLVDJoM2FyOWRsM3ppRk1nRE5zUGZHQ3hJZzI2YjdZOTdEM0FQX1ZWVGF4ZEh4blE5cjItY0s3T1BXLVZrZUZDVFV3SnEwUHdfQ084eXkwcmdFTVVGN2FtTGRZTDRUeVpsa2w2eHZmSDk5b1pwMEdrRmtwS1BaOWFhb1Rrc251RXd1eWZOc1B1d1JPWHRFT1BtRVdEeElPSHNrMHJRQ3c5WTlwTlZlb2R6bVVwaGpGQUNHVGZSc1N1U3Y0UEdKaGIzcnR3NWh2THd4V0U0NkE4Z3ZLTXMzS0VZVjdTNmE3TnY4?oc=5",
+      "published_at": "2026-12-15T23:30:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "EICHERMOT",
-      "title": "Sun Pharma, Eicher Motors, HDFC Life shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
-      "publisher": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbDk2R1phMXpQNUlhVFUxWlZTUjdRNW8wbnE2TlloRWRka3hvZkJnN1pQS1NKSDd6WDJsZEVpOG12TFJtRmtQdXpNQWpWTFZaZjRYSjhNM2hMMjNSRnJITmhJZVI0ZlpnZnlQRE90N1V2ajVSS2lMU2lKR3RYV21SNTU2RnQ4ZW9hQ1d1c1YyVVdpX0VwOTdfeG5PRTVablZsSlVGb1JhcUR3TWxya3VuN3lCU1cxanVpMFU5aXA2cUdTdjJrRmNvMlY4Wk1mTml2M25kQkRTOUs0bWNUeVpocHJsWVcweTJ2UDNJSWFady0zRFNneTBKWFlNVzU4QWZJdEQ5cWFFbXpVNGtnYUcxVNIBlgJBVV95cUxOclNwYklNYnZVNjE4TDhyelJjaVhhVHpldGdiZHU0N0V1YjVfYUdwdlc5djVYWkJobk40QTFFNmdsQmNzQ2dVLVVTakFqUjI2cGF5NVA1OHloZC1yTHllVkVKdFdGSHh4TW5OTDVlMzMyd01FRmMyWnpaSWNwblNfNTllcFQ3SThVUE5teGFMTHNrQThjcEV3RDRhTVRmUGxUdU5Bbm5FRVU0dk1Cb1djdmVPcFZoZE1sd0s1ckRoTU1Sek5lbk05V2x1Q042SFRPbzIwMk5rNDNCTXhLY21CcWs1eTZad3paU3YzSThYNS1xbFhuRG8tX0p5Mkh6SmhoUkdzakM0NkE1MzFwUVkwZGRHc2JHdw?oc=5",
-      "published_at": "2026-12-15T12:02:12+00:00",
-      "sentiment": "negative",
+      "symbol": "LT",
+      "title": "L&T Sets June 5 for 81st AGM; Final Dividend \u20b938",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ01hakktODlKa0pKbFdUSnpjWkZBNXVIM2hOTUZyd2s0MG52aEdaeG9wbnFrMTI1OW5jTVpyWUZxdEhxek1PRnFwS3FrTnhqVU5EdmZfTDZSOGVQNXIteG5LNlFSYUJKLWhRZGJGdzBqX1ZYOWtmb0NPZzZtaUpEUWtKa0RseWFQbHBlOXpRUVRCbEFkYVp1cm5Qa3FIcFI1UTdLQU9Hb1NOWVFnQ3UxUWRCS0JCcmRqbVBKLVVSTkZNS0Z6T0xid3piUzVPR0pvblBCbTlTSEJxR19KdDJndzdyVUI?oc=5",
+      "published_at": "2026-12-15T20:56:51+00:00",
+      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "APOLLOHOSP",
-      "title": "Apollo Hospitals buys Coimbatore land for \u20b9172 cr, plans 500-bed facility",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNFc1YzN2V1U3dVZBN1QzTXdHZkFMTjAtWk9NNkdmQ29lX0w3UlpqSmN1M0gxMDlyWTEtRnZCcWlsZVEyU01yQ05uUk1lZnFpd2F2MjFrZDRmZzg5azkxbjhGYTNjQ0ZHVjVTd0I2ZU54RzBpWl9peTJXUEZXaVB3cDJYUVFjS3RIYzl5b1QwemMxQzZQRThOcHhLUDZVeUhBeFBDSnFraUxCdy0ySDhldmJiWVBWbkhDMV9faTJONzhCTTdfelRDOVVPSHE4RnMwWjdwRFVsMNIB3AFBVV95cUxQRnhGTW45YkFhVFJpZVlUR2Q0dGptZXFyRm05RzZIQzBYeTRYdDVaWmIyQmZaeFlHRlU0bzVaNXlvR3VoRVdxNVFKem52eXlzUXFZYmdCVXBHWE92LURHQ3NyNk5uM21KcTY1YlFlS3FYWkFmRkRHUGZmaHVxaFJvejVKTUhaMmg3Rl9HYWtodktUdWZNcFEyNHZ5anBicWZickhVZkJiYXpLcXB4SC1GTGNQcFE2Qnc3QUljdG45N0NnLW9BaExQNmh5M0NpeWpwaTFLcjhvcHFGZXFp?oc=5",
-      "published_at": "2026-12-15T08:29:14+00:00",
+      "symbol": "JSWINFRA",
+      "title": "JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ROHRVWUZDaWNsWm5ORWJ5eUVKbktoWXpxcWV3OE04ZHJIeU16c19LZmRPNVNKdHVYcjFFamIxLUJqalYxRXVNSmxKajRqc3BiRFE?oc=5",
+      "published_at": "2026-12-15T19:23:59+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "title": "Balkrishna Industries Ltd \u2013 Share Price, Fundamentals & Ratios",
+      "publisher": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52djZIQ1gtTExWdEtBUVE3ZmI5SFpjM0dUeWhLS19sLWRVdmVOR3VnLVlXZ1F1Q0hjTVEzamhScUtfbWdhaGVieHRUU05pM196aHh5MkRfUHFYb21sbTF6dHJTUUkzdGJ5dHVnVW1walpELU5B?oc=5",
+      "published_at": "2026-12-15T12:01:43+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -260,6 +332,15 @@
       "sentiment_source": "keyword"
     },
     {
+      "symbol": "MEDANTA",
+      "title": "Global Health Ltd. Share Price: Price Action and Valuation",
+      "publisher": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbjJ1amtKT1F0X3l6elJMTGhuWXRLYVhkSjRKb3l5TG1MUGprcGNwTmt3UjU2bllqcFFmYVNiVUhNbHB1aHdiendtdzE4X1NqbktIbDVqa2NfMXBTSi1nZnN0c2I5a0llenF1aFJ4TldUdXlPcWQxdFJMdjNVQ2NrNE4wc0VycklLSGc?oc=5",
+      "published_at": "2026-12-15T05:24:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
       "symbol": "ASTRAMICRO",
       "title": "Astra Microwave releases Q1FY27 earnings call transcript",
       "publisher": "scanx.trade",
@@ -269,20 +350,11 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "LT",
-      "title": "Larsen & Toubro shares in focus as Nvidia acquires 14% stake in AI infra subsidiary for Rs 218.6 crore",
-      "publisher": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUHhoYlJPUXJkR2tqLUdZdGJBdnNVRHMta1dXblFGd01nYXFGU2dEb2lTRkRpR09zYUFZTUdjZnBZUVBzOTZVT0VVOG9mU3dHU3NVcDVvQU9QWmZ1WUdIaDN1S0RQQVFzQkR6R2Uyc3VFc1lKazBBTXA5QWhPQkhURUZVZmM4YTFHNXhzaDJXdThUSllxTHNXSUFNYXVUT3VyMklhd3BnM19WYUV1TDdDTkh1WW5NSUR1S01hc2VfWVFDWUtMVnVXZl91RzlldXhvT0ZRNVh4R2JKcDNQc1EwOGpqV3dYUUNNdWRmSXpka2F4NkxjeFd3RHg3X2JiNkd2bWtB0gGIAkFVX3lxTE1Mbkd5bmpQcWV4cHc2WG1qYXRwSGk2bk0tbVdLcGRKTjFhNHFGRXptZlFGVzZBMFRfVFZmX1NRUlZxVGYxMzR3cFdfUGFRNks2Yl85SGI2Tng3R2o3N18tMERpWU53MnZydXRpQUZBanI0Zkp2ZVVINXlFeUtuZEl4cDhPeEdHY2tRci0xci11LXVUWjh2amZYVFBsclJkNzNsS3JZc1ZNNzlHLVZMZ2l0eGVGM1J3RnRyNGxmVm1tYzROSEdGX1FZb252NWstQWp0Tm8wM3RGWHRVLTBhUThtUU83SVg3R1FDMkNhSFNPb2p4bGxwQXFBZXZmd0x0VzFsUzMyU0w2ag?oc=5",
-      "published_at": "2026-12-15T03:59:52+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "EICHERMOT",
-      "title": "Eicher Motors fixes July 31 record date for \u20b982 dividend",
+      "symbol": "MAXHEALTH",
+      "title": "Max Healthcare CMD to attend Kotak investor conference in London",
       "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcHJSWGQ0dmxlUlZTU29XY1FQSUhpOEdvZnBOZnZOVTZxaFFWRFJlSVdvTkFfSm03WElxSkV0YUNLaW1LdF9Od2VVbGVId3V3NnhiNTQ5M2RwZzcwb0VaQmtSV2pqWDkxd0RnR0JEZnJTVWZ1Yk50UTUtWFVHVzBnOWRPMlJZYUZwUENON25RaUwyTjBoLUxmS2NXTGVMVC1SM0czcFUzTjRwTnl4ZVVkWVh3?oc=5",
-      "published_at": "2026-12-14T22:28:48+00:00",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQckpid3hWQnZvUTB4anE4RUtTMEYxVkhYQnQ3OTI3WldiSk1EUmdHdlppeVZ6cXlWcEhZc3FqWGZ0c2lkRnJmbGRIb2RwSFNtaFZRd1F5TXZjUlg1MnpoUWU4VDlSWkJoSHlOR0EzSG03TnAwTS1KZ1hVLVp3X0dIU05QdU9wQVBZY0c2ZU5xbW9BMXhpM0xkMlZzeWZKSEdDcjJRdl8yNzJESmRYQ0k5a3JoUS1hc3VtTlRDX0xB?oc=5",
+      "published_at": "2026-12-15T03:37:53+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -305,20 +377,20 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "NAVINFLUOR",
-      "title": "BSE, Navin Fluorine International shares: Top 2 stocks to buy on 15 Dec; check expected returns, stop loss, target price",
-      "publisher": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNTUNkbUxxVUY4NkJKOXdHenU1c3QyOG1UZmNlNi00X09oTGk3ZlR3aXlrMXNiemcyS0h1QmZ1b3NtQmEyNGlwaG01emd4WGs4SXE2djQ5MGI3R2VHRVJHM1BZWnZLTXlQbGU4eHJrdGoxbm9mekR3U1lQcXBMTURydHlLSThfQnhUSnVUaWd0cFFOMjc4T3VfZWZ2QXA5akVUMzNUckoyTEplcG5JemptdndhUjhiMzJPb1VyMmV3X2pScWt2LXJiVDhzYzl4NTRIQkQza0RiUVJZNmUxRTBnWTdvZkM2c1BxRm1aZThQOGRxWjJZTnhJOGtkTjN5NHFoc09uczQ3V29kY1NPbC1oS2FHY9IBmAJBVV95cUxPRFNvWkhTQVRHM1pSWmtqVGJ1ekowb0FtRG1SRm5zd1I5QWRHTVRjOVFKZVNubHBzZ0k3UjVwYmJjYW1PX19kLWc1Q2hERTJGWUhxRkpjdXNTYlBuVXU0eE83Vl92VGZvQVEwOFdIdHQyUG5aWVNxMzhmOHpVdXRGUTkwalNXTFNlQ1BLbG9Pa293Zkg2SWNsNXh3blZEVm54V0lvOWRXSVB2QldhTEJ4VHJIUzlGYkRDSkE4am00RmRfMHB0SHY5bzNKRlBfZ2xCMi11QWs0Ym5faVVfTXJSM1lBZWNMVjVoMHg4cDJXdzgxZjBPWmpJc3BzV3V1akZOMDlwaWdpd3FoMlVPNzVhSGVtcWQ3a05Y?oc=5",
-      "published_at": "2026-12-14T11:55:21+00:00",
-      "sentiment": "negative",
+      "symbol": "APOLLOHOSP",
+      "title": "Apollo Hospitals acquires 3.25 acres in Coimbatore for \u20b9172.25 crore",
+      "publisher": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnNoYzJWUGh4aUhNRWxoRXNoc01DaU1Xc0RUSGVrMHFoeXVtWUZRT3VXM0dtUWVVRzFHTE1ydm9INkRjNmg2V2poblB1WVVPYWNEZ1VWSThjS1FkLWR4ZHdtbzhuWHZKTTQ4V2NHb3JLYzZQUlFJalI0SXlfWHdwNG9tTnBuakVqLU9WUkhiUnBrM1U5dzRIaXRhYlNQZnNTY3RsSkxwT29jeHFTNjd2TGEtWjNjTnox?oc=5",
+      "published_at": "2026-12-14T13:02:57+00:00",
+      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "RCOM",
-      "title": "Reliance Communications (NSEI:RCOM) - Stock Analysis",
+      "symbol": "ASTRAMICRO",
+      "title": "Astra Microwave Products (NSEI:ASTRAMICRO) Stock Forecast & Analyst Predictions",
       "publisher": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWEt6SDdvMUotNmk3bi1jSEtrMmlJQTFWdFpxU2EzUklVbkVIclRsVDVzSEtfRW1mbUMwYnhCSncxSzRpS2RsN29WdG8yTENpRDRjMmkycTRiWTQ4b1lJR2lYLUVJT1hhUWstR29fN2xxUTlzMkN4TXUta0RycGozYkJReGNDQQ?oc=5",
-      "published_at": "2026-12-13T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHFLSDA2QXdvN0pyUWJnQ3VYRFpkVHEwS244R094ZzB1VjdMSHVOWXRRU3dHdHlWRWM2VkV4NlNHM3d0eHloVGlwSUN3ZWxwSmRoem85bFRXX2p2OGM1YlE0cExhTDFaM2ZxY2xHZHgwb1JqNFlfWTJzRHpvM3o3cmlzV09uaU93d2tfYlBURWZwR3A2?oc=5",
+      "published_at": "2026-12-14T08:00:00+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
@@ -332,24 +404,6 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "EICHERMOT",
-      "title": "Eicher Motors stock hits new highs as capacity expansion boosts outlook",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalZaV0U5Wm5FYXBPdUl0YUZmTGlPb2RhMUt0SklfRnVWQnA3SW1lSC1rVVU0SWdXUjZTbk5BcVBDS2hGc0ppYk93TF9TRlhlQU1sYkx5VXFSdlhDZ2UyVXBWZ0hMd0o1QkhqaDlkVXJLNHhtdmhIUEJ3aU1jcXhlVDMxMjYtX3V2RVoydEFRVjRaaDBvMF9SUWJQLXY3LUpfSUVjVmtZemc0UUszTGNsdTR6LUpxOGo0T3pKeU9jTzZDTjFYUmMxMjVQMm9XQVVVc3RkN9IB2gFBVV95cUxOUE0zN1RDSzRjaXQ3REhMZ2dnc29NYnh5Q015S01uZkJGcnpHeDRuWjlaNXZjQnNCVFY1Sk5aY2xmb1hfMnNmcXYxWG9MYkRVbmU3UDU4ZnJiSmpPU0dsWTh3TWlpMHhFOUZ3RDZRdkplaUtFdWJCUHpwTjFOR0Q5SE5peW52U0s4OHlYR04tQkZMNWItcGkzeGFlSlJITVM1a09qdnpMekxFWGRUN2RGWjRzMWdOdDhHWVUxMWJoNnV6OHp4ZndDM0F6T29yZ0Iwcnc3Mng3dzY0Zw?oc=5",
-      "published_at": "2026-12-13T05:23:55+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "HAL",
-      "title": "President of India confirms HAL shares are free from encumbrance",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWlZTS280ZW03TVBmT3VxZVdmM041VER6R1NPOEw5QW1xT2JWeXotdlpiblJhXzRxdEdQc3NEZjIzSGVOeTNrOXRyMUtVU2lpUWUzUS1nVWl1bW92WUJWTnJkTzNxWlpCUjdraHNrZDE4RUF2dkZTekZ3aDNhdW5LWEJRZ0hJckZCbEViNEJfN0p3UERTQTNYeDliWkM3UVZ1VEl3X0NqQjNSWkpEUzNvTlV1MHRjTVhDOGtwUFpB?oc=5",
-      "published_at": "2026-12-13T03:24:51+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "RTNPOWER",
       "title": "RattanIndia Power Limited (RTNPOWER/INR) Stock Price Prediction for 2027, 2030-2040",
       "publisher": "Traders Union",
@@ -359,38 +413,11 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "NAVINFLUOR",
-      "title": "Navin Fluorine Share Price - Live NSE: NAVINFLUOR Stock Price & Chart",
-      "publisher": "Upstox",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LeExaN3dTUC1OSlNmTnk4WndCcXJoRVVRUU4tMlBwNDJWZEVjZEhEczhESWlHaE1ZVHVrYXhnaXZFc1FCNUl0THRvWjBfZDdYbTJ3dWE2MkRBcnZZOUhISXJrSVA2dHo3bHI4YUtR?oc=5",
-      "published_at": "2026-12-12T03:51:34+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "ASTRAMICRO",
-      "title": "Astra Microwave Products Enters Share Subscription Agreement With Clear Communication Systems",
-      "publisher": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb2tLWFJ2MEY1ck8xSGJRNFVBRGVWQkRUWkNiZktWN1NaZWFtMHFpMDQ1Mmp1MUFiWWQyUlppWkxqRDBaMFptZHQyTzlaZVlXNi1YaFN6X2RKdG1zNnNYM0Z1Nlo0TWRKQlhmOXl0MU10eE9kb1IyNFN1b3pkR0xnODk3eTdqa3FUbnIxUHJOMGFBbmV1ME1mblJMYktLdjNJUUo2dzVUN0Y2MWNnQ0tTNldtRVhxbHVhVGR4NU1LRWNaTEdqeklkY2xZdWZuWk9uNUpRUVl5WlNtOHdSVTZZQzhQNEk2MzJyX0ZLZ2tqTlN2bGpCd1E?oc=5",
-      "published_at": "2026-12-11T09:37:44+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "ASTRAMICRO",
-      "title": "Astra Microwave Products Ltd \u2013 Share Price, Fundamentals & Ratios",
-      "publisher": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fVTRXQ1Vmalc5RWdFUU1lRS1qNkFBcnEwRGtQVzdCSmtLcVlYd29CTHh5eGx2RnQzYzljVUhZLThkX2pwVkNHd2t2WmNqWXJGa294ME5pSlRLVkk3ZUl1b1F6bkVlVjBFWk5Tdks3NDJ3dEZpWkNxeGJR?oc=5",
-      "published_at": "2026-12-11T08:16:11+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "JSWINFRA",
       "title": "JSW Infra shares fall 5% after HSBC, Kotak cite concerns on new asset",
       "publisher": "CNBC TV18",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcDFkV1JYaWtFb0drNmNRZ3lTTUNfSDZGM2RIbVhBc1AwUW1nZTFSMWxxclRDNnpUTTB4QjlUOVNkSlJ1SVZ1MkRfQ3U0bGVfVVAyTVI2SkdRX0M2d1FQVVFaUWZ6UW05cVlEWkNKWk9vVEZTYW14NnZESGVYZWYyQVJnTG5sZEZ6T0ZmMmxyNTA4WGxPdElaWkpCTUpYTFM1WkhnWGVsdklFbVdsanVNX3BWcy1Fcjg3VHZ5Q09HT3YzSTR0NnZvR3Y5MVVfV2JqWDNtU2p5SThDakEtMzZ0dlZGSdIB6AFBVV95cUxOT005Ukl4NGQ4LVVzSVVGSVRibDlmak1Sa1FicDhmQUZycmhmSG1lVmxReWdUVF9BajIxSVBIdWVHRHZwN2VkTmlwNTlSalMyLUs4aEh4X2JCM0hpMlNPdGNpczVsUXd3c0M4d1M5Wi04bmJmckZjYU51THhfVjNWY3RZWFhoTDZXaDBWTVZuQUxNMC0wczdONnR1QWlYSXdTQzkzZmt4WVc2eklSTEpkT0FacFo1b2NRWDl0QVVfMFNRQVpQOFd1SmpwYlFPT3R6Rl8wYVdFS3h2clVEV1JHS2VPR1BFRF9q?oc=5",
-      "published_at": "2026-12-10T07:18:47+00:00",
+      "published_at": "2026-12-10T08:00:00+00:00",
       "sentiment": "negative",
       "sentiment_source": "keyword"
     },
@@ -401,24 +428,6 @@
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVkc4M1VBNFh5QWZiWEpWcWFpbmVLdThQM01uQXAzWnpyLTc0di1sU1JPVUlPNlowOHZ5RG9JU0lyY3NtUnRmYjFPR3JfMEhTbzVxR2JfUnAwYVJNdlc1ckdIQkE0MU9SN0diczdnVUZWLW5xcGwwWTU2YWgzTzVpV0oxcFpjZTE2RUJRU2hSTng3c0RNUzlkS2t5M296NzNQNnEyakhUYnRMc0I3a1h5TWptdG55ZG42ZEtiWFhEU1N0cWVwa0V5bkZ4Y0RoejhDeXl2SzN1Z2NZRmliOGdsM3pNS251RVNwbElSOUdqUDRuT1E?oc=5",
       "published_at": "2026-12-07T08:00:00+00:00",
       "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "PARAS",
-      "title": "Paras Defence shares skyrocket 8%, near record high on deal with Airbus",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZE0yaUx4R29DOHV6YzRlTlktclgwUWFjUV96cHFtZzEyaGstQTlMQ3NmdlF6UktKa0JGcmxYR1Y3VjhhRjl6dXhzWnZXNEV2V3U4UGR2X3ByRHZSOEkzYUlqNFo2SllRRnNSdXRuYS15UC1VdXg2Z0Z5R1g0S2JJNlVYV21oNUo2eU1WV3kzM3NieVhXNzA4VGRpaFVrOXdCOWNYbkxBY0pwUWh6aUFQTkduQnJDT1hjVlBIN2hzN1U1ZVlEaXF2LXNCaTVPZTJqd2fSAdcBQVVfeXFMTXhsLXVQX2xCcHJIQVEzV2VEakJyajBzZFJjXzRzXzd2bWgwLVYzV2NxU3U2MmhtWUxJV0laLUNlS3Bib2xQVExfM2ptTF9DVGNDeklUU1BFdlFPbVFWajhNZEs0bk9VUTVPQ2dEaW1RLVRocUY4Um5DZ0FNa19RNndUR2Y5UkctNWg5YW9tYzVJVVlYazJIOHNtVVRjem12cVhraWx1bFZGQmI0bTFuSGpnYmR5aVVYX0VNNUhYRkp3V1VIS3RlZlg5MS0yTURaamxzSGItdVk?oc=5",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "sentiment": "positive",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "PARAS",
-      "title": "Paras Defence Shares Surge Over 12% as Airbus Selects It as Indian Partner for Unmanned Aerial Systems",
-      "publisher": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSXBxUkxJbWpSVFUyMlhfV0tjMmZyUkgtNkJCZ1kxdHZLNUZ4NlBzQ2JaMUxDNldSbTdrUUJoNHZwNzBvN0FPNkFDNDFWRnpLTEdDY1F6WEFDNGIydFpOcXE4dGdaOW1RdXNyeUJiTE9rb0hmVHNsZDdTOFJGRUhHUGpTVVMzbWlMV2Z5VUlrLXotVGxwM1lTTWhNMlhabkh1cjg1Rlkzb2pwd0lRb1JSeUc5SHhZUTZHMWJVLUgxamNwX0NtVGFJVkNaSHplVjI2dlFycGVrTDMxVkJCa3lRTW91M2tNRXBnWmJlYg?oc=5",
-      "published_at": "2026-12-04T08:00:00+00:00",
-      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -467,12 +476,30 @@
       "sentiment_source": "keyword"
     },
     {
+      "symbol": "SCTL",
+      "title": "Scotland\u2019s Start-ups Share \u00a31.5 Million Funding Boost in Scottish EDGE Round 28",
+      "publisher": "Scottish Enterprise Newsroom",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWm83Y3k1WktMamF5akZXUnZnOUplczFudGZnVWtHLU1UY091M1ZOTzNKZ0RreEFabmdRMV9rUW12UmYtaVhaSy0zVk9rTGl1elQwdzFJM2dheDM5eXptV19vdktxcVBPRm13d2Y4YlBEcWVNZldRZEQwYmloTGtVVTVaSFZGZ0JIMFgzMWZvaDNBM2JmZzRYR2ZOUVpHaG04SFJ2WElsQ1ZjWTZDV3YwbmhUYS1pODFmN2d0Mm9RV3JYLUM5Q0Z5TnhvN0Voc2M?oc=5",
+      "published_at": "2026-11-27T08:00:00+00:00",
+      "sentiment": "neutral",
+      "sentiment_source": "keyword"
+    },
+    {
       "symbol": "RTNPOWER",
       "title": "RattanIndia Power Q2 Profit \u20b938.37 Cr; Expenses Decline",
       "publisher": "HDFC Sky",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcXlsc1hZYU1lZzlkY29oSFY5RjJrcUVMQ0Q0TmVlUVZVREhRUjBtYzFTTTdUYXRYaG5EVUh2SWUxQV80Z2w0UTJMTkVQbVZueTdLX01RR3JfNXo5bV92ZEUtWm5rYVNDbW9UUlhlaWNrVGdVRjYwS21XQ2REYmxrckdB?oc=5",
       "published_at": "2026-10-30T07:00:00+00:00",
       "sentiment": "negative",
+      "sentiment_source": "keyword"
+    },
+    {
+      "symbol": "BALKRISIND",
+      "title": "Balkrishna Industries jumps 4% on inking deal with Italy-based Pirelli",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUUVqaC1BWFhXV1RQQ0M5MlNtV05zeEttYnJuWVU0OG9qcHJnc21lOXA4cnM3X2JRU25iT2RSR1U5eHcyNE01WVd6dXVucTNjMDl1SXJ2WGctNFNkQzViQklFTXlzRjRvaWFKN0xPQUJfMXdack0tTjlfYVFuQVIycDY4a2pneEtUb19aNzlyaFBta1N5dklaYjlrQ1hKdzRkYXNWaGFfejI1NjNXbHF0Z0FoNWZad2luNW44aUxoTnZpUDI3SlVrSzZsdk5qZTQ4Y2fSAdcBQVVfeXFMTnNuYWFWRTZkZzhGZlBqbGNTVEhXYU9WQlhhZUJBT0JOUjQyX1Vya25wZnRMR3JNRGI3MzlkZ2ptY1N3MV9rbV8wVUtnSFMzV29Pdk10LS1xSmNTSFFDa1hsVVM3eFdHLWc2V2VyYlRTZjZlZHV4aWdrUUpCOTJYMDk4cThXUkpKN1oxRUFSWWY5RERQS0F4N2tCM0JOTVphR3RlTm5YNmhMNV91bk1PUDR5UlQ4bmN2ZTlaS3VSWjdvbjRtMDZlakZ3NThqbTZIMVhVRm4tcG8?oc=5",
+      "published_at": "2026-10-22T07:00:00+00:00",
+      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -485,12 +512,12 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "UJJIVANSFB",
-      "title": "Ujjivan Small Finance Bank Q2 FY27 Results: Profit Rises 200% to \u20b9365 Crore as Deposits Cross \u20b950,000 Crore",
-      "publisher": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3RZNGx1bDE1TGQxbGlTVXBrUEdDUHM0bXZ1OHhNWDdKeDZpWWVDdXE3OW5yU09aRkowbHVBM2pGblNmeHdaZElJbkRQYjBrTnplWXZHS3ZOTWpGNW1Yc1pFOHlaeTAtT3lDd3ZhV0d3ZlFlQUladWNRZzh6djVrdUZRNGFzWnJucktxcmFqVC10ZFdLYktqVzk2ZkxMQQ?oc=5",
-      "published_at": "2026-10-16T07:00:00+00:00",
-      "sentiment": "positive",
+      "symbol": "MAXHEALTH",
+      "title": "Max Healthcare slips 20% in 3 weeks, stock hits over 2-year low; here's why",
+      "publisher": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZzhLUF9QQkdjcUR2OW5EQWtZSXpxLV83dGFGUzZDckV5d0owLWFvSkhPcEJkSk9mcEZKaDVBcVIwUFR0MVJQMzNBQ1V4THRPOV83NktLTVhUTGhZLTAtWWtoSUFCMElMbjlYYjlOVHljRmVUdFQ1SEp5QjFFMms2WDlreXdYNm5UcHBBU1F2b3haM1F2VFRGUm5vR3o2bDEtV24wajlkZ3cxeGZibDh0cWxmRWxVUDlZOTBKejk2WktYQkRzMm1WYkh5LVpxSGhtTmFrR1JR0gHbAUFVX3lxTE1odUZPRkFudzFsUXlQMnAxRXo1a3JISlNXU0dESVVIeWhjSW5XQnhkUl9hbm5PLVNJdEtNMmlRMjlmSFFWWm9uOWxJZFNXd05iSXRTZ3VxaDNmb2lNQ2QzUTFTTHM1SnJ3VElPWXpTZTRRNzQyb1lIQ3BpVUhLYzgyVGh4UWZ3ZUViZWFHb0xCNXdiZnBONy1JUXhOQnp1ZXV6NHNSalM1S3NYMjI2bXAzTTkyRk1TemhSS1RkME1sUkU3RXA0cE1lM0xhWnhnTzk0ZHhGanJ6RUJPSQ?oc=5",
+      "published_at": "2026-10-13T07:00:00+00:00",
+      "sentiment": "neutral",
       "sentiment_source": "keyword"
     },
     {
@@ -512,15 +539,6 @@
       "sentiment_source": "keyword"
     },
     {
-      "symbol": "APOLLOHOSP",
-      "title": "Apollo Hospitals Enterprise Ltd (APOLLOHOSP) Share Price Today, Live Chart and News",
-      "publisher": "TechGraph",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5INEpIcnh1V3R5eUtkb3NOU0ExNUV4bFBrZDZCc1BKdi0yajV3R25nSkdLYXgwcVlqY1Bid3JGM3R3SU80OGxNdFdndUF0Q3hEb3VqZXI1OUVhOE4tdlZibVZSWm0?oc=5",
-      "published_at": "2026-09-23T10:41:49+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
       "symbol": "JSWINFRA",
       "title": "JSW Infra hits new high, jumps 7%; stock up 56% in FY27",
       "publisher": "Business Standard",
@@ -536,15 +554,6 @@
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzdobVhwQnFZaWdnWUtOak5fcDNvZVJFMVpXb2ZTX2puczh0ZkZTU3VFVVptdklyTVlvMU1HS0RLX1A1TEozVDc0OUFtM2R4cFpQM3l0ci1ENjVVRmE4Si00QlhIT1pXYzBwMU4yX3BSbElkUUcyM0VpYVlOQ0pzajdCVThhdkNuRjh0YkFDTDJSZ2VB?oc=5",
       "published_at": "2026-08-30T15:20:41+00:00",
       "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "SYMBIOX",
-      "title": "Symbiox Investment & Trading Co standalone net profit rises 14.29% in the June 2026 quarter",
-      "publisher": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQYnVyZ1VHZ1NYZ1hGam5EeXRlaWx5QnJSb3NJUDRaeGtRSFRIQy1yRU9pUkZGcEdHOWtHUnI1OWlZaGo5U0ZaSmM3S0hQY3FwQUtTTldsZ2pnUmlEd1ZuNGY4d1h4eWx4WXcxYXlQbTJfd2N1OFRyYUdPNElScldoQU9ST0J6U2N0aFNhNDdwenpQYW1tQlg3YVgwWGFnc0NxT2RCSGkyUW0waVAwSzNIcWlMU0FZXzBPakl2Z0d1V2xVUVRwRTNQVEhwYXVRclRtWnZ0elRoeHBkMThwcjRMTzFMOXhYZnN1RlhRMVUzQ3Mxb2NCUTFJYkg1Ui1kVVXSAYQCQVVfeXFMUDFDY21DbmV3blpvUGZiYzNDUl9zWWdhVFlXY3dWdHR2MVhSMzZFLWZ5a2xLZXF6cVJxUTR3ZkdOZVVSdGxRVkVIbGtad25VcGhOQXJvZFNPUkctd0YzaDRSTElOYlRuU3pVSlE4Q1I0akhubWpQQTJfbnRmMTFLOG1uazR0YkhJRzE5NWxYbmUyVm5UY25kSmlJNm1YLWZoXzFhY0szeHFIVmgwOUJMQjZhclZQYkFZMTNJNzlDNUdjMm5ld0I2THJCOWJvTkZMM2JRUVE4WlBzNEdMYWw3SndTZVJ0cFk2Y09JV1lVdURWM0dxZ1hiX0NhN25rcnlkMTU0MGI?oc=5",
-      "published_at": "2026-08-12T07:00:00+00:00",
-      "sentiment": "positive",
       "sentiment_source": "keyword"
     },
     {
@@ -571,15 +580,6 @@
       "publisher": "Livemint",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQmxSMTJCZk9IQzRKdC1SUFEzR0tUMGlJaXpFMngyaERBZmZEQ2hYcnQxZGVNX0lYWFpHY0Ffc2dkUXI4V1FjSzJJV1NLNndSYkhRX0hXWkg2VlVOUkhfSVVyOWZnR0FqeTZaeFNYYTJ6czdlYjhuV2hLamZFN2pSN2dNdGNuN3VzdFUyc2F2UDFfTGMyeVlzRXpudXdYMTd1Mm54T2dwdnlMSDVWQTZKYzA4U0VrTXh5SmVhZHpfUlRmZURUUEF5MnUwMjZPSG5feEpYaTVxczNWSzJaOFpZdzJvVEIxeTg4Yk1v0gHwAUFVX3lxTFBocjFoZHowMVlHOUVlS21wU3FXQ0RKb1hOQzE3czZTelI3NEtfNVVhbkdXVmhTWHlMYXlhaFp3ZTVxVmpxSGsxMEJxQnl3WWkyUnBFenFaS2wtUjhNMDZud0dLVWw2LUNsd3QzZTVSbkpGU2d0REZ5aklQeWZzRWJtOTlJYW5wNTFMWi1SR3hhd0dLcC1vZ2RVaDYxTlJZTXMweXBLRmZIeS1ZUWxrNUUzZTBzOGxYMEdEQ2c2NXZ6Z2VQeThlR19WLV83RzNWUjhBMS1MaC1fd3A0b2pFNFdRdEc3RzJaeGdRcGFwdmpFZg?oc=5",
       "published_at": "2026-04-07T07:00:00+00:00",
-      "sentiment": "neutral",
-      "sentiment_source": "keyword"
-    },
-    {
-      "symbol": "JSWINFRA",
-      "title": "JSWINFRA Share Price Today - JSW Infrastructure on NSE/BSE",
-      "publisher": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ROHRVWUZDaWNsWm5ORWJ5eUVKbktoWXpxcWV3OE04ZHJIeU16c19LZmRPNVNKdHVYcjFFamIxLUJqalYxRXVNSmxKajRqc3BiRFE?oc=5",
-      "published_at": "2026-03-23T06:07:12+00:00",
       "sentiment": "neutral",
       "sentiment_source": "keyword"
     }

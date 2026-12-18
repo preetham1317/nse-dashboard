@@ -3,35 +3,30 @@
   "name": "Tata Steel",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-17",
-    "close": 162.11,
-    "prev_close": 162.26,
-    "change_pct": -0.09244422531737784,
-    "ema20": 165.23872724100886,
-    "ema50": 171.3492489715787,
-    "ema200": 182.39398623895147,
-    "rsi14": 40.68050297073039,
-    "macd": -3.7618895008445463,
-    "macd_signal": -3.9900689724160596,
-    "atr14": 3.83672620844051,
-    "adx14": 30.356771107619156,
-    "adx_pos": 17.720984509217878,
-    "adx_neg": 29.23287540862396,
-    "bb_high": 174.8506335445328,
-    "bb_low": 153.39136645546722,
-    "bb_mid": 164.121,
-    "vwap20": 164.0480320441048,
+    "date": "2026-12-18",
+    "close": 163.04,
+    "prev_close": 162.11,
+    "change_pct": 0.5736845351921401,
+    "ema20": 165.02932464662706,
+    "ema50": 171.02339466449482,
+    "ema200": 182.1881490996585,
+    "rsi14": 42.70915771726164,
+    "macd": -3.480655319626095,
+    "macd_signal": -3.8881862418353164,
+    "atr14": 3.6941029078953727,
+    "adx14": 29.939677004711537,
+    "adx_pos": 17.09050838701448,
+    "adx_neg": 28.192829922365082,
+    "bb_high": 170.7073134754093,
+    "bb_low": 155.7496865245907,
+    "bb_mid": 163.2285,
+    "vwap20": 163.7512299055544,
     "high_52w": 224.4,
     "low_52w": 156.7,
-    "volume": 14783819.0,
-    "avg_volume20": 41866753.4
+    "volume": 27354668.0,
+    "avg_volume20": 42566088.9
   },
   "price_history": [
-    {
-      "date": "2026-06-29",
-      "close": 189.57,
-      "ema50": 202.71
-    },
     {
       "date": "2026-06-30",
       "close": 188.06,
@@ -626,6 +621,11 @@
       "date": "2026-12-17",
       "close": 162.11,
       "ema50": 171.35
+    },
+    {
+      "date": "2026-12-18",
+      "close": 163.04,
+      "ema50": 171.02
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 162.11 vs EMA20 165.24",
-      "ema20_above_ema50": "EMA20 165.24 vs EMA50 171.35",
-      "ema50_above_ema200": "EMA50 171.35 vs EMA200 182.39",
-      "rsi_above_50": "RSI(14) 40.68 vs 50",
-      "macd_bullish": "MACD -3.76 vs signal -3.99",
-      "adx_trending_up": "ADX(14) 30.36 vs 20, +DI 17.72 vs -DI 29.23",
-      "price_above_vwap20": "Close 162.11 vs 20d VWAP 164.05",
-      "price_above_bb_mid": "Close 162.11 vs BB mid 164.12"
+      "price_above_ema20": "Close 163.04 vs EMA20 165.03",
+      "ema20_above_ema50": "EMA20 165.03 vs EMA50 171.02",
+      "ema50_above_ema200": "EMA50 171.02 vs EMA200 182.19",
+      "rsi_above_50": "RSI(14) 42.71 vs 50",
+      "macd_bullish": "MACD -3.48 vs signal -3.89",
+      "adx_trending_up": "ADX(14) 29.94 vs 20, +DI 17.09 vs -DI 28.19",
+      "price_above_vwap20": "Close 163.04 vs 20d VWAP 163.75",
+      "price_above_bb_mid": "Close 163.04 vs BB mid 163.23"
     },
     "flags_on": [
       "macd_bullish"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-17T17:28:37.208777+00:00"
+  "updated_at": "2026-12-18T17:11:47.058140+00:00"
 }
