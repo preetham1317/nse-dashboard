@@ -3,35 +3,30 @@
   "name": "NTPC Ltd",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-18",
-    "close": 322.55,
-    "prev_close": 318.0,
-    "change_pct": 1.4308176100628966,
-    "ema20": 320.57170691976194,
-    "ema50": 321.4619669300241,
-    "ema200": 336.9317951879665,
-    "rsi14": 52.23615697582677,
-    "macd": -0.2711737338952389,
-    "macd_signal": 0.16274894545439428,
-    "atr14": 6.504139703278772,
-    "adx14": 11.430777217387359,
-    "adx_pos": 19.47447850976802,
-    "adx_neg": 15.85821392678536,
-    "bb_high": 331.35064990295507,
-    "bb_low": 311.5393500970449,
-    "bb_mid": 321.445,
-    "vwap20": 322.54560284853943,
+    "date": "2026-12-21",
+    "close": 319.05,
+    "prev_close": 322.55,
+    "change_pct": -1.0851030847930554,
+    "ema20": 320.42678245121317,
+    "ema50": 321.36738287683886,
+    "ema200": 336.77662952077065,
+    "rsi14": 48.430157878687126,
+    "macd": -0.3499531133214191,
+    "macd_signal": 0.06020853364290196,
+    "atr14": 6.40027258149707,
+    "adx14": 11.280013763887572,
+    "adx_pos": 18.376912348077912,
+    "adx_neg": 15.2434635424286,
+    "bb_high": 331.28284512453837,
+    "bb_low": 311.3621548754617,
+    "bb_mid": 321.32250000000005,
+    "vwap20": 322.5055803137443,
     "high_52w": 414.4,
     "low_52w": 292.05,
-    "volume": 9380425.0,
-    "avg_volume20": 10280325.7
+    "volume": 5518793.0,
+    "avg_volume20": 10080727.55
   },
   "price_history": [
-    {
-      "date": "2026-06-30",
-      "close": 356.65,
-      "ema50": 371.34
-    },
     {
       "date": "2026-07-01",
       "close": 357.9,
@@ -626,41 +621,41 @@
       "date": "2026-12-18",
       "close": 322.55,
       "ema50": 321.46
+    },
+    {
+      "date": "2026-12-21",
+      "close": 319.05,
+      "ema50": 321.37
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 322.55 vs EMA20 320.57",
-      "ema20_above_ema50": "EMA20 320.57 vs EMA50 321.46",
-      "ema50_above_ema200": "EMA50 321.46 vs EMA200 336.93",
-      "rsi_above_50": "RSI(14) 52.24 vs 50",
-      "macd_bullish": "MACD -0.27 vs signal 0.16",
-      "adx_trending_up": "ADX(14) 11.43 vs 20, +DI 19.47 vs -DI 15.86",
-      "price_above_vwap20": "Close 322.55 vs 20d VWAP 322.55",
-      "price_above_bb_mid": "Close 322.55 vs BB mid 321.44"
+      "price_above_ema20": "Close 319.05 vs EMA20 320.43",
+      "ema20_above_ema50": "EMA20 320.43 vs EMA50 321.37",
+      "ema50_above_ema200": "EMA50 321.37 vs EMA200 336.78",
+      "rsi_above_50": "RSI(14) 48.43 vs 50",
+      "macd_bullish": "MACD -0.35 vs signal 0.06",
+      "adx_trending_up": "ADX(14) 11.28 vs 20, +DI 18.38 vs -DI 15.24",
+      "price_above_vwap20": "Close 319.05 vs 20d VWAP 322.51",
+      "price_above_bb_mid": "Close 319.05 vs BB mid 321.32"
     },
-    "flags_on": [
-      "price_above_ema20",
-      "rsi_above_50",
-      "price_above_vwap20",
-      "price_above_bb_mid"
-    ],
-    "flag_count": 4,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-18T16:57:44.472818+00:00"
+  "updated_at": "2026-12-21T20:33:40.941142+00:00"
 }

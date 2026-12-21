@@ -3,35 +3,30 @@
   "name": "HFCL Ltd",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-18",
-    "close": 180.08,
-    "prev_close": 176.66,
-    "change_pct": 1.9359221102683213,
-    "ema20": 183.99506810915523,
-    "ema50": 198.93209290752722,
-    "ema200": 181.33669137086667,
-    "rsi14": 43.73945084219067,
-    "macd": -6.895083965813058,
-    "macd_signal": -9.190110936174106,
-    "atr14": 9.561474394950304,
-    "adx14": 19.105547942202897,
-    "adx_pos": 18.007164404055683,
-    "adx_neg": 23.417823590961827,
-    "bb_high": 189.08170446432757,
-    "bb_low": 167.27329553567245,
-    "bb_mid": 178.1775,
-    "vwap20": 177.7541695860575,
+    "date": "2026-12-21",
+    "close": 175.77,
+    "prev_close": 180.08,
+    "change_pct": -2.3933807196801435,
+    "ema20": 183.2117282892356,
+    "ema50": 198.02376424053023,
+    "ema200": 181.1718955530613,
+    "rsi14": 40.98497101035617,
+    "macd": -6.771049832892885,
+    "macd_signal": -8.70629871534139,
+    "atr14": 9.371369080956693,
+    "adx14": 18.90600433688764,
+    "adx_pos": 17.060135264882458,
+    "adx_neg": 23.710638080473025,
+    "bb_high": 187.52937573314694,
+    "bb_low": 167.60262426685307,
+    "bb_mid": 177.566,
+    "vwap20": 177.30878756644094,
     "high_52w": 282.25,
     "low_52w": 59.82,
-    "volume": 12645747.0,
-    "avg_volume20": 11850075.0
+    "volume": 6435686.0,
+    "avg_volume20": 11728411.75
   },
   "price_history": [
-    {
-      "date": "2026-06-30",
-      "close": 212.85,
-      "ema50": 162.09
-    },
     {
       "date": "2026-07-01",
       "close": 212.09,
@@ -85,7 +80,7 @@
     {
       "date": "2026-07-15",
       "close": 223.08,
-      "ema50": 181.47
+      "ema50": 181.46
     },
     {
       "date": "2026-07-16",
@@ -100,7 +95,7 @@
     {
       "date": "2026-07-20",
       "close": 208.03,
-      "ema50": 185.26
+      "ema50": 185.25
     },
     {
       "date": "2026-07-21",
@@ -140,7 +135,7 @@
     {
       "date": "2026-07-30",
       "close": 184.69,
-      "ema50": 188.98
+      "ema50": 188.97
     },
     {
       "date": "2026-07-31",
@@ -195,7 +190,7 @@
     {
       "date": "2026-08-14",
       "close": 223.11,
-      "ema50": 197.27
+      "ema50": 197.26
     },
     {
       "date": "2026-08-17",
@@ -255,7 +250,7 @@
     {
       "date": "2026-09-01",
       "close": 236.64,
-      "ema50": 212.18
+      "ema50": 212.17
     },
     {
       "date": "2026-09-02",
@@ -626,6 +621,11 @@
       "date": "2026-12-18",
       "close": 180.08,
       "ema50": 198.93
+    },
+    {
+      "date": "2026-12-21",
+      "close": 175.77,
+      "ema50": 198.02
     }
   ],
   "flags": {
@@ -636,31 +636,29 @@
       "rsi_above_50": false,
       "macd_bullish": true,
       "adx_trending_up": false,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 180.08 vs EMA20 184.00",
-      "ema20_above_ema50": "EMA20 184.00 vs EMA50 198.93",
-      "ema50_above_ema200": "EMA50 198.93 vs EMA200 181.34",
-      "rsi_above_50": "RSI(14) 43.74 vs 50",
-      "macd_bullish": "MACD -6.90 vs signal -9.19",
-      "adx_trending_up": "ADX(14) 19.11 vs 20, +DI 18.01 vs -DI 23.42",
-      "price_above_vwap20": "Close 180.08 vs 20d VWAP 177.75",
-      "price_above_bb_mid": "Close 180.08 vs BB mid 178.18"
+      "price_above_ema20": "Close 175.77 vs EMA20 183.21",
+      "ema20_above_ema50": "EMA20 183.21 vs EMA50 198.02",
+      "ema50_above_ema200": "EMA50 198.02 vs EMA200 181.17",
+      "rsi_above_50": "RSI(14) 40.98 vs 50",
+      "macd_bullish": "MACD -6.77 vs signal -8.71",
+      "adx_trending_up": "ADX(14) 18.91 vs 20, +DI 17.06 vs -DI 23.71",
+      "price_above_vwap20": "Close 175.77 vs 20d VWAP 177.31",
+      "price_above_bb_mid": "Close 175.77 vs BB mid 177.57"
     },
     "flags_on": [
       "ema50_above_ema200",
-      "macd_bullish",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "macd_bullish"
     ],
-    "flag_count": 4,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-18T16:37:01.528504+00:00"
+  "updated_at": "2026-12-21T20:12:13.594059+00:00"
 }
