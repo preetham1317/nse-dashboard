@@ -3,35 +3,30 @@
   "name": "Cochin Shipyard",
   "sector": "Defence",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1089.5,
-    "prev_close": 1094.5,
-    "change_pct": -0.45682960255824573,
-    "ema20": 1123.9477357164444,
-    "ema50": 1177.1010379072952,
-    "ema200": 1363.3438717744598,
-    "rsi14": 35.33984165111785,
-    "macd": -21.16748848479415,
-    "macd_signal": -20.175250813466178,
-    "atr14": 30.013433624292766,
-    "adx14": 14.995741116218017,
-    "adx_pos": 22.78234925134393,
-    "adx_neg": 23.406194548575815,
-    "bb_high": 1162.6166480955287,
-    "bb_low": 1075.8633519044718,
-    "bb_mid": 1119.2400000000002,
-    "vwap20": 1122.2144184571605,
+    "date": "2026-12-22",
+    "close": 1083.9,
+    "prev_close": 1089.5,
+    "change_pct": -0.5139972464433142,
+    "ema20": 1120.1336656482117,
+    "ema50": 1173.4460952442641,
+    "ema200": 1360.5633357369031,
+    "rsi14": 34.109047191829674,
+    "macd": -21.855311495286514,
+    "macd_signal": -20.511262949830247,
+    "atr14": 30.119616936843283,
+    "adx14": 14.959859299531852,
+    "adx_pos": 21.080458887751337,
+    "adx_neg": 28.22674739424223,
+    "bb_high": 1163.206312381759,
+    "bb_low": 1074.6636876182408,
+    "bb_mid": 1118.935,
+    "vwap20": 1121.5249521510257,
     "high_52w": 1842.8,
-    "low_52w": 1071.1,
-    "volume": 1428120.0,
-    "avg_volume20": 987264.9
+    "low_52w": 1058.5,
+    "volume": 981129.0,
+    "avg_volume20": 946720.05
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1504.4,
-      "ema50": 1495.71
-    },
     {
       "date": "2026-07-02",
       "close": 1519.3,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1089.5,
       "ema50": 1177.1
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1083.9,
+      "ema50": 1173.45
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,089.50 vs EMA20 1,123.95",
-      "ema20_above_ema50": "EMA20 1,123.95 vs EMA50 1,177.10",
-      "ema50_above_ema200": "EMA50 1,177.10 vs EMA200 1,363.34",
-      "rsi_above_50": "RSI(14) 35.34 vs 50",
-      "macd_bullish": "MACD -21.17 vs signal -20.18",
-      "adx_trending_up": "ADX(14) 15.00 vs 20, +DI 22.78 vs -DI 23.41",
-      "price_above_vwap20": "Close 1,089.50 vs 20d VWAP 1,122.21",
-      "price_above_bb_mid": "Close 1,089.50 vs BB mid 1,119.24"
+      "price_above_ema20": "Close 1,083.90 vs EMA20 1,120.13",
+      "ema20_above_ema50": "EMA20 1,120.13 vs EMA50 1,173.45",
+      "ema50_above_ema200": "EMA50 1,173.45 vs EMA200 1,360.56",
+      "rsi_above_50": "RSI(14) 34.11 vs 50",
+      "macd_bullish": "MACD -21.86 vs signal -20.51",
+      "adx_trending_up": "ADX(14) 14.96 vs 20, +DI 21.08 vs -DI 28.23",
+      "price_above_vwap20": "Close 1,083.90 vs 20d VWAP 1,121.52",
+      "price_above_bb_mid": "Close 1,083.90 vs BB mid 1,118.93"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:02:07.282142+00:00"
+  "updated_at": "2026-12-22T17:45:29.749199+00:00"
 }

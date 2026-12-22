@@ -3,35 +3,30 @@
   "name": "Lupin Ltd",
   "sector": "Pharma",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 2168.7,
-    "prev_close": 2285.0,
-    "change_pct": -5.089715536105041,
-    "ema20": 2116.377313842242,
-    "ema50": 2080.5938929130607,
-    "ema200": 2141.1883853983127,
-    "rsi14": 57.35254180993134,
-    "macd": 45.06149048586849,
-    "macd_signal": 34.45642436907586,
-    "atr14": 55.57540670881053,
-    "adx14": 31.649692775905482,
-    "adx_pos": 30.433898517375447,
-    "adx_neg": 10.708066113790608,
-    "bb_high": 2246.4438119920937,
-    "bb_low": 1966.796188007906,
-    "bb_mid": 2106.62,
-    "vwap20": 2116.563228509438,
+    "date": "2026-12-22",
+    "close": 2145.0,
+    "prev_close": 2168.7,
+    "change_pct": -1.092820583759848,
+    "ema20": 2119.1032839525046,
+    "ema50": 2083.1196226027446,
+    "ema200": 2141.2263119117624,
+    "rsi14": 54.62462581508217,
+    "macd": 41.64090762263595,
+    "macd_signal": 35.893321019787884,
+    "atr14": 57.54144908675263,
+    "adx14": 31.975737667334787,
+    "adx_pos": 27.294475908700015,
+    "adx_neg": 12.781304166465354,
+    "bb_high": 2242.0746116661385,
+    "bb_low": 1988.1053883338607,
+    "bb_mid": 2115.0899999999997,
+    "vwap20": 2125.7051460796365,
     "high_52w": 2529.5,
     "low_52w": 1892.9,
-    "volume": 1202662.0,
-    "avg_volume20": 979824.3
+    "volume": 1644852.0,
+    "avg_volume20": 1019665.85
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 2397.5,
-      "ema50": 2307.52
-    },
     {
       "date": "2026-07-02",
       "close": 2399.6,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 2168.7,
       "ema50": 2080.59
+    },
+    {
+      "date": "2026-12-22",
+      "close": 2145.0,
+      "ema50": 2083.12
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,168.70 vs EMA20 2,116.38",
-      "ema20_above_ema50": "EMA20 2,116.38 vs EMA50 2,080.59",
-      "ema50_above_ema200": "EMA50 2,080.59 vs EMA200 2,141.19",
-      "rsi_above_50": "RSI(14) 57.35 vs 50",
-      "macd_bullish": "MACD 45.06 vs signal 34.46",
-      "adx_trending_up": "ADX(14) 31.65 vs 20, +DI 30.43 vs -DI 10.71",
-      "price_above_vwap20": "Close 2,168.70 vs 20d VWAP 2,116.56",
-      "price_above_bb_mid": "Close 2,168.70 vs BB mid 2,106.62"
+      "price_above_ema20": "Close 2,145.00 vs EMA20 2,119.10",
+      "ema20_above_ema50": "EMA20 2,119.10 vs EMA50 2,083.12",
+      "ema50_above_ema200": "EMA50 2,083.12 vs EMA200 2,141.23",
+      "rsi_above_50": "RSI(14) 54.62 vs 50",
+      "macd_bullish": "MACD 41.64 vs signal 35.89",
+      "adx_trending_up": "ADX(14) 31.98 vs 20, +DI 27.29 vs -DI 12.78",
+      "price_above_vwap20": "Close 2,145.00 vs 20d VWAP 2,125.71",
+      "price_above_bb_mid": "Close 2,145.00 vs BB mid 2,115.09"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:26:35.268230+00:00"
+  "updated_at": "2026-12-22T18:10:10.065330+00:00"
 }

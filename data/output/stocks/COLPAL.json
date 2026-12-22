@@ -3,35 +3,30 @@
   "name": "Colgate-Palmolive (India)",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1685.0,
-    "prev_close": 1715.0,
-    "change_pct": -1.749271137026239,
-    "ema20": 1723.6582668091057,
-    "ema50": 1743.6936622707858,
-    "ema200": 1897.7112475257957,
-    "rsi14": 42.983029429702675,
-    "macd": -9.217705567755274,
-    "macd_signal": -2.7905331274211465,
-    "atr14": 39.67280734160856,
-    "adx14": 11.315419355336644,
-    "adx_pos": 15.135315827673162,
-    "adx_neg": 18.995623135089936,
-    "bb_high": 1823.9134584925032,
-    "bb_low": 1663.4065415074974,
-    "bb_mid": 1743.6600000000003,
-    "vwap20": 1759.3526177557628,
+    "date": "2026-12-22",
+    "close": 1624.0,
+    "prev_close": 1685.0,
+    "change_pct": -3.620178041543027,
+    "ema20": 1714.1670033034768,
+    "ema50": 1738.9997931621276,
+    "ema200": 1894.987752525539,
+    "rsi14": 35.65624080539537,
+    "macd": -15.954727122140639,
+    "macd_signal": -5.423371926365045,
+    "atr14": 43.40332110292224,
+    "adx14": 13.299606274949557,
+    "adx_pos": 12.846262019257699,
+    "adx_neg": 29.337659633314107,
+    "bb_high": 1832.4965354661488,
+    "bb_low": 1641.6734645338518,
+    "bb_mid": 1737.0850000000003,
+    "vwap20": 1750.4009905976254,
     "high_52w": 2301.6,
     "low_52w": 1563.9,
-    "volume": 285988.0,
-    "avg_volume20": 345212.05
+    "volume": 469602.0,
+    "avg_volume20": 343558.6
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 2071.9,
-      "ema50": 2050.38
-    },
     {
       "date": "2026-07-02",
       "close": 2061.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1685.0,
       "ema50": 1743.69
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1624.0,
+      "ema50": 1739.0
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,685.00 vs EMA20 1,723.66",
-      "ema20_above_ema50": "EMA20 1,723.66 vs EMA50 1,743.69",
-      "ema50_above_ema200": "EMA50 1,743.69 vs EMA200 1,897.71",
-      "rsi_above_50": "RSI(14) 42.98 vs 50",
-      "macd_bullish": "MACD -9.22 vs signal -2.79",
-      "adx_trending_up": "ADX(14) 11.32 vs 20, +DI 15.14 vs -DI 19.00",
-      "price_above_vwap20": "Close 1,685.00 vs 20d VWAP 1,759.35",
-      "price_above_bb_mid": "Close 1,685.00 vs BB mid 1,743.66"
+      "price_above_ema20": "Close 1,624.00 vs EMA20 1,714.17",
+      "ema20_above_ema50": "EMA20 1,714.17 vs EMA50 1,739.00",
+      "ema50_above_ema200": "EMA50 1,739.00 vs EMA200 1,894.99",
+      "rsi_above_50": "RSI(14) 35.66 vs 50",
+      "macd_bullish": "MACD -15.95 vs signal -5.42",
+      "adx_trending_up": "ADX(14) 13.30 vs 20, +DI 12.85 vs -DI 29.34",
+      "price_above_vwap20": "Close 1,624.00 vs 20d VWAP 1,750.40",
+      "price_above_bb_mid": "Close 1,624.00 vs BB mid 1,737.09"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:02:52.092398+00:00"
+  "updated_at": "2026-12-22T17:46:15.923447+00:00"
 }

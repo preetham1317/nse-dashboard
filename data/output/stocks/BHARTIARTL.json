@@ -3,35 +3,30 @@
   "name": "Bharti Airtel",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 2016.9,
-    "prev_close": 2002.4,
-    "change_pct": 0.7241310427487015,
-    "ema20": 2039.6217251292833,
-    "ema50": 2014.6649827269662,
-    "ema200": 1945.4285051143654,
-    "rsi14": 45.8786191502613,
-    "macd": -8.273613458046384,
-    "macd_signal": 0.45583724630196576,
-    "atr14": 42.243499194533904,
-    "adx14": 19.687670478937722,
-    "adx_pos": 17.503329406481658,
-    "adx_neg": 20.111806986769647,
-    "bb_high": 2137.545739899041,
-    "bb_low": 1969.6842601009594,
-    "bb_mid": 2053.6150000000002,
-    "vwap20": 2054.38026015143,
+    "date": "2026-12-22",
+    "close": 1990.0,
+    "prev_close": 2016.9,
+    "change_pct": -1.3337299816550197,
+    "ema20": 2034.895846545542,
+    "ema50": 2013.6977285023793,
+    "ema200": 1945.8720025759142,
+    "rsi14": 41.6093128566453,
+    "macd": -10.912638779591134,
+    "macd_signal": -1.8178579588766544,
+    "atr14": 43.22610639492434,
+    "adx14": 19.471264165779406,
+    "adx_pos": 15.883629566153598,
+    "adx_neg": 22.23310906190776,
+    "bb_high": 2127.56253922068,
+    "bb_low": 1965.8174607793205,
+    "bb_mid": 2046.69,
+    "vwap20": 2046.943310900514,
     "high_52w": 2172.9,
     "low_52w": 1726.3,
-    "volume": 5136735.0,
-    "avg_volume20": 6249770.25
+    "volume": 7227082.0,
+    "avg_volume20": 6326110.75
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1871.0,
-      "ema50": 1854.92
-    },
     {
       "date": "2026-07-02",
       "close": 1875.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 2016.9,
       "ema50": 2014.66
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1990.0,
+      "ema50": 2013.7
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,016.90 vs EMA20 2,039.62",
-      "ema20_above_ema50": "EMA20 2,039.62 vs EMA50 2,014.66",
-      "ema50_above_ema200": "EMA50 2,014.66 vs EMA200 1,945.43",
-      "rsi_above_50": "RSI(14) 45.88 vs 50",
-      "macd_bullish": "MACD -8.27 vs signal 0.46",
-      "adx_trending_up": "ADX(14) 19.69 vs 20, +DI 17.50 vs -DI 20.11",
-      "price_above_vwap20": "Close 2,016.90 vs 20d VWAP 2,054.38",
-      "price_above_bb_mid": "Close 2,016.90 vs BB mid 2,053.62"
+      "price_above_ema20": "Close 1,990.00 vs EMA20 2,034.90",
+      "ema20_above_ema50": "EMA20 2,034.90 vs EMA50 2,013.70",
+      "ema50_above_ema200": "EMA50 2,013.70 vs EMA200 1,945.87",
+      "rsi_above_50": "RSI(14) 41.61 vs 50",
+      "macd_bullish": "MACD -10.91 vs signal -1.82",
+      "adx_trending_up": "ADX(14) 19.47 vs 20, +DI 15.88 vs -DI 22.23",
+      "price_above_vwap20": "Close 1,990.00 vs 20d VWAP 2,046.94",
+      "price_above_bb_mid": "Close 1,990.00 vs BB mid 2,046.69"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:57:22.396097+00:00"
+  "updated_at": "2026-12-22T17:41:15.614436+00:00"
 }

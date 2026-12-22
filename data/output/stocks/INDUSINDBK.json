@@ -3,35 +3,30 @@
   "name": "IndusInd Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 995.65,
-    "prev_close": 1015.45,
-    "change_pct": -1.9498744399034977,
-    "ema20": 963.885784913783,
-    "ema50": 941.8238706778646,
-    "ema200": 919.7832043349314,
-    "rsi14": 59.51612858961711,
-    "macd": 20.243829615015443,
-    "macd_signal": 17.136154988665794,
-    "atr14": 28.9778376509176,
-    "adx14": 33.11438879391955,
-    "adx_pos": 27.263758352852722,
-    "adx_neg": 11.880657228244552,
-    "bb_high": 1011.8356070945586,
-    "bb_low": 915.4743929054414,
-    "bb_mid": 963.655,
-    "vwap20": 963.7951946258154,
+    "date": "2026-12-22",
+    "close": 990.85,
+    "prev_close": 995.65,
+    "change_pct": -0.4820971224827956,
+    "ema20": 966.4538053981846,
+    "ema50": 943.746463984615,
+    "ema200": 920.4903366301063,
+    "rsi14": 58.199169671203315,
+    "macd": 19.88111019719372,
+    "macd_signal": 17.68514603037138,
+    "atr14": 29.81513496156634,
+    "adx14": 32.4045589985846,
+    "adx_pos": 24.605389022746436,
+    "adx_neg": 15.345956821610482,
+    "bb_high": 1014.6604264909884,
+    "bb_low": 915.4345735090114,
+    "bb_mid": 965.0474999999999,
+    "vwap20": 963.8035392044097,
     "high_52w": 1077.85,
     "low_52w": 750.5,
-    "volume": 3553269.0,
-    "avg_volume20": 3032750.3
+    "volume": 2367978.0,
+    "avg_volume20": 2953146.75
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 941.6,
-      "ema50": 906.32
-    },
     {
       "date": "2026-07-02",
       "close": 943.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 995.65,
       "ema50": 941.82
+    },
+    {
+      "date": "2026-12-22",
+      "close": 990.85,
+      "ema50": 943.75
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 995.65 vs EMA20 963.89",
-      "ema20_above_ema50": "EMA20 963.89 vs EMA50 941.82",
-      "ema50_above_ema200": "EMA50 941.82 vs EMA200 919.78",
-      "rsi_above_50": "RSI(14) 59.52 vs 50",
-      "macd_bullish": "MACD 20.24 vs signal 17.14",
-      "adx_trending_up": "ADX(14) 33.11 vs 20, +DI 27.26 vs -DI 11.88",
-      "price_above_vwap20": "Close 995.65 vs 20d VWAP 963.80",
-      "price_above_bb_mid": "Close 995.65 vs BB mid 963.65"
+      "price_above_ema20": "Close 990.85 vs EMA20 966.45",
+      "ema20_above_ema50": "EMA20 966.45 vs EMA50 943.75",
+      "ema50_above_ema200": "EMA50 943.75 vs EMA200 920.49",
+      "rsi_above_50": "RSI(14) 58.20 vs 50",
+      "macd_bullish": "MACD 19.88 vs signal 17.69",
+      "adx_trending_up": "ADX(14) 32.40 vs 20, +DI 24.61 vs -DI 15.35",
+      "price_above_vwap20": "Close 990.85 vs 20d VWAP 963.80",
+      "price_above_bb_mid": "Close 990.85 vs BB mid 965.05"
     },
     "flags_on": [
       "price_above_ema20",
@@ -666,5 +666,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:15:59.313638+00:00"
+  "updated_at": "2026-12-22T17:59:44.561927+00:00"
 }

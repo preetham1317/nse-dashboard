@@ -3,35 +3,30 @@
   "name": "Hindustan Unilever",
   "sector": "FMCG",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 2175.3,
-    "prev_close": 2177.6,
-    "change_pct": -0.10562086700953927,
-    "ema20": 2154.139909200462,
-    "ema50": 2077.891052920808,
-    "ema200": 2110.720087142941,
-    "rsi14": 58.910478458588045,
-    "macd": 42.994967318696126,
-    "macd_signal": 54.828174086615334,
-    "atr14": 44.50902730335513,
-    "adx14": 30.055701772817695,
-    "adx_pos": 22.872798178776872,
-    "adx_neg": 17.761410395620196,
-    "bb_high": 2270.678627281672,
-    "bb_low": 2074.281372718329,
-    "bb_mid": 2172.4800000000005,
-    "vwap20": 2170.1660599844895,
+    "date": "2026-12-22",
+    "close": 2152.5,
+    "prev_close": 2175.3,
+    "change_pct": -1.0481312922355621,
+    "ema20": 2153.9837273718467,
+    "ema50": 2080.816893982737,
+    "ema200": 2111.135807668882,
+    "rsi14": 53.97870671459197,
+    "macd": 37.85177243877115,
+    "macd_signal": 51.4328937570465,
+    "atr14": 44.26552535311551,
+    "adx14": 28.206124791608833,
+    "adx_pos": 21.355861469370343,
+    "adx_neg": 19.6493775849117,
+    "bb_high": 2248.718455495323,
+    "bb_low": 2109.5815445046774,
+    "bb_mid": 2179.15,
+    "vwap20": 2173.546278371328,
     "high_52w": 2479.6,
     "low_52w": 1758.2,
-    "volume": 960832.0,
-    "avg_volume20": 2208383.1
+    "volume": 569151.0,
+    "avg_volume20": 2177683.45
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 2182.0,
-      "ema50": 2189.43
-    },
     {
       "date": "2026-07-02",
       "close": 2210.6,
@@ -626,43 +621,45 @@
       "date": "2026-12-21",
       "close": 2175.3,
       "ema50": 2077.89
+    },
+    {
+      "date": "2026-12-22",
+      "close": 2152.5,
+      "ema50": 2080.82
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": false,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,175.30 vs EMA20 2,154.14",
-      "ema20_above_ema50": "EMA20 2,154.14 vs EMA50 2,077.89",
-      "ema50_above_ema200": "EMA50 2,077.89 vs EMA200 2,110.72",
-      "rsi_above_50": "RSI(14) 58.91 vs 50",
-      "macd_bullish": "MACD 42.99 vs signal 54.83",
-      "adx_trending_up": "ADX(14) 30.06 vs 20, +DI 22.87 vs -DI 17.76",
-      "price_above_vwap20": "Close 2,175.30 vs 20d VWAP 2,170.17",
-      "price_above_bb_mid": "Close 2,175.30 vs BB mid 2,172.48"
+      "price_above_ema20": "Close 2,152.50 vs EMA20 2,153.98",
+      "ema20_above_ema50": "EMA20 2,153.98 vs EMA50 2,080.82",
+      "ema50_above_ema200": "EMA50 2,080.82 vs EMA200 2,111.14",
+      "rsi_above_50": "RSI(14) 53.98 vs 50",
+      "macd_bullish": "MACD 37.85 vs signal 51.43",
+      "adx_trending_up": "ADX(14) 28.21 vs 20, +DI 21.36 vs -DI 19.65",
+      "price_above_vwap20": "Close 2,152.50 vs 20d VWAP 2,173.55",
+      "price_above_bb_mid": "Close 2,152.50 vs BB mid 2,179.15"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "rsi_above_50",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 6,
+    "flag_count": 3,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:13:44.713967+00:00"
+  "updated_at": "2026-12-22T17:57:25.720317+00:00"
 }

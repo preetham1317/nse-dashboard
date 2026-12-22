@@ -3,35 +3,30 @@
   "name": "InterGlobe Aviation",
   "sector": "Aviation",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 5545.0,
-    "prev_close": 5582.0,
-    "change_pct": -0.6628448584736654,
-    "ema20": 5615.320031387277,
-    "ema50": 5420.169562290531,
-    "ema200": 5144.390389919236,
-    "rsi14": 48.88370061135133,
-    "macd": 83.77076538692472,
-    "macd_signal": 114.49890520131778,
-    "atr14": 136.21301360806152,
-    "adx14": 20.98257414267462,
-    "adx_pos": 21.86784928691616,
-    "adx_neg": 24.857703111166167,
-    "bb_high": 5840.358471866469,
-    "bb_low": 5451.061528133533,
-    "bb_mid": 5645.710000000001,
-    "vwap20": 5635.99793164128,
+    "date": "2026-12-22",
+    "close": 5473.0,
+    "prev_close": 5545.0,
+    "change_pct": -1.2984670874661857,
+    "ema20": 5601.765742683727,
+    "ema50": 5422.241344161491,
+    "ema200": 5147.660137283224,
+    "rsi14": 45.26807137956035,
+    "macd": 62.947880609232925,
+    "macd_signal": 104.18870028290083,
+    "atr14": 135.5906554932,
+    "adx14": 20.24550853621108,
+    "adx_pos": 20.399063501357745,
+    "adx_neg": 25.268942393169723,
+    "bb_high": 5845.242738930975,
+    "bb_low": 5441.177261069027,
+    "bb_mid": 5643.210000000001,
+    "vwap20": 5631.882769134114,
     "high_52w": 5822.0,
     "low_52w": 3895.2,
-    "volume": 828559.0,
-    "avg_volume20": 817689.4
+    "volume": 741733.0,
+    "avg_volume20": 831077.6
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 5399.0,
-      "ema50": 4724.49
-    },
     {
       "date": "2026-07-02",
       "close": 5444.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 5545.0,
       "ema50": 5420.17
+    },
+    {
+      "date": "2026-12-22",
+      "close": 5473.0,
+      "ema50": 5422.24
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 5,545.00 vs EMA20 5,615.32",
-      "ema20_above_ema50": "EMA20 5,615.32 vs EMA50 5,420.17",
-      "ema50_above_ema200": "EMA50 5,420.17 vs EMA200 5,144.39",
-      "rsi_above_50": "RSI(14) 48.88 vs 50",
-      "macd_bullish": "MACD 83.77 vs signal 114.50",
-      "adx_trending_up": "ADX(14) 20.98 vs 20, +DI 21.87 vs -DI 24.86",
-      "price_above_vwap20": "Close 5,545.00 vs 20d VWAP 5,636.00",
-      "price_above_bb_mid": "Close 5,545.00 vs BB mid 5,645.71"
+      "price_above_ema20": "Close 5,473.00 vs EMA20 5,601.77",
+      "ema20_above_ema50": "EMA20 5,601.77 vs EMA50 5,422.24",
+      "ema50_above_ema200": "EMA50 5,422.24 vs EMA200 5,147.66",
+      "rsi_above_50": "RSI(14) 45.27 vs 50",
+      "macd_bullish": "MACD 62.95 vs signal 104.19",
+      "adx_trending_up": "ADX(14) 20.25 vs 20, +DI 20.40 vs -DI 25.27",
+      "price_above_vwap20": "Close 5,473.00 vs 20d VWAP 5,631.88",
+      "price_above_bb_mid": "Close 5,473.00 vs BB mid 5,643.21"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:15:36.944792+00:00"
+  "updated_at": "2026-12-22T17:59:21.481910+00:00"
 }

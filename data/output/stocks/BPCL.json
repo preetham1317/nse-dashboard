@@ -3,35 +3,30 @@
   "name": "Bharat Petroleum Corporation",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 297.0,
-    "prev_close": 297.2,
-    "change_pct": -0.06729475100941744,
-    "ema20": 299.5122930522087,
-    "ema50": 301.3083363513206,
-    "ema200": 311.2532861849979,
-    "rsi14": 46.541663907277574,
-    "macd": -1.5706261119046871,
-    "macd_signal": -1.2949868714185113,
-    "atr14": 7.180534312461238,
-    "adx14": 12.294143049005942,
-    "adx_pos": 23.128995949697998,
-    "adx_neg": 21.450679762509242,
-    "bb_high": 312.31932146767934,
-    "bb_low": 287.56067853232065,
-    "bb_mid": 299.94,
-    "vwap20": 300.1395551622854,
+    "date": "2026-12-22",
+    "close": 296.05,
+    "prev_close": 297.0,
+    "change_pct": -0.319865319865316,
+    "ema20": 299.18255085676026,
+    "ema50": 301.10212708264135,
+    "ema200": 311.10200970554513,
+    "rsi14": 45.57175168224261,
+    "macd": -1.6456178377189303,
+    "macd_signal": -1.3651130646785952,
+    "atr14": 7.031924718714008,
+    "adx14": 11.551230632494248,
+    "adx_pos": 21.93080866136669,
+    "adx_neg": 22.77729819445481,
+    "bb_high": 311.7042886138217,
+    "bb_low": 287.24571138617836,
+    "bb_mid": 299.475,
+    "vwap20": 299.6934812598047,
     "high_52w": 391.65,
     "low_52w": 266.6,
-    "volume": 8366932.0,
-    "avg_volume20": 5426944.3
+    "volume": 2849953.0,
+    "avg_volume20": 5377633.4
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 304.2,
-      "ema50": 304.93
-    },
     {
       "date": "2026-07-02",
       "close": 310.45,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 297.0,
       "ema50": 301.31
+    },
+    {
+      "date": "2026-12-22",
+      "close": 296.05,
+      "ema50": 301.1
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 297.00 vs EMA20 299.51",
-      "ema20_above_ema50": "EMA20 299.51 vs EMA50 301.31",
-      "ema50_above_ema200": "EMA50 301.31 vs EMA200 311.25",
-      "rsi_above_50": "RSI(14) 46.54 vs 50",
-      "macd_bullish": "MACD -1.57 vs signal -1.29",
-      "adx_trending_up": "ADX(14) 12.29 vs 20, +DI 23.13 vs -DI 21.45",
-      "price_above_vwap20": "Close 297.00 vs 20d VWAP 300.14",
-      "price_above_bb_mid": "Close 297.00 vs BB mid 299.94"
+      "price_above_ema20": "Close 296.05 vs EMA20 299.18",
+      "ema20_above_ema50": "EMA20 299.18 vs EMA50 301.10",
+      "ema50_above_ema200": "EMA50 301.10 vs EMA200 311.10",
+      "rsi_above_50": "RSI(14) 45.57 vs 50",
+      "macd_bullish": "MACD -1.65 vs signal -1.37",
+      "adx_trending_up": "ADX(14) 11.55 vs 20, +DI 21.93 vs -DI 22.78",
+      "price_above_vwap20": "Close 296.05 vs 20d VWAP 299.69",
+      "price_above_bb_mid": "Close 296.05 vs BB mid 299.48"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:58:29.580056+00:00"
+  "updated_at": "2026-12-22T17:42:24.922837+00:00"
 }

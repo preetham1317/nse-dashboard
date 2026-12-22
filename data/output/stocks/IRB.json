@@ -3,35 +3,30 @@
   "name": "IRB Infrastructure Developers",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 15.89,
-    "prev_close": 16.13,
-    "change_pct": -1.4879107253564692,
-    "ema20": 16.5309920197427,
-    "ema50": 17.09905695896785,
-    "ema200": 18.860029176841795,
-    "rsi14": 36.62371341876431,
-    "macd": -0.3937654225136491,
-    "macd_signal": -0.320562157792986,
-    "atr14": 0.4473054286568435,
-    "adx14": 13.344725541579757,
-    "adx_pos": 17.656151271655627,
-    "adx_neg": 22.547182123113497,
-    "bb_high": 17.693384727094426,
-    "bb_low": 15.574615272905577,
-    "bb_mid": 16.634,
-    "vwap20": 16.621997953121067,
+    "date": "2026-12-22",
+    "close": 16.0,
+    "prev_close": 15.89,
+    "change_pct": 0.692259282567649,
+    "ema20": 16.48042135119578,
+    "ema50": 17.05595668606715,
+    "ema200": 18.831571175082175,
+    "rsi14": 38.870028743639686,
+    "macd": -0.38665181899971657,
+    "macd_signal": -0.3337800900343322,
+    "atr14": 0.4524978980384974,
+    "adx14": 13.754943807725713,
+    "adx_pos": 16.206862982770993,
+    "adx_neg": 23.85349684094461,
+    "bb_high": 17.59634490360584,
+    "bb_low": 15.53165509639416,
+    "bb_mid": 16.564,
+    "vwap20": 16.539343469519473,
     "high_52w": 23.95,
-    "low_52w": 15.64,
-    "volume": 5130981.0,
-    "avg_volume20": 8516348.05
+    "low_52w": 15.56,
+    "volume": 7068533.0,
+    "avg_volume20": 8443244.7
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 21.3,
-      "ema50": 21.25
-    },
     {
       "date": "2026-07-02",
       "close": 21.42,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 15.89,
       "ema50": 17.1
+    },
+    {
+      "date": "2026-12-22",
+      "close": 16.0,
+      "ema50": 17.06
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 15.89 vs EMA20 16.53",
-      "ema20_above_ema50": "EMA20 16.53 vs EMA50 17.10",
-      "ema50_above_ema200": "EMA50 17.10 vs EMA200 18.86",
-      "rsi_above_50": "RSI(14) 36.62 vs 50",
-      "macd_bullish": "MACD -0.39 vs signal -0.32",
-      "adx_trending_up": "ADX(14) 13.34 vs 20, +DI 17.66 vs -DI 22.55",
-      "price_above_vwap20": "Close 15.89 vs 20d VWAP 16.62",
-      "price_above_bb_mid": "Close 15.89 vs BB mid 16.63"
+      "price_above_ema20": "Close 16.00 vs EMA20 16.48",
+      "ema20_above_ema50": "EMA20 16.48 vs EMA50 17.06",
+      "ema50_above_ema200": "EMA50 17.06 vs EMA200 18.83",
+      "rsi_above_50": "RSI(14) 38.87 vs 50",
+      "macd_bullish": "MACD -0.39 vs signal -0.33",
+      "adx_trending_up": "ADX(14) 13.75 vs 20, +DI 16.21 vs -DI 23.85",
+      "price_above_vwap20": "Close 16.00 vs 20d VWAP 16.54",
+      "price_above_bb_mid": "Close 16.00 vs BB mid 16.56"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:17:29.077220+00:00"
+  "updated_at": "2026-12-22T18:01:17.051911+00:00"
 }

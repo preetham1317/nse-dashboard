@@ -3,35 +3,30 @@
   "name": "Apollo Hospitals Enterprise",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 9596.0,
-    "prev_close": 9628.0,
-    "change_pct": -0.3323639385126714,
-    "ema20": 9311.329705869004,
-    "ema50": 8962.106625548016,
-    "ema200": 8444.531075031684,
-    "rsi14": 69.89254375260523,
-    "macd": 234.84381388801194,
-    "macd_signal": 234.7216621150697,
-    "atr14": 177.56272374191894,
-    "adx14": 44.317092934058664,
-    "adx_pos": 27.07895460572075,
-    "adx_neg": 7.502570974850946,
-    "bb_high": 9684.058839986285,
-    "bb_low": 9011.891160013716,
-    "bb_mid": 9347.975,
-    "vwap20": 9336.820225917167,
+    "date": "2026-12-22",
+    "close": 9611.5,
+    "prev_close": 9596.0,
+    "change_pct": 0.16152563568153397,
+    "ema20": 9339.917352929098,
+    "ema50": 8987.573032389271,
+    "ema200": 8456.142706125896,
+    "rsi14": 70.35457541923778,
+    "macd": 230.33678440746917,
+    "macd_signal": 233.8446865735496,
+    "atr14": 171.8439577603533,
+    "adx14": 45.19511269625148,
+    "adx_pos": 25.98153122710575,
+    "adx_neg": 7.198515781162622,
+    "bb_high": 9717.736134508843,
+    "bb_low": 9013.663865491159,
+    "bb_mid": 9365.7,
+    "vwap20": 9349.156529811187,
     "high_52w": 9720.0,
     "low_52w": 6696.5,
-    "volume": 520214.0,
-    "avg_volume20": 380919.85
+    "volume": 222926.0,
+    "avg_volume20": 352531.25
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 8618.5,
-      "ema50": 8210.91
-    },
     {
       "date": "2026-07-02",
       "close": 8696.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 9596.0,
       "ema50": 8962.11
+    },
+    {
+      "date": "2026-12-22",
+      "close": 9611.5,
+      "ema50": 8987.57
     }
   ],
   "flags": {
@@ -634,37 +634,36 @@
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": true,
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 9,596.00 vs EMA20 9,311.33",
-      "ema20_above_ema50": "EMA20 9,311.33 vs EMA50 8,962.11",
-      "ema50_above_ema200": "EMA50 8,962.11 vs EMA200 8,444.53",
-      "rsi_above_50": "RSI(14) 69.89 vs 50",
-      "macd_bullish": "MACD 234.84 vs signal 234.72",
-      "adx_trending_up": "ADX(14) 44.32 vs 20, +DI 27.08 vs -DI 7.50",
-      "price_above_vwap20": "Close 9,596.00 vs 20d VWAP 9,336.82",
-      "price_above_bb_mid": "Close 9,596.00 vs BB mid 9,347.98"
+      "price_above_ema20": "Close 9,611.50 vs EMA20 9,339.92",
+      "ema20_above_ema50": "EMA20 9,339.92 vs EMA50 8,987.57",
+      "ema50_above_ema200": "EMA50 8,987.57 vs EMA200 8,456.14",
+      "rsi_above_50": "RSI(14) 70.35 vs 50",
+      "macd_bullish": "MACD 230.34 vs signal 233.84",
+      "adx_trending_up": "ADX(14) 45.20 vs 20, +DI 25.98 vs -DI 7.20",
+      "price_above_vwap20": "Close 9,611.50 vs 20d VWAP 9,349.16",
+      "price_above_bb_mid": "Close 9,611.50 vs BB mid 9,365.70"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "macd_bullish",
       "adx_trending_up",
       "price_above_vwap20",
       "price_above_bb_mid"
     ],
-    "flag_count": 8,
+    "flag_count": 7,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:51:00.283289+00:00"
+  "updated_at": "2026-12-22T17:34:36.791762+00:00"
 }

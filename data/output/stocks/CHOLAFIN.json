@@ -3,35 +3,30 @@
   "name": "Cholamandalam Investment and Finance",
   "sector": "NBFC",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1743.0,
-    "prev_close": 1760.6,
-    "change_pct": -0.9996592070884874,
-    "ema20": 1765.3807370421669,
-    "ema50": 1750.0795227126562,
-    "ema200": 1710.549064416777,
-    "rsi14": 45.89871295520708,
-    "macd": -1.7481286675010779,
-    "macd_signal": 6.226987288728871,
-    "atr14": 43.454957808634326,
-    "adx14": 17.186507597861585,
-    "adx_pos": 17.826273652032235,
-    "adx_neg": 19.466445602189808,
-    "bb_high": 1852.1563564582204,
-    "bb_low": 1703.40364354178,
-    "bb_mid": 1777.7800000000002,
-    "vwap20": 1779.8227742516283,
+    "date": "2026-12-22",
+    "close": 1726.8,
+    "prev_close": 1743.0,
+    "change_pct": -0.9294320137693659,
+    "ema20": 1761.706381133389,
+    "ema50": 1749.1666002533364,
+    "ema200": 1710.7107652683512,
+    "rsi14": 42.98401517528939,
+    "macd": -4.379786169773524,
+    "macd_signal": 4.105632597028392,
+    "atr14": 43.8081751080176,
+    "adx14": 16.979251699765147,
+    "adx_pos": 16.419504836094593,
+    "adx_neg": 21.89232033769189,
+    "bb_high": 1845.8951962152182,
+    "bb_low": 1699.244803784782,
+    "bb_mid": 1772.5700000000002,
+    "vwap20": 1773.3769205187034,
     "high_52w": 1952.5,
     "low_52w": 1299.4,
-    "volume": 921003.0,
-    "avg_volume20": 1510957.15
+    "volume": 852633.0,
+    "avg_volume20": 1455088.45
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1803.3,
-      "ema50": 1618.32
-    },
     {
       "date": "2026-07-02",
       "close": 1788.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 1743.0,
       "ema50": 1750.08
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1726.8,
+      "ema50": 1749.17
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,743.00 vs EMA20 1,765.38",
-      "ema20_above_ema50": "EMA20 1,765.38 vs EMA50 1,750.08",
-      "ema50_above_ema200": "EMA50 1,750.08 vs EMA200 1,710.55",
-      "rsi_above_50": "RSI(14) 45.90 vs 50",
-      "macd_bullish": "MACD -1.75 vs signal 6.23",
-      "adx_trending_up": "ADX(14) 17.19 vs 20, +DI 17.83 vs -DI 19.47",
-      "price_above_vwap20": "Close 1,743.00 vs 20d VWAP 1,779.82",
-      "price_above_bb_mid": "Close 1,743.00 vs BB mid 1,777.78"
+      "price_above_ema20": "Close 1,726.80 vs EMA20 1,761.71",
+      "ema20_above_ema50": "EMA20 1,761.71 vs EMA50 1,749.17",
+      "ema50_above_ema200": "EMA50 1,749.17 vs EMA200 1,710.71",
+      "rsi_above_50": "RSI(14) 42.98 vs 50",
+      "macd_bullish": "MACD -4.38 vs signal 4.11",
+      "adx_trending_up": "ADX(14) 16.98 vs 20, +DI 16.42 vs -DI 21.89",
+      "price_above_vwap20": "Close 1,726.80 vs 20d VWAP 1,773.38",
+      "price_above_bb_mid": "Close 1,726.80 vs BB mid 1,772.57"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:01:15.124493+00:00"
+  "updated_at": "2026-12-22T17:44:43.496753+00:00"
 }

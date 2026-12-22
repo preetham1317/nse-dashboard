@@ -3,35 +3,30 @@
   "name": "Indraprastha Gas",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 145.26,
-    "prev_close": 145.64,
-    "change_pct": -0.26091733040373216,
-    "ema20": 147.55456300217458,
-    "ema50": 147.0237366398373,
-    "ema200": 156.31772141522245,
-    "rsi14": 45.165658145515124,
-    "macd": 0.010596250380785932,
-    "macd_signal": 0.7530010049017272,
-    "atr14": 3.7329631383717294,
-    "adx14": 11.35472448839333,
-    "adx_pos": 22.0897936074674,
-    "adx_neg": 24.159961464684123,
-    "bb_high": 153.78139111125867,
-    "bb_low": 143.5876088887413,
-    "bb_mid": 148.68449999999999,
-    "vwap20": 149.13495836565508,
+    "date": "2026-12-22",
+    "close": 145.82,
+    "prev_close": 145.26,
+    "change_pct": 0.3855156271513165,
+    "ema20": 147.38936652577698,
+    "ema50": 146.97653128141232,
+    "ema200": 156.2132664757675,
+    "rsi14": 46.54572315773878,
+    "macd": -0.11621658189335449,
+    "macd_signal": 0.5791574875427108,
+    "atr14": 3.6156086284880344,
+    "adx14": 10.65964018903963,
+    "adx_pos": 22.422326662459042,
+    "adx_neg": 23.162415138471484,
+    "bb_high": 153.08276858856865,
+    "bb_low": 143.53723141143135,
+    "bb_mid": 148.31,
+    "vwap20": 148.85121913214059,
     "high_52w": 199.2,
     "low_52w": 125.63,
-    "volume": 657542.0,
-    "avg_volume20": 1200559.3
+    "volume": 514987.0,
+    "avg_volume20": 1168820.25
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 156.81,
-      "ema50": 164.09
-    },
     {
       "date": "2026-07-02",
       "close": 155.8,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 145.26,
       "ema50": 147.02
+    },
+    {
+      "date": "2026-12-22",
+      "close": 145.82,
+      "ema50": 146.98
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 145.26 vs EMA20 147.55",
-      "ema20_above_ema50": "EMA20 147.55 vs EMA50 147.02",
-      "ema50_above_ema200": "EMA50 147.02 vs EMA200 156.32",
-      "rsi_above_50": "RSI(14) 45.17 vs 50",
-      "macd_bullish": "MACD 0.01 vs signal 0.75",
-      "adx_trending_up": "ADX(14) 11.35 vs 20, +DI 22.09 vs -DI 24.16",
-      "price_above_vwap20": "Close 145.26 vs 20d VWAP 149.13",
-      "price_above_bb_mid": "Close 145.26 vs BB mid 148.68"
+      "price_above_ema20": "Close 145.82 vs EMA20 147.39",
+      "ema20_above_ema50": "EMA20 147.39 vs EMA50 146.98",
+      "ema50_above_ema200": "EMA50 146.98 vs EMA200 156.21",
+      "rsi_above_50": "RSI(14) 46.55 vs 50",
+      "macd_bullish": "MACD -0.12 vs signal 0.58",
+      "adx_trending_up": "ADX(14) 10.66 vs 20, +DI 22.42 vs -DI 23.16",
+      "price_above_vwap20": "Close 145.82 vs 20d VWAP 148.85",
+      "price_above_bb_mid": "Close 145.82 vs BB mid 148.31"
     },
     "flags_on": [
       "ema20_above_ema50"
@@ -659,5 +659,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:15:14.551419+00:00"
+  "updated_at": "2026-12-22T17:58:58.376283+00:00"
 }

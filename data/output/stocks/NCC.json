@@ -3,35 +3,30 @@
   "name": "NCC Ltd",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 114.59,
-    "prev_close": 116.28,
-    "change_pct": -1.4533883728930148,
-    "ema20": 122.00389717442455,
-    "ema50": 125.87227321649942,
-    "ema200": 141.40189111068665,
-    "rsi14": 26.84203812098319,
-    "macd": -3.122420999977493,
-    "macd_signal": -2.0423665363697876,
-    "atr14": 3.351305411989516,
-    "adx14": 15.04320938786021,
-    "adx_pos": 14.986007734632139,
-    "adx_neg": 25.015660508563442,
-    "bb_high": 133.22686926801245,
-    "bb_low": 113.85913073198758,
-    "bb_mid": 123.543,
-    "vwap20": 125.24037029530582,
+    "date": "2026-12-22",
+    "close": 111.22,
+    "prev_close": 114.59,
+    "change_pct": -2.940919801029762,
+    "ema20": 120.97685934828888,
+    "ema50": 125.29767426683279,
+    "ema200": 141.1015737862022,
+    "rsi14": 22.7008152889902,
+    "macd": -3.582108882417998,
+    "macd_signal": -2.3503150055794295,
+    "atr14": 3.454069311133122,
+    "adx14": 16.83847202089149,
+    "adx_pos": 13.501568645047268,
+    "adx_neg": 31.63673258593657,
+    "bb_high": 133.33131984368416,
+    "bb_low": 111.9486801563158,
+    "bb_mid": 122.63999999999999,
+    "vwap20": 124.34741376731324,
     "high_52w": 171.77,
-    "low_52w": 113.5,
-    "volume": 1624620.0,
-    "avg_volume20": 1932904.15
+    "low_52w": 109.8,
+    "volume": 2253608.0,
+    "avg_volume20": 1993539.3
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 149.61,
-      "ema50": 152.74
-    },
     {
       "date": "2026-07-02",
       "close": 150.58,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 114.59,
       "ema50": 125.87
+    },
+    {
+      "date": "2026-12-22",
+      "close": 111.22,
+      "ema50": 125.3
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 114.59 vs EMA20 122.00",
-      "ema20_above_ema50": "EMA20 122.00 vs EMA50 125.87",
-      "ema50_above_ema200": "EMA50 125.87 vs EMA200 141.40",
-      "rsi_above_50": "RSI(14) 26.84 vs 50",
-      "macd_bullish": "MACD -3.12 vs signal -2.04",
-      "adx_trending_up": "ADX(14) 15.04 vs 20, +DI 14.99 vs -DI 25.02",
-      "price_above_vwap20": "Close 114.59 vs 20d VWAP 125.24",
-      "price_above_bb_mid": "Close 114.59 vs BB mid 123.54"
+      "price_above_ema20": "Close 111.22 vs EMA20 120.98",
+      "ema20_above_ema50": "EMA20 120.98 vs EMA50 125.30",
+      "ema50_above_ema200": "EMA50 125.30 vs EMA200 141.10",
+      "rsi_above_50": "RSI(14) 22.70 vs 50",
+      "macd_bullish": "MACD -3.58 vs signal -2.35",
+      "adx_trending_up": "ADX(14) 16.84 vs 20, +DI 13.50 vs -DI 31.64",
+      "price_above_vwap20": "Close 111.22 vs 20d VWAP 124.35",
+      "price_above_bb_mid": "Close 111.22 vs BB mid 122.64"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:31:48.976346+00:00"
+  "updated_at": "2026-12-22T18:15:33.006840+00:00"
 }

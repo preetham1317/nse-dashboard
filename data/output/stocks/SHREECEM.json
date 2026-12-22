@@ -3,35 +3,30 @@
   "name": "Shree Cement",
   "sector": "Cement",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 22445.0,
-    "prev_close": 23410.0,
-    "change_pct": -4.122170012815037,
-    "ema20": 23949.98276517891,
-    "ema50": 24022.420010353784,
-    "ema200": 24745.03485807577,
-    "rsi14": 29.45035376226842,
-    "macd": -344.96661655591015,
-    "macd_signal": -114.57490129124918,
-    "atr14": 578.8014767622698,
-    "adx14": 24.28804722019698,
-    "adx_pos": 12.416856531532481,
-    "adx_neg": 32.79990478581978,
-    "bb_high": 26126.976110952586,
-    "bb_low": 22527.023889047414,
-    "bb_mid": 24327.0,
-    "vwap20": 24221.378515230623,
+    "date": "2026-12-22",
+    "close": 22175.0,
+    "prev_close": 22445.0,
+    "change_pct": -1.202940521274226,
+    "ema20": 23780.936787542825,
+    "ema50": 23949.9721668105,
+    "ema200": 24719.46237192576,
+    "rsi14": 27.521163613146186,
+    "macd": -439.25967292881614,
+    "macd_signal": -179.51185561876258,
+    "atr14": 568.1727998506791,
+    "adx14": 26.095823925995095,
+    "adx_pos": 11.74562609019063,
+    "adx_neg": 34.861154078193195,
+    "bb_high": 26163.73803824148,
+    "bb_low": 22192.76196175852,
+    "bb_mid": 24178.25,
+    "vwap20": 24066.486079421484,
     "high_52w": 28090.0,
     "low_52w": 21355.0,
-    "volume": 26721.0,
-    "avg_volume20": 19363.95
+    "volume": 25372.0,
+    "avg_volume20": 20051.25
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 25920.0,
-      "ema50": 24927.68
-    },
     {
       "date": "2026-07-02",
       "close": 26220.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 22445.0,
       "ema50": 24022.42
+    },
+    {
+      "date": "2026-12-22",
+      "close": 22175.0,
+      "ema50": 23949.97
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 22,445.00 vs EMA20 23,949.98",
-      "ema20_above_ema50": "EMA20 23,949.98 vs EMA50 24,022.42",
-      "ema50_above_ema200": "EMA50 24,022.42 vs EMA200 24,745.03",
-      "rsi_above_50": "RSI(14) 29.45 vs 50",
-      "macd_bullish": "MACD -344.97 vs signal -114.57",
-      "adx_trending_up": "ADX(14) 24.29 vs 20, +DI 12.42 vs -DI 32.80",
-      "price_above_vwap20": "Close 22,445.00 vs 20d VWAP 24,221.38",
-      "price_above_bb_mid": "Close 22,445.00 vs BB mid 24,327.00"
+      "price_above_ema20": "Close 22,175.00 vs EMA20 23,780.94",
+      "ema20_above_ema50": "EMA20 23,780.94 vs EMA50 23,949.97",
+      "ema50_above_ema200": "EMA50 23,949.97 vs EMA200 24,719.46",
+      "rsi_above_50": "RSI(14) 27.52 vs 50",
+      "macd_bullish": "MACD -439.26 vs signal -179.51",
+      "adx_trending_up": "ADX(14) 26.10 vs 20, +DI 11.75 vs -DI 34.86",
+      "price_above_vwap20": "Close 22,175.00 vs 20d VWAP 24,066.49",
+      "price_above_bb_mid": "Close 22,175.00 vs BB mid 24,178.25"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:43:46.106246+00:00"
+  "updated_at": "2026-12-22T18:27:52.327626+00:00"
 }

@@ -3,35 +3,30 @@
   "name": "Blue Dart Express",
   "sector": "Logistics",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 4458.5,
-    "prev_close": 4503.7,
-    "change_pct": -1.0036192463974025,
-    "ema20": 4534.964836825769,
-    "ema50": 4557.492480888029,
-    "ema200": 4865.956752101199,
-    "rsi14": 42.88908211736253,
-    "macd": -3.880886410603125,
-    "macd_signal": 12.282803896514848,
-    "atr14": 88.81288093832403,
-    "adx14": 11.440452967788898,
-    "adx_pos": 16.057208604419607,
-    "adx_neg": 21.48731834024316,
-    "bb_high": 4714.38768059589,
-    "bb_low": 4406.552319404109,
-    "bb_mid": 4560.469999999999,
-    "vwap20": 4596.438712215106,
+    "date": "2026-12-22",
+    "close": 4459.5,
+    "prev_close": 4458.5,
+    "change_pct": 0.0224290680722216,
+    "ema20": 4527.77770950903,
+    "ema50": 4553.649638500263,
+    "ema200": 4861.912406309147,
+    "rsi14": 42.995921818976036,
+    "macd": -9.252931703798822,
+    "macd_signal": 7.975656776452115,
+    "atr14": 92.70481801415796,
+    "adx14": 12.516246814608548,
+    "adx_pos": 14.28430183402059,
+    "adx_neg": 24.585375291401213,
+    "bb_high": 4713.14517755514,
+    "bb_low": 4409.154822444859,
+    "bb_mid": 4561.15,
+    "vwap20": 4592.42437058081,
     "high_52w": 6039.5,
     "low_52w": 4141.0,
-    "volume": 1224.0,
-    "avg_volume20": 5889.7
+    "volume": 6542.0,
+    "avg_volume20": 6036.65
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 4893.8,
-      "ema50": 4985.97
-    },
     {
       "date": "2026-07-02",
       "close": 4898.5,
@@ -626,6 +621,11 @@
       "date": "2026-12-21",
       "close": 4458.5,
       "ema50": 4557.49
+    },
+    {
+      "date": "2026-12-22",
+      "close": 4459.5,
+      "ema50": 4553.65
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,458.50 vs EMA20 4,534.96",
-      "ema20_above_ema50": "EMA20 4,534.96 vs EMA50 4,557.49",
-      "ema50_above_ema200": "EMA50 4,557.49 vs EMA200 4,865.96",
-      "rsi_above_50": "RSI(14) 42.89 vs 50",
-      "macd_bullish": "MACD -3.88 vs signal 12.28",
-      "adx_trending_up": "ADX(14) 11.44 vs 20, +DI 16.06 vs -DI 21.49",
-      "price_above_vwap20": "Close 4,458.50 vs 20d VWAP 4,596.44",
-      "price_above_bb_mid": "Close 4,458.50 vs BB mid 4,560.47"
+      "price_above_ema20": "Close 4,459.50 vs EMA20 4,527.78",
+      "ema20_above_ema50": "EMA20 4,527.78 vs EMA50 4,553.65",
+      "ema50_above_ema200": "EMA50 4,553.65 vs EMA200 4,861.91",
+      "rsi_above_50": "RSI(14) 43.00 vs 50",
+      "macd_bullish": "MACD -9.25 vs signal 7.98",
+      "adx_trending_up": "ADX(14) 12.52 vs 20, +DI 14.28 vs -DI 24.59",
+      "price_above_vwap20": "Close 4,459.50 vs 20d VWAP 4,592.42",
+      "price_above_bb_mid": "Close 4,459.50 vs BB mid 4,561.15"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T19:57:44.826299+00:00"
+  "updated_at": "2026-12-22T17:41:38.679304+00:00"
 }

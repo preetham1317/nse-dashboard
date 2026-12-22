@@ -3,35 +3,30 @@
   "name": "Pidilite Industries",
   "sector": "Chemicals",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 1598.6,
-    "prev_close": 1602.3,
-    "change_pct": -0.23091805529551554,
-    "ema20": 1594.3172022140254,
-    "ema50": 1571.321852151384,
-    "ema200": 1536.6461637616999,
-    "rsi14": 52.7507583746694,
-    "macd": 16.001690240170092,
-    "macd_signal": 17.57555604833967,
-    "atr14": 34.64323274748255,
-    "adx14": 15.420423724361976,
-    "adx_pos": 22.000714114302404,
-    "adx_neg": 21.200495484080903,
-    "bb_high": 1649.1535893444284,
-    "bb_low": 1546.2064106555717,
-    "bb_mid": 1597.68,
-    "vwap20": 1598.7189538440314,
+    "date": "2026-12-22",
+    "close": 1580.5,
+    "prev_close": 1598.6,
+    "change_pct": -1.1322407106217884,
+    "ema20": 1593.001278193642,
+    "ema50": 1571.6817795179966,
+    "ema200": 1537.0825203411855,
+    "rsi14": 48.745677157085424,
+    "macd": 12.980035678895774,
+    "macd_signal": 16.656451974450892,
+    "atr14": 34.39014469409095,
+    "adx14": 14.870942402345488,
+    "adx_pos": 20.57957979340432,
+    "adx_neg": 24.026605369736433,
+    "bb_high": 1648.997518208245,
+    "bb_low": 1544.9924817917552,
+    "bb_mid": 1596.9950000000001,
+    "vwap20": 1597.7879771661667,
     "high_52w": 1707.5,
     "low_52w": 1259.0,
-    "volume": 702989.0,
-    "avg_volume20": 959616.95
+    "volume": 293487.0,
+    "avg_volume20": 887808.3
   },
   "price_history": [
-    {
-      "date": "2026-07-01",
-      "close": 1581.9,
-      "ema50": 1496.86
-    },
     {
       "date": "2026-07-02",
       "close": 1605.4,
@@ -626,42 +621,44 @@
       "date": "2026-12-21",
       "close": 1598.6,
       "ema50": 1571.32
+    },
+    {
+      "date": "2026-12-22",
+      "close": 1580.5,
+      "ema50": 1571.68
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
-      "price_above_bb_mid": true
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,598.60 vs EMA20 1,594.32",
-      "ema20_above_ema50": "EMA20 1,594.32 vs EMA50 1,571.32",
-      "ema50_above_ema200": "EMA50 1,571.32 vs EMA200 1,536.65",
-      "rsi_above_50": "RSI(14) 52.75 vs 50",
-      "macd_bullish": "MACD 16.00 vs signal 17.58",
-      "adx_trending_up": "ADX(14) 15.42 vs 20, +DI 22.00 vs -DI 21.20",
-      "price_above_vwap20": "Close 1,598.60 vs 20d VWAP 1,598.72",
-      "price_above_bb_mid": "Close 1,598.60 vs BB mid 1,597.68"
+      "price_above_ema20": "Close 1,580.50 vs EMA20 1,593.00",
+      "ema20_above_ema50": "EMA20 1,593.00 vs EMA50 1,571.68",
+      "ema50_above_ema200": "EMA50 1,571.68 vs EMA200 1,537.08",
+      "rsi_above_50": "RSI(14) 48.75 vs 50",
+      "macd_bullish": "MACD 12.98 vs signal 16.66",
+      "adx_trending_up": "ADX(14) 14.87 vs 20, +DI 20.58 vs -DI 24.03",
+      "price_above_vwap20": "Close 1,580.50 vs 20d VWAP 1,597.79",
+      "price_above_bb_mid": "Close 1,580.50 vs BB mid 1,597.00"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50",
-      "price_above_bb_mid"
+      "ema50_above_ema200"
     ],
-    "flag_count": 5,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:37:47.586677+00:00"
+  "updated_at": "2026-12-22T18:21:42.720307+00:00"
 }
