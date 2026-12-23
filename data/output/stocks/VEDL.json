@@ -3,44 +3,34 @@
   "name": "Vedanta Ltd",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-21",
-    "close": 225.25,
-    "prev_close": 230.74,
-    "change_pct": -2.3793013781745724,
-    "ema20": 236.20587127690024,
-    "ema50": 244.1554086108638,
-    "ema200": 253.99677184391157,
-    "rsi14": 35.52507178621934,
-    "macd": -5.24125744648336,
-    "macd_signal": -4.152803657259699,
-    "atr14": 6.417471591265124,
-    "adx14": 19.882259827594485,
-    "adx_pos": 16.56031969366048,
-    "adx_neg": 31.12418343886149,
-    "bb_high": 248.9916144848948,
-    "bb_low": 224.09738551510515,
-    "bb_mid": 236.54449999999997,
-    "vwap20": 237.01758439131063,
+    "date": "2026-12-23",
+    "close": 222.8,
+    "prev_close": 223.14,
+    "change_pct": -0.15237070897193467,
+    "ema20": 233.80326424254216,
+    "ema50": 242.52615236593925,
+    "ema200": 253.6224823421772,
+    "rsi14": 33.690447586760214,
+    "macd": -5.897702628956097,
+    "macd_signal": -4.738150151848037,
+    "atr14": 6.120421933285713,
+    "adx14": 21.78226623709258,
+    "adx_pos": 16.127455727137374,
+    "adx_neg": 31.36856659687723,
+    "bb_high": 250.27847838050323,
+    "bb_low": 220.5715216194968,
+    "bb_mid": 235.425,
+    "vwap20": 236.3617364256386,
     "high_52w": 360.0,
-    "low_52w": 201.84,
-    "volume": 6581465.0,
-    "avg_volume20": 9784283.4
+    "low_52w": 211.06,
+    "volume": 7040897.0,
+    "avg_volume20": 9343215.15
   },
   "price_history": [
     {
-      "date": "2026-07-01",
-      "close": 275.55,
-      "ema50": 298.84
-    },
-    {
-      "date": "2026-07-02",
-      "close": 276.1,
-      "ema50": 297.95
-    },
-    {
       "date": "2026-07-03",
       "close": 280.4,
-      "ema50": 297.26
+      "ema50": 297.27
     },
     {
       "date": "2026-07-06",
@@ -90,7 +80,7 @@
     {
       "date": "2026-07-17",
       "close": 253.05,
-      "ema50": 287.38
+      "ema50": 287.39
     },
     {
       "date": "2026-07-20",
@@ -155,7 +145,7 @@
     {
       "date": "2026-08-05",
       "close": 277.0,
-      "ema50": 278.69
+      "ema50": 278.7
     },
     {
       "date": "2026-08-06",
@@ -626,6 +616,16 @@
       "date": "2026-12-21",
       "close": 225.25,
       "ema50": 244.16
+    },
+    {
+      "date": "2026-12-22",
+      "close": 223.14,
+      "ema50": 243.33
+    },
+    {
+      "date": "2026-12-23",
+      "close": 222.8,
+      "ema50": 242.53
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 225.25 vs EMA20 236.21",
-      "ema20_above_ema50": "EMA20 236.21 vs EMA50 244.16",
-      "ema50_above_ema200": "EMA50 244.16 vs EMA200 254.00",
-      "rsi_above_50": "RSI(14) 35.53 vs 50",
-      "macd_bullish": "MACD -5.24 vs signal -4.15",
-      "adx_trending_up": "ADX(14) 19.88 vs 20, +DI 16.56 vs -DI 31.12",
-      "price_above_vwap20": "Close 225.25 vs 20d VWAP 237.02",
-      "price_above_bb_mid": "Close 225.25 vs BB mid 236.54"
+      "price_above_ema20": "Close 222.80 vs EMA20 233.80",
+      "ema20_above_ema50": "EMA20 233.80 vs EMA50 242.53",
+      "ema50_above_ema200": "EMA50 242.53 vs EMA200 253.62",
+      "rsi_above_50": "RSI(14) 33.69 vs 50",
+      "macd_bullish": "MACD -5.90 vs signal -4.74",
+      "adx_trending_up": "ADX(14) 21.78 vs 20, +DI 16.13 vs -DI 31.37",
+      "price_above_vwap20": "Close 222.80 vs 20d VWAP 236.36",
+      "price_above_bb_mid": "Close 222.80 vs BB mid 235.43"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-21T20:53:50.821026+00:00"
+  "updated_at": "2026-12-23T18:19:36.593039+00:00"
 }

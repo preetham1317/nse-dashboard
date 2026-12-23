@@ -3,35 +3,30 @@
   "name": "ICICI Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-22",
-    "close": 1620.0,
-    "prev_close": 1624.4,
-    "change_pct": -0.27086924402857,
-    "ema20": 1632.3657817163285,
-    "ema50": 1565.676543055684,
-    "ema200": 1438.8500160232716,
-    "rsi14": 50.648453793774024,
-    "macd": 23.1058112264991,
-    "macd_signal": 35.509099694157264,
-    "atr14": 31.192879630223267,
-    "adx14": 39.53393739742524,
-    "adx_pos": 19.003324555237285,
-    "adx_neg": 17.33635114938447,
-    "bb_high": 1694.6064330366262,
-    "bb_low": 1602.2835669633741,
-    "bb_mid": 1648.4450000000002,
-    "vwap20": 1648.9446937831497,
+    "date": "2026-12-23",
+    "close": 1632.1,
+    "prev_close": 1620.0,
+    "change_pct": 0.746913580246908,
+    "ema20": 1632.3404691719163,
+    "ema50": 1568.2813840022525,
+    "ema200": 1440.768165663907,
+    "rsi14": 53.02180959384869,
+    "macd": 20.57583592390256,
+    "macd_signal": 32.52244694011436,
+    "atr14": 31.26481679941522,
+    "adx14": 37.282956918244466,
+    "adx_pos": 18.861889785241768,
+    "adx_neg": 16.0610003962303,
+    "bb_high": 1694.6270544366528,
+    "bb_low": 1601.4729455633471,
+    "bb_mid": 1648.05,
+    "vwap20": 1649.2290691485532,
     "high_52w": 1685.1,
     "low_52w": 1187.6,
-    "volume": 9565469.0,
-    "avg_volume20": 12458209.75
+    "volume": 8457398.0,
+    "avg_volume20": 11931960.65
   },
   "price_history": [
-    {
-      "date": "2026-07-02",
-      "close": 1400.0,
-      "ema50": 1315.16
-    },
     {
       "date": "2026-07-03",
       "close": 1411.4,
@@ -626,6 +621,11 @@
       "date": "2026-12-22",
       "close": 1620.0,
       "ema50": 1565.68
+    },
+    {
+      "date": "2026-12-23",
+      "close": 1632.1,
+      "ema50": 1568.28
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 1,620.00 vs EMA20 1,632.37",
-      "ema20_above_ema50": "EMA20 1,632.37 vs EMA50 1,565.68",
-      "ema50_above_ema200": "EMA50 1,565.68 vs EMA200 1,438.85",
-      "rsi_above_50": "RSI(14) 50.65 vs 50",
-      "macd_bullish": "MACD 23.11 vs signal 35.51",
-      "adx_trending_up": "ADX(14) 39.53 vs 20, +DI 19.00 vs -DI 17.34",
-      "price_above_vwap20": "Close 1,620.00 vs 20d VWAP 1,648.94",
-      "price_above_bb_mid": "Close 1,620.00 vs BB mid 1,648.45"
+      "price_above_ema20": "Close 1,632.10 vs EMA20 1,632.34",
+      "ema20_above_ema50": "EMA20 1,632.34 vs EMA50 1,568.28",
+      "ema50_above_ema200": "EMA50 1,568.28 vs EMA200 1,440.77",
+      "rsi_above_50": "RSI(14) 53.02 vs 50",
+      "macd_bullish": "MACD 20.58 vs signal 32.52",
+      "adx_trending_up": "ADX(14) 37.28 vs 20, +DI 18.86 vs -DI 16.06",
+      "price_above_vwap20": "Close 1,632.10 vs 20d VWAP 1,649.23",
+      "price_above_bb_mid": "Close 1,632.10 vs BB mid 1,648.05"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -662,5 +662,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-22T17:57:48.817526+00:00"
+  "updated_at": "2026-12-23T17:39:04.729601+00:00"
 }
