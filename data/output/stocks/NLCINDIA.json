@@ -3,39 +3,34 @@
   "name": "NLC India",
   "sector": "Power",
   "indicators": {
-    "date": "2026-12-23",
-    "close": 222.1,
-    "prev_close": 220.71,
-    "change_pct": 0.6297856916315465,
-    "ema20": 226.54377527957914,
-    "ema50": 235.35758848772284,
-    "ema200": 263.181495063854,
-    "rsi14": 43.74861387116823,
-    "macd": -3.791764981165585,
-    "macd_signal": -3.7937211787108316,
-    "atr14": 6.917086538010575,
-    "adx14": 11.634254745468054,
-    "adx_pos": 19.72904214578929,
-    "adx_neg": 27.660767919993717,
-    "bb_high": 237.30754064882152,
-    "bb_low": 217.0424593511785,
-    "bb_mid": 227.175,
-    "vwap20": 228.36343682866513,
+    "date": "2026-12-24",
+    "close": 219.59,
+    "prev_close": 222.1,
+    "change_pct": -1.13012156686177,
+    "ema20": 225.8815109672378,
+    "ema50": 234.73921015004848,
+    "ema200": 262.35610049426987,
+    "rsi14": 41.687071987242234,
+    "macd": -3.892841666470872,
+    "macd_signal": -3.813545275591032,
+    "atr14": 6.773008928084543,
+    "adx14": 11.858315426024415,
+    "adx_pos": 19.479392536488565,
+    "adx_neg": 26.231378281371224,
+    "bb_high": 237.32430571600833,
+    "bb_low": 216.0926942839917,
+    "bb_mid": 226.70850000000002,
+    "vwap20": 228.23964166025834,
     "high_52w": 387.8,
     "low_52w": 212.75,
-    "volume": 726688.0,
-    "avg_volume20": 1822030.65
+    "volume": 625883.0,
+    "avg_volume20": 1808067.2
   },
   "price_history": [
     {
-      "date": "2026-07-03",
-      "close": 313.5,
-      "ema50": 318.73
-    },
-    {
       "date": "2026-07-06",
       "close": 307.95,
-      "ema50": 318.31
+      "ema50": 318.3
     },
     {
       "date": "2026-07-07",
@@ -55,12 +50,12 @@
     {
       "date": "2026-07-10",
       "close": 314.9,
-      "ema50": 316.18
+      "ema50": 316.17
     },
     {
       "date": "2026-07-13",
       "close": 304.65,
-      "ema50": 315.73
+      "ema50": 315.72
     },
     {
       "date": "2026-07-14",
@@ -120,7 +115,7 @@
     {
       "date": "2026-07-29",
       "close": 296.9,
-      "ema50": 308.35
+      "ema50": 308.34
     },
     {
       "date": "2026-07-30",
@@ -145,7 +140,7 @@
     {
       "date": "2026-08-05",
       "close": 303.3,
-      "ema50": 306.58
+      "ema50": 306.57
     },
     {
       "date": "2026-08-06",
@@ -180,7 +175,7 @@
     {
       "date": "2026-08-14",
       "close": 275.4,
-      "ema50": 301.49
+      "ema50": 301.48
     },
     {
       "date": "2026-08-17",
@@ -210,7 +205,7 @@
     {
       "date": "2026-08-24",
       "close": 273.1,
-      "ema50": 295.36
+      "ema50": 295.35
     },
     {
       "date": "2026-08-25",
@@ -485,7 +480,7 @@
     {
       "date": "2026-11-12",
       "close": 242.25,
-      "ema50": 252.02
+      "ema50": 252.01
     },
     {
       "date": "2026-11-13",
@@ -626,6 +621,11 @@
       "date": "2026-12-23",
       "close": 222.1,
       "ema50": 235.36
+    },
+    {
+      "date": "2026-12-24",
+      "close": 219.59,
+      "ema50": 234.74
     }
   ],
   "flags": {
@@ -634,30 +634,28 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 222.10 vs EMA20 226.54",
-      "ema20_above_ema50": "EMA20 226.54 vs EMA50 235.36",
-      "ema50_above_ema200": "EMA50 235.36 vs EMA200 263.18",
-      "rsi_above_50": "RSI(14) 43.75 vs 50",
-      "macd_bullish": "MACD -3.79 vs signal -3.79",
-      "adx_trending_up": "ADX(14) 11.63 vs 20, +DI 19.73 vs -DI 27.66",
-      "price_above_vwap20": "Close 222.10 vs 20d VWAP 228.36",
-      "price_above_bb_mid": "Close 222.10 vs BB mid 227.18"
+      "price_above_ema20": "Close 219.59 vs EMA20 225.88",
+      "ema20_above_ema50": "EMA20 225.88 vs EMA50 234.74",
+      "ema50_above_ema200": "EMA50 234.74 vs EMA200 262.36",
+      "rsi_above_50": "RSI(14) 41.69 vs 50",
+      "macd_bullish": "MACD -3.89 vs signal -3.81",
+      "adx_trending_up": "ADX(14) 11.86 vs 20, +DI 19.48 vs -DI 26.23",
+      "price_above_vwap20": "Close 219.59 vs 20d VWAP 228.24",
+      "price_above_bb_mid": "Close 219.59 vs BB mid 226.71"
     },
-    "flags_on": [
-      "macd_bullish"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-23T17:58:22.787998+00:00"
+  "updated_at": "2026-12-24T17:59:21.143706+00:00"
 }

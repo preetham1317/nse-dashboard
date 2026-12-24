@@ -3,35 +3,30 @@
   "name": "Vodafone Idea",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-23",
-    "close": 10.86,
-    "prev_close": 10.83,
-    "change_pct": 0.27700831024930156,
-    "ema20": 11.47140333938739,
-    "ema50": 12.025489659108938,
-    "ema200": 12.253083288893748,
-    "rsi14": 29.465806507993435,
-    "macd": -0.3442605005529913,
-    "macd_signal": -0.28050254357353865,
-    "atr14": 0.35128687867353486,
-    "adx14": 28.934287583339096,
-    "adx_pos": 9.445577095493286,
-    "adx_neg": 30.64400366657422,
-    "bb_high": 12.267629241692298,
-    "bb_low": 10.7683707583077,
-    "bb_mid": 11.517999999999999,
-    "vwap20": 11.549539311642764,
+    "date": "2026-12-24",
+    "close": 10.83,
+    "prev_close": 10.86,
+    "change_pct": -0.27624309392264607,
+    "ema20": 11.410317307064805,
+    "ema50": 11.978609670381097,
+    "ema200": 12.25739276723457,
+    "rsi14": 28.99728030444841,
+    "macd": -0.3528856675139256,
+    "macd_signal": -0.2949791683932989,
+    "atr14": 0.34333781591375506,
+    "adx14": 30.025611455108635,
+    "adx_pos": 11.26241776248114,
+    "adx_neg": 29.113948564832832,
+    "bb_high": 12.285315735761074,
+    "bb_low": 10.673684264238926,
+    "bb_mid": 11.4795,
+    "vwap20": 11.51724215780405,
     "high_52w": 15.79,
     "low_52w": 8.13,
-    "volume": 361171759.0,
-    "avg_volume20": 296230512.5
+    "volume": 241809278.0,
+    "avg_volume20": 296683497.35
   },
   "price_history": [
-    {
-      "date": "2026-07-03",
-      "close": 14.25,
-      "ema50": 13.35
-    },
     {
       "date": "2026-07-06",
       "close": 14.09,
@@ -626,6 +621,11 @@
       "date": "2026-12-23",
       "close": 10.86,
       "ema50": 12.03
+    },
+    {
+      "date": "2026-12-24",
+      "close": 10.83,
+      "ema50": 11.98
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 10.86 vs EMA20 11.47",
-      "ema20_above_ema50": "EMA20 11.47 vs EMA50 12.03",
-      "ema50_above_ema200": "EMA50 12.03 vs EMA200 12.25",
-      "rsi_above_50": "RSI(14) 29.47 vs 50",
-      "macd_bullish": "MACD -0.34 vs signal -0.28",
-      "adx_trending_up": "ADX(14) 28.93 vs 20, +DI 9.45 vs -DI 30.64",
-      "price_above_vwap20": "Close 10.86 vs 20d VWAP 11.55",
-      "price_above_bb_mid": "Close 10.86 vs BB mid 11.52"
+      "price_above_ema20": "Close 10.83 vs EMA20 11.41",
+      "ema20_above_ema50": "EMA20 11.41 vs EMA50 11.98",
+      "ema50_above_ema200": "EMA50 11.98 vs EMA200 12.26",
+      "rsi_above_50": "RSI(14) 29.00 vs 50",
+      "macd_bullish": "MACD -0.35 vs signal -0.29",
+      "adx_trending_up": "ADX(14) 30.03 vs 20, +DI 11.26 vs -DI 29.11",
+      "price_above_vwap20": "Close 10.83 vs 20d VWAP 11.52",
+      "price_above_bb_mid": "Close 10.83 vs BB mid 11.48"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-23T17:39:27.474421+00:00"
+  "updated_at": "2026-12-24T17:40:27.986985+00:00"
 }
