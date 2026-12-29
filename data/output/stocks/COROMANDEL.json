@@ -3,35 +3,30 @@
   "name": "Coromandel International",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 2080.0,
-    "prev_close": 2072.2,
-    "change_pct": 0.3764115432873363,
-    "ema20": 2031.586623506949,
-    "ema50": 1969.192836695542,
-    "ema200": 1990.9179424062354,
-    "rsi14": 58.33760509695157,
-    "macd": 41.518480509479105,
-    "macd_signal": 43.13343368176138,
-    "atr14": 65.88568788773587,
-    "adx14": 25.32767840956718,
-    "adx_pos": 25.746800492893268,
-    "adx_neg": 14.699382804091258,
-    "bb_high": 2136.7216569127,
-    "bb_low": 1916.8683430872995,
-    "bb_mid": 2026.7949999999996,
-    "vwap20": 2040.992165913754,
-    "high_52w": 2499.0,
+    "date": "2026-12-29",
+    "close": 2055.9,
+    "prev_close": 2080.0,
+    "change_pct": -1.1586538461538418,
+    "ema20": 2033.902183172954,
+    "ema50": 1972.5931176094423,
+    "ema200": 1991.5645300439844,
+    "rsi14": 55.10253013471107,
+    "macd": 38.454383878395674,
+    "macd_signal": 42.19762372108824,
+    "atr14": 66.4581387528976,
+    "adx14": 25.897245657197544,
+    "adx_pos": 27.0444072767062,
+    "adx_neg": 13.531854739890287,
+    "bb_high": 2139.356131989754,
+    "bb_low": 1920.8238680102454,
+    "bb_mid": 2030.0899999999997,
+    "vwap20": 2048.8634612197106,
+    "high_52w": 2429.9,
     "low_52w": 1651.1,
-    "volume": 225133.0,
-    "avg_volume20": 273493.5
+    "volume": 428800.0,
+    "avg_volume20": 270788.55
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 2074.4,
-      "ema50": 1962.72
-    },
     {
       "date": "2026-07-08",
       "close": 2009.0,
@@ -626,6 +621,11 @@
       "date": "2026-12-28",
       "close": 2080.0,
       "ema50": 1969.19
+    },
+    {
+      "date": "2026-12-29",
+      "close": 2055.9,
+      "ema50": 1972.59
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,080.00 vs EMA20 2,031.59",
-      "ema20_above_ema50": "EMA20 2,031.59 vs EMA50 1,969.19",
-      "ema50_above_ema200": "EMA50 1,969.19 vs EMA200 1,990.92",
-      "rsi_above_50": "RSI(14) 58.34 vs 50",
-      "macd_bullish": "MACD 41.52 vs signal 43.13",
-      "adx_trending_up": "ADX(14) 25.33 vs 20, +DI 25.75 vs -DI 14.70",
-      "price_above_vwap20": "Close 2,080.00 vs 20d VWAP 2,040.99",
-      "price_above_bb_mid": "Close 2,080.00 vs BB mid 2,026.79"
+      "price_above_ema20": "Close 2,055.90 vs EMA20 2,033.90",
+      "ema20_above_ema50": "EMA20 2,033.90 vs EMA50 1,972.59",
+      "ema50_above_ema200": "EMA50 1,972.59 vs EMA200 1,991.56",
+      "rsi_above_50": "RSI(14) 55.10 vs 50",
+      "macd_bullish": "MACD 38.45 vs signal 42.20",
+      "adx_trending_up": "ADX(14) 25.90 vs 20, +DI 27.04 vs -DI 13.53",
+      "price_above_vwap20": "Close 2,055.90 vs 20d VWAP 2,048.86",
+      "price_above_bb_mid": "Close 2,055.90 vs BB mid 2,030.09"
     },
     "flags_on": [
       "price_above_ema20",
@@ -664,5 +664,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:03:38.146733+00:00"
+  "updated_at": "2026-12-29T18:11:38.029002+00:00"
 }

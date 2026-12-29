@@ -1,63 +1,48 @@
 [
   {
     "sector": "Healthcare",
-    "avg_flag_pct": 82.5,
-    "stock_count": 5
+    "avg_flag_pct": 87.5,
+    "stock_count": 2
   },
   {
     "sector": "Pharma",
-    "avg_flag_pct": 72.5,
-    "stock_count": 10
+    "avg_flag_pct": 60.0,
+    "stock_count": 5
   },
   {
-    "sector": "Jewellery",
+    "sector": "Auto Ancillary",
     "avg_flag_pct": 58.3,
     "stock_count": 3
   },
   {
-    "sector": "Auto Ancillary",
-    "avg_flag_pct": 57.5,
-    "stock_count": 5
-  },
-  {
     "sector": "Banking",
-    "avg_flag_pct": 45.5,
-    "stock_count": 14
-  },
-  {
-    "sector": "Defence",
-    "avg_flag_pct": 44.4,
+    "avg_flag_pct": 41.7,
     "stock_count": 9
-  },
-  {
-    "sector": "Energy",
-    "avg_flag_pct": 38.8,
-    "stock_count": 10
   },
   {
     "sector": "Auto",
+    "avg_flag_pct": 40.6,
+    "stock_count": 4
+  },
+  {
+    "sector": "Defence",
     "avg_flag_pct": 37.5,
-    "stock_count": 9
-  },
-  {
-    "sector": "Realty",
-    "avg_flag_pct": 30.4,
     "stock_count": 7
   },
   {
-    "sector": "Chemicals",
-    "avg_flag_pct": 28.6,
-    "stock_count": 7
-  },
-  {
-    "sector": "Power",
-    "avg_flag_pct": 27.5,
-    "stock_count": 10
+    "sector": "Energy",
+    "avg_flag_pct": 37.5,
+    "stock_count": 5
   },
   {
     "sector": "IT",
-    "avg_flag_pct": 26.1,
-    "stock_count": 11
+    "avg_flag_pct": 33.3,
+    "stock_count": 3
+  },
+  {
+    "sector": "Agri & Fertilizers",
+    "avg_flag_pct": 28.1,
+    "stock_count": 4
   },
   {
     "sector": "Aviation",
@@ -65,34 +50,29 @@
     "stock_count": 1
   },
   {
-    "sector": "Electronics",
-    "avg_flag_pct": 20.0,
+    "sector": "NBFC",
+    "avg_flag_pct": 22.5,
     "stock_count": 5
-  },
-  {
-    "sector": "Agri & Fertilizers",
-    "avg_flag_pct": 18.8,
-    "stock_count": 6
-  },
-  {
-    "sector": "Infrastructure",
-    "avg_flag_pct": 18.1,
-    "stock_count": 9
-  },
-  {
-    "sector": "FMCG",
-    "avg_flag_pct": 16.2,
-    "stock_count": 10
   },
   {
     "sector": "Logistics",
-    "avg_flag_pct": 15.0,
-    "stock_count": 5
+    "avg_flag_pct": 18.8,
+    "stock_count": 4
   },
   {
-    "sector": "NBFC",
-    "avg_flag_pct": 15.0,
-    "stock_count": 10
+    "sector": "Realty",
+    "avg_flag_pct": 16.7,
+    "stock_count": 3
+  },
+  {
+    "sector": "Metals",
+    "avg_flag_pct": 16.7,
+    "stock_count": 3
+  },
+  {
+    "sector": "Chemicals",
+    "avg_flag_pct": 12.5,
+    "stock_count": 2
   },
   {
     "sector": "Consumer Durables",
@@ -105,18 +85,33 @@
     "stock_count": 4
   },
   {
-    "sector": "Metals",
-    "avg_flag_pct": 7.1,
-    "stock_count": 7
-  },
-  {
-    "sector": "Railways",
-    "avg_flag_pct": 5.4,
-    "stock_count": 7
+    "sector": "FMCG",
+    "avg_flag_pct": 8.3,
+    "stock_count": 6
   },
   {
     "sector": "Cement",
-    "avg_flag_pct": 3.6,
-    "stock_count": 7
+    "avg_flag_pct": 6.2,
+    "stock_count": 4
+  },
+  {
+    "sector": "Power",
+    "avg_flag_pct": 4.2,
+    "stock_count": 3
+  },
+  {
+    "sector": "Electronics",
+    "avg_flag_pct": 0.0,
+    "stock_count": 2
+  },
+  {
+    "sector": "Infrastructure",
+    "avg_flag_pct": 0.0,
+    "stock_count": 3
+  },
+  {
+    "sector": "Railways",
+    "avg_flag_pct": 0.0,
+    "stock_count": 2
   }
 ]
