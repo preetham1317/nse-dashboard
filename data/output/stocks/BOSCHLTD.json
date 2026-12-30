@@ -3,39 +3,34 @@
   "name": "Bosch Ltd",
   "sector": "Auto Ancillary",
   "indicators": {
-    "date": "2026-12-29",
-    "close": 2800.0,
-    "prev_close": 2765.0,
-    "change_pct": 1.2658227848101267,
-    "ema20": 2811.574829767365,
-    "ema50": 2647.494272354867,
-    "ema200": 2284.912736260898,
-    "rsi14": 51.348969353877386,
-    "macd": 86.53724872897328,
-    "macd_signal": 105.57499861173886,
-    "atr14": 130.47220245666352,
-    "adx14": 43.80723618849705,
-    "adx_pos": 30.908478284985243,
-    "adx_neg": 15.545851566191459,
-    "bb_high": 3093.949628470595,
-    "bb_low": 2582.550371529405,
-    "bb_mid": 2838.25,
-    "vwap20": 2889.190609417538,
+    "date": "2026-12-30",
+    "close": 2805.0,
+    "prev_close": 2800.0,
+    "change_pct": 0.17857142857142858,
+    "ema20": 2810.9486555038065,
+    "ema50": 2653.6709600232216,
+    "ema200": 2290.0166973290193,
+    "rsi14": 51.54411397129901,
+    "macd": 75.79628023121631,
+    "macd_signal": 99.61925493575629,
+    "atr14": 126.86704513850735,
+    "adx14": 43.04031840257317,
+    "adx_pos": 29.516313158484763,
+    "adx_neg": 14.84564263957303,
+    "bb_high": 3091.134679881235,
+    "bb_low": 2596.865320118765,
+    "bb_mid": 2844.0,
+    "vwap20": 2890.621383903326,
     "high_52w": 3275.0,
     "low_52w": 1430.5,
-    "volume": 2660812.0,
-    "avg_volume20": 1888290.75
+    "volume": 2796437.0,
+    "avg_volume20": 1954766.6
   },
   "price_history": [
     {
-      "date": "2026-07-08",
-      "close": 2080.5,
-      "ema50": 1926.21
-    },
-    {
       "date": "2026-07-09",
       "close": 2111.25,
-      "ema50": 1933.47
+      "ema50": 1933.46
     },
     {
       "date": "2026-07-10",
@@ -170,7 +165,7 @@
     {
       "date": "2026-08-17",
       "close": 2348.5,
-      "ema50": 2078.06
+      "ema50": 2078.05
     },
     {
       "date": "2026-08-18",
@@ -295,7 +290,7 @@
     {
       "date": "2026-09-22",
       "close": 2414.5,
-      "ema50": 2285.12
+      "ema50": 2285.11
     },
     {
       "date": "2026-09-23",
@@ -626,6 +621,11 @@
       "date": "2026-12-29",
       "close": 2800.0,
       "ema50": 2647.49
+    },
+    {
+      "date": "2026-12-30",
+      "close": 2805.0,
+      "ema50": 2653.67
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 2,800.00 vs EMA20 2,811.57",
-      "ema20_above_ema50": "EMA20 2,811.57 vs EMA50 2,647.49",
-      "ema50_above_ema200": "EMA50 2,647.49 vs EMA200 2,284.91",
-      "rsi_above_50": "RSI(14) 51.35 vs 50",
-      "macd_bullish": "MACD 86.54 vs signal 105.57",
-      "adx_trending_up": "ADX(14) 43.81 vs 20, +DI 30.91 vs -DI 15.55",
-      "price_above_vwap20": "Close 2,800.00 vs 20d VWAP 2,889.19",
-      "price_above_bb_mid": "Close 2,800.00 vs BB mid 2,838.25"
+      "price_above_ema20": "Close 2,805.00 vs EMA20 2,810.95",
+      "ema20_above_ema50": "EMA20 2,810.95 vs EMA50 2,653.67",
+      "ema50_above_ema200": "EMA50 2,653.67 vs EMA200 2,290.02",
+      "rsi_above_50": "RSI(14) 51.54 vs 50",
+      "macd_bullish": "MACD 75.80 vs signal 99.62",
+      "adx_trending_up": "ADX(14) 43.04 vs 20, +DI 29.52 vs -DI 14.85",
+      "price_above_vwap20": "Close 2,805.00 vs 20d VWAP 2,890.62",
+      "price_above_bb_mid": "Close 2,805.00 vs BB mid 2,844.00"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -662,5 +662,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-29T18:06:33.471144+00:00"
+  "updated_at": "2026-12-30T21:20:50.969311+00:00"
 }

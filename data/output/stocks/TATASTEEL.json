@@ -3,40 +3,30 @@
   "name": "Tata Steel",
   "sector": "Metals",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 158.56,
-    "prev_close": 158.41,
-    "change_pct": 0.09469099173032364,
-    "ema20": 162.75186399361533,
-    "ema50": 168.90044476588344,
-    "ema200": 180.97068230178297,
-    "rsi14": 36.07402265036418,
-    "macd": -3.3485413918082543,
-    "macd_signal": -3.540608809808756,
-    "atr14": 3.2293413848554016,
-    "adx14": 31.169530289536656,
-    "adx_pos": 13.496668973451223,
-    "adx_neg": 31.00401744211936,
-    "bb_high": 165.58385897427016,
-    "bb_low": 157.77514102572982,
-    "bb_mid": 161.6795,
-    "vwap20": 162.22904613920673,
+    "date": "2026-12-30",
+    "close": 155.07,
+    "prev_close": 157.95,
+    "change_pct": -1.8233618233618205,
+    "ema20": 161.6064918405786,
+    "ema50": 167.94549241796184,
+    "ema200": 180.55106185087774,
+    "rsi14": 30.661421307015644,
+    "macd": -3.508809494008659,
+    "macd_signal": -3.5006907050655136,
+    "atr14": 3.485350479768788,
+    "adx14": 32.76969374380941,
+    "adx_pos": 11.677044900835861,
+    "adx_neg": 34.25813067618097,
+    "bb_high": 165.43172950735647,
+    "bb_low": 156.35227049264353,
+    "bb_mid": 160.892,
+    "vwap20": 161.11544284551755,
     "high_52w": 224.4,
-    "low_52w": 156.7,
-    "volume": 10813236.0,
-    "avg_volume20": 23569055.7
+    "low_52w": 152.22,
+    "volume": 37506533.0,
+    "avg_volume20": 22551680.6
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 189.79,
-      "ema50": 199.71
-    },
-    {
-      "date": "2026-07-08",
-      "close": 188.2,
-      "ema50": 199.26
-    },
     {
       "date": "2026-07-09",
       "close": 187.91,
@@ -65,7 +55,7 @@
     {
       "date": "2026-07-16",
       "close": 185.49,
-      "ema50": 196.73
+      "ema50": 196.74
     },
     {
       "date": "2026-07-17",
@@ -90,7 +80,7 @@
     {
       "date": "2026-07-23",
       "close": 184.23,
-      "ema50": 194.79
+      "ema50": 194.8
     },
     {
       "date": "2026-07-24",
@@ -220,7 +210,7 @@
     {
       "date": "2026-08-28",
       "close": 186.5,
-      "ema50": 189.48
+      "ema50": 189.49
     },
     {
       "date": "2026-08-31",
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 158.56,
       "ema50": 168.9
+    },
+    {
+      "date": "2026-12-29",
+      "close": 157.95,
+      "ema50": 168.47
+    },
+    {
+      "date": "2026-12-30",
+      "close": 155.07,
+      "ema50": 167.95
     }
   ],
   "flags": {
@@ -634,30 +634,28 @@
       "ema20_above_ema50": false,
       "ema50_above_ema200": false,
       "rsi_above_50": false,
-      "macd_bullish": true,
+      "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 158.56 vs EMA20 162.75",
-      "ema20_above_ema50": "EMA20 162.75 vs EMA50 168.90",
-      "ema50_above_ema200": "EMA50 168.90 vs EMA200 180.97",
-      "rsi_above_50": "RSI(14) 36.07 vs 50",
-      "macd_bullish": "MACD -3.35 vs signal -3.54",
-      "adx_trending_up": "ADX(14) 31.17 vs 20, +DI 13.50 vs -DI 31.00",
-      "price_above_vwap20": "Close 158.56 vs 20d VWAP 162.23",
-      "price_above_bb_mid": "Close 158.56 vs BB mid 161.68"
+      "price_above_ema20": "Close 155.07 vs EMA20 161.61",
+      "ema20_above_ema50": "EMA20 161.61 vs EMA50 167.95",
+      "ema50_above_ema200": "EMA50 167.95 vs EMA200 180.55",
+      "rsi_above_50": "RSI(14) 30.66 vs 50",
+      "macd_bullish": "MACD -3.51 vs signal -3.50",
+      "adx_trending_up": "ADX(14) 32.77 vs 20, +DI 11.68 vs -DI 34.26",
+      "price_above_vwap20": "Close 155.07 vs 20d VWAP 161.12",
+      "price_above_bb_mid": "Close 155.07 vs BB mid 160.89"
     },
-    "flags_on": [
-      "macd_bullish"
-    ],
-    "flag_count": 1,
+    "flags_on": [],
+    "flag_count": 0,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:47:02.479406+00:00"
+  "updated_at": "2026-12-30T22:08:49.014624+00:00"
 }

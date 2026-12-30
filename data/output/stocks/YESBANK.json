@@ -3,40 +3,30 @@
   "name": "Yes Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 21.2,
-    "prev_close": 19.69,
-    "change_pct": 7.668867445403747,
-    "ema20": 18.450215244801665,
-    "ema50": 18.448079241150968,
-    "ema200": 20.315407928859862,
-    "rsi14": 78.84515441478257,
-    "macd": 0.48631986872377553,
-    "macd_signal": 0.20308226555260928,
-    "atr14": 0.6978007965788259,
-    "adx14": 23.627761065181993,
-    "adx_pos": 45.246608819808834,
-    "adx_neg": 11.804168876040123,
-    "bb_high": 19.905626909273455,
-    "bb_low": 16.509373090726545,
-    "bb_mid": 18.2075,
-    "vwap20": 19.020160218554796,
+    "date": "2026-12-30",
+    "close": 22.02,
+    "prev_close": 21.21,
+    "change_pct": 3.8189533239038127,
+    "ema20": 19.02799932737734,
+    "ema50": 18.692219164266486,
+    "ema200": 20.35491562535662,
+    "rsi14": 82.01338458078682,
+    "macd": 0.8209726821257846,
+    "macd_signal": 0.39686027325731105,
+    "atr14": 0.7366751766484304,
+    "adx14": 28.86272220806609,
+    "adx_pos": 43.79063753260032,
+    "adx_neg": 9.640986447245735,
+    "bb_high": 21.22409764703559,
+    "bb_low": 15.949902352964408,
+    "bb_mid": 18.587,
+    "vwap20": 19.488225193356694,
     "high_52w": 25.78,
     "low_52w": 15.1,
-    "volume": 895505242.0,
-    "avg_volume20": 159644558.85
+    "volume": 342169370.0,
+    "avg_volume20": 183385420.45
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 24.01,
-      "ema50": 23.03
-    },
-    {
-      "date": "2026-07-08",
-      "close": 23.42,
-      "ema50": 23.05
-    },
     {
       "date": "2026-07-09",
       "close": 23.64,
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 21.2,
       "ema50": 18.45
+    },
+    {
+      "date": "2026-12-29",
+      "close": 21.21,
+      "ema50": 18.56
+    },
+    {
+      "date": "2026-12-30",
+      "close": 22.02,
+      "ema50": 18.69
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 21.20 vs EMA20 18.45",
-      "ema20_above_ema50": "EMA20 18.45 vs EMA50 18.45",
-      "ema50_above_ema200": "EMA50 18.45 vs EMA200 20.32",
-      "rsi_above_50": "RSI(14) 78.85 vs 50",
-      "macd_bullish": "MACD 0.49 vs signal 0.20",
-      "adx_trending_up": "ADX(14) 23.63 vs 20, +DI 45.25 vs -DI 11.80",
-      "price_above_vwap20": "Close 21.20 vs 20d VWAP 19.02",
-      "price_above_bb_mid": "Close 21.20 vs BB mid 18.21"
+      "price_above_ema20": "Close 22.02 vs EMA20 19.03",
+      "ema20_above_ema50": "EMA20 19.03 vs EMA50 18.69",
+      "ema50_above_ema200": "EMA50 18.69 vs EMA200 20.35",
+      "rsi_above_50": "RSI(14) 82.01 vs 50",
+      "macd_bullish": "MACD 0.82 vs signal 0.40",
+      "adx_trending_up": "ADX(14) 28.86 vs 20, +DI 43.79 vs -DI 9.64",
+      "price_above_vwap20": "Close 22.02 vs 20d VWAP 19.49",
+      "price_above_bb_mid": "Close 22.02 vs BB mid 18.59"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:53:43.626893+00:00"
+  "updated_at": "2026-12-30T22:15:26.120372+00:00"
 }

@@ -3,40 +3,30 @@
   "name": "Punjab National Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 144.4,
-    "prev_close": 142.49,
-    "change_pct": 1.340444943504805,
-    "ema20": 144.79837050773185,
-    "ema50": 139.0002089304934,
-    "ema200": 123.93194525735886,
-    "rsi14": 50.91036489430506,
-    "macd": 0.6472146029823307,
-    "macd_signal": 1.9832093110603226,
-    "atr14": 4.348539743922409,
-    "adx14": 23.373778390858046,
-    "adx_pos": 19.826310319608652,
-    "adx_neg": 23.162375504879666,
-    "bb_high": 154.5057140614253,
-    "bb_low": 139.4922859385747,
-    "bb_mid": 146.999,
-    "vwap20": 147.72827103225933,
+    "date": "2026-12-30",
+    "close": 144.3,
+    "prev_close": 142.15,
+    "change_pct": 1.5124868097080588,
+    "ema20": 144.52270238841535,
+    "ema50": 139.3267192652155,
+    "ema200": 124.29656056547003,
+    "rsi14": 50.88435145945202,
+    "macd": 0.3687494337497128,
+    "macd_signal": 1.4065961460664327,
+    "atr14": 4.275424575132883,
+    "adx14": 21.013893484939157,
+    "adx_pos": 18.44001039824051,
+    "adx_neg": 20.313180414571775,
+    "bb_high": 153.92542769541083,
+    "bb_low": 138.75357230458914,
+    "bb_mid": 146.3395,
+    "vwap20": 146.86056470286488,
     "high_52w": 156.49,
     "low_52w": 98.5,
-    "volume": 15779570.0,
-    "avg_volume20": 24339375.75
+    "volume": 33216296.0,
+    "avg_volume20": 22701393.3
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 103.79,
-      "ema50": 107.68
-    },
-    {
-      "date": "2026-07-08",
-      "close": 100.95,
-      "ema50": 107.41
-    },
     {
       "date": "2026-07-09",
       "close": 103.44,
@@ -105,7 +95,7 @@
     {
       "date": "2026-07-28",
       "close": 111.65,
-      "ema50": 107.95
+      "ema50": 107.94
     },
     {
       "date": "2026-07-29",
@@ -425,7 +415,7 @@
     {
       "date": "2026-10-29",
       "close": 123.9,
-      "ema50": 116.61
+      "ema50": 116.6
     },
     {
       "date": "2026-10-30",
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 144.4,
       "ema50": 139.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": 142.15,
+      "ema50": 139.12
+    },
+    {
+      "date": "2026-12-30",
+      "close": 144.3,
+      "ema50": 139.33
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 144.40 vs EMA20 144.80",
-      "ema20_above_ema50": "EMA20 144.80 vs EMA50 139.00",
-      "ema50_above_ema200": "EMA50 139.00 vs EMA200 123.93",
-      "rsi_above_50": "RSI(14) 50.91 vs 50",
-      "macd_bullish": "MACD 0.65 vs signal 1.98",
-      "adx_trending_up": "ADX(14) 23.37 vs 20, +DI 19.83 vs -DI 23.16",
-      "price_above_vwap20": "Close 144.40 vs 20d VWAP 147.73",
-      "price_above_bb_mid": "Close 144.40 vs BB mid 147.00"
+      "price_above_ema20": "Close 144.30 vs EMA20 144.52",
+      "ema20_above_ema50": "EMA20 144.52 vs EMA50 139.33",
+      "ema50_above_ema200": "EMA50 139.33 vs EMA200 124.30",
+      "rsi_above_50": "RSI(14) 50.88 vs 50",
+      "macd_bullish": "MACD 0.37 vs signal 1.41",
+      "adx_trending_up": "ADX(14) 21.01 vs 20, +DI 18.44 vs -DI 20.31",
+      "price_above_vwap20": "Close 144.30 vs 20d VWAP 146.86",
+      "price_above_bb_mid": "Close 144.30 vs BB mid 146.34"
     },
     "flags_on": [
       "ema20_above_ema50",
@@ -661,5 +661,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:37:45.748140+00:00"
+  "updated_at": "2026-12-30T21:59:34.113745+00:00"
 }

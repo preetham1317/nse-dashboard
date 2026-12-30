@@ -3,49 +3,39 @@
   "name": "Krishna Institute of Medical Sciences",
   "sector": "Healthcare",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 762.4,
-    "prev_close": 746.4,
-    "change_pct": 2.1436227224008575,
-    "ema20": 759.6773933682672,
-    "ema50": 754.3554094888929,
-    "ema200": 743.7996140021426,
-    "rsi14": 51.766438013810216,
-    "macd": 1.3621597651842876,
-    "macd_signal": 2.8857293721824093,
-    "atr14": 21.503103845064192,
-    "adx14": 17.760392498101023,
-    "adx_pos": 15.830984730900822,
-    "adx_neg": 17.703400323443685,
-    "bb_high": 785.9554445345518,
-    "bb_low": 740.3595554654482,
-    "bb_mid": 763.1575,
-    "vwap20": 766.9689920875995,
+    "date": "2026-12-30",
+    "close": 770.05,
+    "prev_close": 752.95,
+    "change_pct": 2.2710671359319883,
+    "ema20": 760.0855759771974,
+    "ema50": 754.9178517652712,
+    "ema200": 743.4050704325275,
+    "rsi14": 54.50139047230313,
+    "macd": 1.5597773071698384,
+    "macd_signal": 2.2728481824250473,
+    "atr14": 21.970533416869195,
+    "adx14": 16.45940749661131,
+    "adx_pos": 18.577802025191666,
+    "adx_neg": 14.939906325929403,
+    "bb_high": 781.0638645169739,
+    "bb_low": 741.236135483026,
+    "bb_mid": 761.15,
+    "vwap20": 763.0046694437785,
     "high_52w": 858.0,
     "low_52w": 575.8,
-    "volume": 296702.0,
-    "avg_volume20": 230680.1
+    "volume": 532880.0,
+    "avg_volume20": 320608.85
   },
   "price_history": [
     {
-      "date": "2026-07-07",
-      "close": 805.65,
-      "ema50": 767.14
-    },
-    {
-      "date": "2026-07-08",
-      "close": 805.95,
-      "ema50": 768.66
-    },
-    {
       "date": "2026-07-09",
       "close": 813.75,
-      "ema50": 770.43
+      "ema50": 770.42
     },
     {
       "date": "2026-07-10",
       "close": 814.9,
-      "ema50": 772.18
+      "ema50": 772.17
     },
     {
       "date": "2026-07-13",
@@ -60,17 +50,17 @@
     {
       "date": "2026-07-15",
       "close": 807.95,
-      "ema50": 775.92
+      "ema50": 775.91
     },
     {
       "date": "2026-07-16",
       "close": 802.95,
-      "ema50": 776.98
+      "ema50": 776.97
     },
     {
       "date": "2026-07-17",
       "close": 802.95,
-      "ema50": 778.0
+      "ema50": 777.99
     },
     {
       "date": "2026-07-20",
@@ -80,7 +70,7 @@
     {
       "date": "2026-07-21",
       "close": 790.45,
-      "ema50": 778.89
+      "ema50": 778.88
     },
     {
       "date": "2026-07-22",
@@ -90,7 +80,7 @@
     {
       "date": "2026-07-23",
       "close": 781.55,
-      "ema50": 779.2
+      "ema50": 779.19
     },
     {
       "date": "2026-07-24",
@@ -100,17 +90,17 @@
     {
       "date": "2026-07-27",
       "close": 800.45,
-      "ema50": 780.74
+      "ema50": 780.73
     },
     {
       "date": "2026-07-28",
       "close": 798.35,
-      "ema50": 781.43
+      "ema50": 781.42
     },
     {
       "date": "2026-07-29",
       "close": 798.0,
-      "ema50": 782.08
+      "ema50": 782.07
     },
     {
       "date": "2026-07-30",
@@ -130,7 +120,7 @@
     {
       "date": "2026-08-04",
       "close": 795.9,
-      "ema50": 785.76
+      "ema50": 785.75
     },
     {
       "date": "2026-08-05",
@@ -155,7 +145,7 @@
     {
       "date": "2026-08-11",
       "close": 813.05,
-      "ema50": 790.36
+      "ema50": 790.35
     },
     {
       "date": "2026-08-12",
@@ -255,7 +245,7 @@
     {
       "date": "2026-09-08",
       "close": 764.5,
-      "ema50": 781.35
+      "ema50": 781.34
     },
     {
       "date": "2026-09-09",
@@ -280,7 +270,7 @@
     {
       "date": "2026-09-16",
       "close": 766.65,
-      "ema50": 778.82
+      "ema50": 778.81
     },
     {
       "date": "2026-09-17",
@@ -315,7 +305,7 @@
     {
       "date": "2026-09-25",
       "close": 780.15,
-      "ema50": 782.5
+      "ema50": 782.49
     },
     {
       "date": "2026-09-28",
@@ -510,7 +500,7 @@
     {
       "date": "2026-11-23",
       "close": 794.15,
-      "ema50": 740.14
+      "ema50": 740.13
     },
     {
       "date": "2026-11-25",
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 762.4,
       "ema50": 754.36
+    },
+    {
+      "date": "2026-12-29",
+      "close": 752.95,
+      "ema50": 754.3
+    },
+    {
+      "date": "2026-12-30",
+      "close": 770.05,
+      "ema50": 754.92
     }
   ],
   "flags": {
@@ -636,31 +636,33 @@
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 762.40 vs EMA20 759.68",
-      "ema20_above_ema50": "EMA20 759.68 vs EMA50 754.36",
-      "ema50_above_ema200": "EMA50 754.36 vs EMA200 743.80",
-      "rsi_above_50": "RSI(14) 51.77 vs 50",
-      "macd_bullish": "MACD 1.36 vs signal 2.89",
-      "adx_trending_up": "ADX(14) 17.76 vs 20, +DI 15.83 vs -DI 17.70",
-      "price_above_vwap20": "Close 762.40 vs 20d VWAP 766.97",
-      "price_above_bb_mid": "Close 762.40 vs BB mid 763.16"
+      "price_above_ema20": "Close 770.05 vs EMA20 760.09",
+      "ema20_above_ema50": "EMA20 760.09 vs EMA50 754.92",
+      "ema50_above_ema200": "EMA50 754.92 vs EMA200 743.41",
+      "rsi_above_50": "RSI(14) 54.50 vs 50",
+      "macd_bullish": "MACD 1.56 vs signal 2.27",
+      "adx_trending_up": "ADX(14) 16.46 vs 20, +DI 18.58 vs -DI 14.94",
+      "price_above_vwap20": "Close 770.05 vs 20d VWAP 763.00",
+      "price_above_bb_mid": "Close 770.05 vs BB mid 761.15"
     },
     "flags_on": [
       "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
-      "rsi_above_50"
+      "rsi_above_50",
+      "price_above_vwap20",
+      "price_above_bb_mid"
     ],
-    "flag_count": 4,
+    "flag_count": 6,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:22:55.475074+00:00"
+  "updated_at": "2026-12-30T21:44:48.649463+00:00"
 }

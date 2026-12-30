@@ -3,40 +3,30 @@
   "name": "Rashtriya Chemicals & Fertilizers",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 97.21,
-    "prev_close": 98.7,
-    "change_pct": -1.5096251266464125,
-    "ema20": 100.18695928732828,
-    "ema50": 102.61730414588999,
-    "ema200": 115.75754943104826,
-    "rsi14": 37.85183773466662,
-    "macd": -1.1692166540479292,
-    "macd_signal": -1.0154193283257424,
-    "atr14": 2.993335367096148,
-    "adx14": 19.72706740434072,
-    "adx_pos": 28.20154432136738,
-    "adx_neg": 18.404495319694973,
-    "bb_high": 104.37051359426806,
-    "bb_low": 96.59148640573193,
-    "bb_mid": 100.481,
-    "vwap20": 101.24337820040604,
+    "date": "2026-12-30",
+    "close": 91.98,
+    "prev_close": 96.4,
+    "change_pct": -4.585062240663902,
+    "ema20": 99.07903016491042,
+    "ema50": 101.96589805976144,
+    "ema200": 115.30705572572532,
+    "rsi14": 27.287286958952492,
+    "macd": -1.7881429340887394,
+    "macd_signal": -1.2198217799904971,
+    "atr14": 3.121396311434125,
+    "adx14": 18.779584177436128,
+    "adx_pos": 23.3190035459474,
+    "adx_neg": 27.36437192782094,
+    "bb_high": 104.32798666011128,
+    "bb_low": 94.63901333988873,
+    "bb_mid": 99.4835,
+    "vwap20": 100.76883993274718,
     "high_52w": 150.95,
-    "low_52w": 93.11,
-    "volume": 458886.0,
-    "avg_volume20": 1519228.45
+    "low_52w": 91.31,
+    "volume": 1158048.0,
+    "avg_volume20": 1539187.2
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 130.9,
-      "ema50": 129.56
-    },
-    {
-      "date": "2026-07-08",
-      "close": 130.21,
-      "ema50": 129.59
-    },
     {
       "date": "2026-07-09",
       "close": 131.59,
@@ -165,7 +155,7 @@
     {
       "date": "2026-08-13",
       "close": 124.47,
-      "ema50": 127.89
+      "ema50": 127.88
     },
     {
       "date": "2026-08-14",
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 97.21,
       "ema50": 102.62
+    },
+    {
+      "date": "2026-12-29",
+      "close": 96.4,
+      "ema50": 102.37
+    },
+    {
+      "date": "2026-12-30",
+      "close": 91.98,
+      "ema50": 101.97
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 97.21 vs EMA20 100.19",
-      "ema20_above_ema50": "EMA20 100.19 vs EMA50 102.62",
-      "ema50_above_ema200": "EMA50 102.62 vs EMA200 115.76",
-      "rsi_above_50": "RSI(14) 37.85 vs 50",
-      "macd_bullish": "MACD -1.17 vs signal -1.02",
-      "adx_trending_up": "ADX(14) 19.73 vs 20, +DI 28.20 vs -DI 18.40",
-      "price_above_vwap20": "Close 97.21 vs 20d VWAP 101.24",
-      "price_above_bb_mid": "Close 97.21 vs BB mid 100.48"
+      "price_above_ema20": "Close 91.98 vs EMA20 99.08",
+      "ema20_above_ema50": "EMA20 99.08 vs EMA50 101.97",
+      "ema50_above_ema200": "EMA50 101.97 vs EMA200 115.31",
+      "rsi_above_50": "RSI(14) 27.29 vs 50",
+      "macd_bullish": "MACD -1.79 vs signal -1.22",
+      "adx_trending_up": "ADX(14) 18.78 vs 20, +DI 23.32 vs -DI 27.36",
+      "price_above_vwap20": "Close 91.98 vs 20d VWAP 100.77",
+      "price_above_bb_mid": "Close 91.98 vs BB mid 99.48"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:39:59.414416+00:00"
+  "updated_at": "2026-12-30T22:01:49.656677+00:00"
 }

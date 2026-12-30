@@ -3,35 +3,30 @@
   "name": "Bharat Petroleum Corporation",
   "sector": "Energy",
   "indicators": {
-    "date": "2026-12-29",
-    "close": 293.3,
-    "prev_close": 292.8,
-    "change_pct": 0.17076502732240437,
-    "ema20": 297.09948380666435,
-    "ema50": 299.883974493664,
-    "ema200": 310.64421518259155,
-    "rsi14": 43.45415771430477,
-    "macd": -2.364738811333666,
-    "macd_signal": -1.8776290744846311,
-    "atr14": 6.2904181040720575,
-    "adx14": 10.045866102127249,
-    "adx_pos": 18.22680773247306,
-    "adx_neg": 22.013783576790605,
-    "bb_high": 303.93469111356103,
-    "bb_low": 288.395308886439,
-    "bb_mid": 296.165,
-    "vwap20": 296.32514006601144,
+    "date": "2026-12-30",
+    "close": 296.0,
+    "prev_close": 293.3,
+    "change_pct": 0.9205591544493654,
+    "ema20": 296.9947710631725,
+    "ema50": 299.7316532305507,
+    "ema200": 310.4179934735251,
+    "rsi14": 47.39338598302596,
+    "macd": -2.153122725323044,
+    "macd_signal": -1.9327278045142093,
+    "atr14": 6.344673953789874,
+    "adx14": 9.792633409299,
+    "adx_pos": 23.08466183435352,
+    "adx_neg": 20.266568113744007,
+    "bb_high": 303.02221782055904,
+    "bb_low": 288.6477821794409,
+    "bb_mid": 295.835,
+    "vwap20": 295.9155888434702,
     "high_52w": 391.65,
     "low_52w": 266.6,
-    "volume": 8797720.0,
-    "avg_volume20": 5168134.6
+    "volume": 3906651.0,
+    "avg_volume20": 5114303.55
   },
   "price_history": [
-    {
-      "date": "2026-07-08",
-      "close": 303.55,
-      "ema50": 305.63
-    },
     {
       "date": "2026-07-09",
       "close": 308.2,
@@ -45,7 +40,7 @@
     {
       "date": "2026-07-13",
       "close": 307.55,
-      "ema50": 305.96
+      "ema50": 305.95
     },
     {
       "date": "2026-07-14",
@@ -55,7 +50,7 @@
     {
       "date": "2026-07-15",
       "close": 309.6,
-      "ema50": 306.08
+      "ema50": 306.07
     },
     {
       "date": "2026-07-16",
@@ -125,7 +120,7 @@
     {
       "date": "2026-08-04",
       "close": 324.0,
-      "ema50": 311.11
+      "ema50": 311.1
     },
     {
       "date": "2026-08-05",
@@ -200,7 +195,7 @@
     {
       "date": "2026-08-25",
       "close": 318.1,
-      "ema50": 313.09
+      "ema50": 313.08
     },
     {
       "date": "2026-08-26",
@@ -626,6 +621,11 @@
       "date": "2026-12-29",
       "close": 293.3,
       "ema50": 299.88
+    },
+    {
+      "date": "2026-12-30",
+      "close": 296.0,
+      "ema50": 299.73
     }
   ],
   "flags": {
@@ -636,26 +636,29 @@
       "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
-      "price_above_vwap20": false,
-      "price_above_bb_mid": false
+      "price_above_vwap20": true,
+      "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 293.30 vs EMA20 297.10",
-      "ema20_above_ema50": "EMA20 297.10 vs EMA50 299.88",
-      "ema50_above_ema200": "EMA50 299.88 vs EMA200 310.64",
-      "rsi_above_50": "RSI(14) 43.45 vs 50",
-      "macd_bullish": "MACD -2.36 vs signal -1.88",
-      "adx_trending_up": "ADX(14) 10.05 vs 20, +DI 18.23 vs -DI 22.01",
-      "price_above_vwap20": "Close 293.30 vs 20d VWAP 296.33",
-      "price_above_bb_mid": "Close 293.30 vs BB mid 296.17"
+      "price_above_ema20": "Close 296.00 vs EMA20 296.99",
+      "ema20_above_ema50": "EMA20 296.99 vs EMA50 299.73",
+      "ema50_above_ema200": "EMA50 299.73 vs EMA200 310.42",
+      "rsi_above_50": "RSI(14) 47.39 vs 50",
+      "macd_bullish": "MACD -2.15 vs signal -1.93",
+      "adx_trending_up": "ADX(14) 9.79 vs 20, +DI 23.08 vs -DI 20.27",
+      "price_above_vwap20": "Close 296.00 vs 20d VWAP 295.92",
+      "price_above_bb_mid": "Close 296.00 vs BB mid 295.83"
     },
-    "flags_on": [],
-    "flag_count": 0,
+    "flags_on": [
+      "price_above_vwap20",
+      "price_above_bb_mid"
+    ],
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-29T18:06:56.180119+00:00"
+  "updated_at": "2026-12-30T21:21:13.016798+00:00"
 }

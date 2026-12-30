@@ -3,40 +3,30 @@
   "name": "TVS Motor Company",
   "sector": "Auto",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 4250.0,
-    "prev_close": 4240.0,
-    "change_pct": 0.2358490566037736,
-    "ema20": 4345.189741881572,
-    "ema50": 4325.446761353114,
-    "ema200": 4036.6085608362905,
-    "rsi14": 42.77930684311426,
-    "macd": -35.73883492135428,
-    "macd_signal": -13.134959973234693,
-    "atr14": 107.04677333822507,
-    "adx14": 19.540219939070692,
-    "adx_pos": 13.796633963695424,
-    "adx_neg": 22.34585662557406,
-    "bb_high": 4542.97528587723,
-    "bb_low": 4188.36471412277,
-    "bb_mid": 4365.67,
-    "vwap20": 4380.813173586214,
+    "date": "2026-12-30",
+    "close": 4349.0,
+    "prev_close": 4307.6,
+    "change_pct": 0.9610920234004928,
+    "ema20": 4342.313598229586,
+    "ema50": 4325.6980038340935,
+    "ema200": 4042.509665498093,
+    "rsi14": 50.00349827722113,
+    "macd": -28.546443236972664,
+    "macd_signal": -19.51943953966948,
+    "atr14": 107.37655456129328,
+    "adx14": 17.273192560797305,
+    "adx_pos": 18.213776840747524,
+    "adx_neg": 19.20842507096469,
+    "bb_high": 4486.22233150648,
+    "bb_low": 4212.28766849352,
+    "bb_mid": 4349.255,
+    "vwap20": 4350.4112878259675,
     "high_52w": 4636.1,
     "low_52w": 3228.0,
-    "volume": 323188.0,
-    "avg_volume20": 815299.0
+    "volume": 1794590.0,
+    "avg_volume20": 785461.85
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 3712.7,
-      "ema50": 3499.39
-    },
-    {
-      "date": "2026-07-08",
-      "close": 3639.7,
-      "ema50": 3504.89
-    },
     {
       "date": "2026-07-09",
       "close": 3626.1,
@@ -60,7 +50,7 @@
     {
       "date": "2026-07-15",
       "close": 3612.3,
-      "ema50": 3527.39
+      "ema50": 3527.4
     },
     {
       "date": "2026-07-16",
@@ -90,7 +80,7 @@
     {
       "date": "2026-07-23",
       "close": 3919.8,
-      "ema50": 3573.06
+      "ema50": 3573.07
     },
     {
       "date": "2026-07-24",
@@ -120,7 +110,7 @@
     {
       "date": "2026-07-31",
       "close": 4313.1,
-      "ema50": 3678.51
+      "ema50": 3678.52
     },
     {
       "date": "2026-08-03",
@@ -260,7 +250,7 @@
     {
       "date": "2026-09-09",
       "close": 4151.1,
-      "ema50": 4099.44
+      "ema50": 4099.45
     },
     {
       "date": "2026-09-10",
@@ -626,39 +616,51 @@
       "date": "2026-12-28",
       "close": 4250.0,
       "ema50": 4325.45
+    },
+    {
+      "date": "2026-12-29",
+      "close": 4307.6,
+      "ema50": 4324.75
+    },
+    {
+      "date": "2026-12-30",
+      "close": 4349.0,
+      "ema50": 4325.7
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": false,
+      "price_above_ema20": true,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": false,
+      "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,250.00 vs EMA20 4,345.19",
-      "ema20_above_ema50": "EMA20 4,345.19 vs EMA50 4,325.45",
-      "ema50_above_ema200": "EMA50 4,325.45 vs EMA200 4,036.61",
-      "rsi_above_50": "RSI(14) 42.78 vs 50",
-      "macd_bullish": "MACD -35.74 vs signal -13.13",
-      "adx_trending_up": "ADX(14) 19.54 vs 20, +DI 13.80 vs -DI 22.35",
-      "price_above_vwap20": "Close 4,250.00 vs 20d VWAP 4,380.81",
-      "price_above_bb_mid": "Close 4,250.00 vs BB mid 4,365.67"
+      "price_above_ema20": "Close 4,349.00 vs EMA20 4,342.31",
+      "ema20_above_ema50": "EMA20 4,342.31 vs EMA50 4,325.70",
+      "ema50_above_ema200": "EMA50 4,325.70 vs EMA200 4,042.51",
+      "rsi_above_50": "RSI(14) 50.00 vs 50",
+      "macd_bullish": "MACD -28.55 vs signal -19.52",
+      "adx_trending_up": "ADX(14) 17.27 vs 20, +DI 18.21 vs -DI 19.21",
+      "price_above_vwap20": "Close 4,349.00 vs 20d VWAP 4,350.41",
+      "price_above_bb_mid": "Close 4,349.00 vs BB mid 4,349.26"
     },
     "flags_on": [
+      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200"
+      "ema50_above_ema200",
+      "rsi_above_50"
     ],
-    "flag_count": 2,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:50:45.376224+00:00"
+  "updated_at": "2026-12-30T22:12:29.596088+00:00"
 }

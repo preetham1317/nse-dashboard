@@ -3,40 +3,30 @@
   "name": "L&T Technology Services",
   "sector": "IT",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 4497.5,
-    "prev_close": 4543.8,
-    "change_pct": -1.018970905409573,
-    "ema20": 4470.938080612768,
-    "ema50": 4239.007406135768,
-    "ema200": 3851.22081584496,
-    "rsi14": 54.61817322525105,
-    "macd": 102.54313426404042,
-    "macd_signal": 112.60068462531908,
-    "atr14": 130.3431333405802,
-    "adx14": 34.427492846624645,
-    "adx_pos": 26.446006779091917,
-    "adx_neg": 19.946597740251594,
-    "bb_high": 4688.4217918858685,
-    "bb_low": 4294.268208114132,
-    "bb_mid": 4491.345,
-    "vwap20": 4491.333042690652,
+    "date": "2026-12-30",
+    "close": 4450.1,
+    "prev_close": 4492.7,
+    "change_pct": -0.9482048656709652,
+    "ema20": 4470.828678234035,
+    "ema50": 4256.844136027494,
+    "ema200": 3863.556008202873,
+    "rsi14": 51.645011273170134,
+    "macd": 79.70353470630198,
+    "macd_signal": 102.76221329546252,
+    "atr14": 134.78004864530016,
+    "adx14": 31.060152719730496,
+    "adx_pos": 22.677248196778113,
+    "adx_neg": 20.527906798867175,
+    "bb_high": 4688.259372150538,
+    "bb_low": 4306.480627849463,
+    "bb_mid": 4497.370000000001,
+    "vwap20": 4515.373278872123,
     "high_52w": 4768.1,
     "low_52w": 3010.0,
-    "volume": 53762.0,
-    "avg_volume20": 123341.6
+    "volume": 247046.0,
+    "avg_volume20": 114558.6
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 3221.3,
-      "ema50": 3368.62
-    },
-    {
-      "date": "2026-07-08",
-      "close": 3141.1,
-      "ema50": 3359.69
-    },
     {
       "date": "2026-07-09",
       "close": 3217.6,
@@ -205,7 +195,7 @@
     {
       "date": "2026-08-25",
       "close": 3568.2,
-      "ema50": 3479.73
+      "ema50": 3479.74
     },
     {
       "date": "2026-08-26",
@@ -230,7 +220,7 @@
     {
       "date": "2026-09-01",
       "close": 3587.8,
-      "ema50": 3496.18
+      "ema50": 3496.19
     },
     {
       "date": "2026-09-02",
@@ -626,44 +616,51 @@
       "date": "2026-12-28",
       "close": 4497.5,
       "ema50": 4239.01
+    },
+    {
+      "date": "2026-12-29",
+      "close": 4492.7,
+      "ema50": 4248.96
+    },
+    {
+      "date": "2026-12-30",
+      "close": 4450.1,
+      "ema50": 4256.84
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
       "rsi_above_50": true,
       "macd_bullish": false,
       "adx_trending_up": true,
-      "price_above_vwap20": true,
-      "price_above_bb_mid": true
+      "price_above_vwap20": false,
+      "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 4,497.50 vs EMA20 4,470.94",
-      "ema20_above_ema50": "EMA20 4,470.94 vs EMA50 4,239.01",
-      "ema50_above_ema200": "EMA50 4,239.01 vs EMA200 3,851.22",
-      "rsi_above_50": "RSI(14) 54.62 vs 50",
-      "macd_bullish": "MACD 102.54 vs signal 112.60",
-      "adx_trending_up": "ADX(14) 34.43 vs 20, +DI 26.45 vs -DI 19.95",
-      "price_above_vwap20": "Close 4,497.50 vs 20d VWAP 4,491.33",
-      "price_above_bb_mid": "Close 4,497.50 vs BB mid 4,491.35"
+      "price_above_ema20": "Close 4,450.10 vs EMA20 4,470.83",
+      "ema20_above_ema50": "EMA20 4,470.83 vs EMA50 4,256.84",
+      "ema50_above_ema200": "EMA50 4,256.84 vs EMA200 3,863.56",
+      "rsi_above_50": "RSI(14) 51.65 vs 50",
+      "macd_bullish": "MACD 79.70 vs signal 102.76",
+      "adx_trending_up": "ADX(14) 31.06 vs 20, +DI 22.68 vs -DI 20.53",
+      "price_above_vwap20": "Close 4,450.10 vs 20d VWAP 4,515.37",
+      "price_above_bb_mid": "Close 4,450.10 vs BB mid 4,497.37"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
       "rsi_above_50",
-      "adx_trending_up",
-      "price_above_vwap20",
-      "price_above_bb_mid"
+      "adx_trending_up"
     ],
-    "flag_count": 7,
+    "flag_count": 4,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:25:31.243567+00:00"
+  "updated_at": "2026-12-30T21:47:23.207629+00:00"
 }

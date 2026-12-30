@@ -3,35 +3,30 @@
   "name": "HFCL Ltd",
   "sector": "Telecom",
   "indicators": {
-    "date": "2026-12-29",
-    "close": 175.77,
-    "prev_close": 174.99,
-    "change_pct": 0.44573975655751824,
-    "ema20": 179.8156136455117,
-    "ema50": 193.7641612763286,
-    "ema200": 180.86399704885105,
-    "rsi14": 41.97413284031553,
-    "macd": -5.868179557813647,
-    "macd_signal": -7.086569887280026,
-    "atr14": 8.065846634148297,
-    "adx14": 19.284952759216537,
-    "adx_pos": 15.252239666429151,
-    "adx_neg": 21.8757660272246,
-    "bb_high": 185.27245769009411,
-    "bb_low": 170.5005423099059,
-    "bb_mid": 177.8865,
-    "vwap20": 178.55351209493844,
+    "date": "2026-12-30",
+    "close": 166.99,
+    "prev_close": 175.77,
+    "change_pct": -4.995164134949082,
+    "ema20": 178.59412663165344,
+    "ema50": 192.71419426789853,
+    "ema200": 180.72689448138564,
+    "rsi14": 35.36107935691972,
+    "macd": -6.225348839665827,
+    "macd_signal": -6.914325677758759,
+    "atr14": 8.11685758886223,
+    "adx14": 20.027998320537996,
+    "adx_pos": 14.07378691467705,
+    "adx_neg": 25.95836968074089,
+    "bb_high": 186.10845984268892,
+    "bb_low": 168.55254015731103,
+    "bb_mid": 177.33049999999997,
+    "vwap20": 178.08612754561108,
     "high_52w": 282.25,
     "low_52w": 59.82,
-    "volume": 5689697.0,
-    "avg_volume20": 10330093.9
+    "volume": 10774973.0,
+    "avg_volume20": 10502540.4
   },
   "price_history": [
-    {
-      "date": "2026-07-08",
-      "close": 214.74,
-      "ema50": 173.69
-    },
     {
       "date": "2026-07-09",
       "close": 214.68,
@@ -626,6 +621,11 @@
       "date": "2026-12-29",
       "close": 175.77,
       "ema50": 193.76
+    },
+    {
+      "date": "2026-12-30",
+      "close": 166.99,
+      "ema50": 192.71
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 175.77 vs EMA20 179.82",
-      "ema20_above_ema50": "EMA20 179.82 vs EMA50 193.76",
-      "ema50_above_ema200": "EMA50 193.76 vs EMA200 180.86",
-      "rsi_above_50": "RSI(14) 41.97 vs 50",
-      "macd_bullish": "MACD -5.87 vs signal -7.09",
-      "adx_trending_up": "ADX(14) 19.28 vs 20, +DI 15.25 vs -DI 21.88",
-      "price_above_vwap20": "Close 175.77 vs 20d VWAP 178.55",
-      "price_above_bb_mid": "Close 175.77 vs BB mid 177.89"
+      "price_above_ema20": "Close 166.99 vs EMA20 178.59",
+      "ema20_above_ema50": "EMA20 178.59 vs EMA50 192.71",
+      "ema50_above_ema200": "EMA50 192.71 vs EMA200 180.73",
+      "rsi_above_50": "RSI(14) 35.36 vs 50",
+      "macd_bullish": "MACD -6.23 vs signal -6.91",
+      "adx_trending_up": "ADX(14) 20.03 vs 20, +DI 14.07 vs -DI 25.96",
+      "price_above_vwap20": "Close 166.99 vs 20d VWAP 178.09",
+      "price_above_bb_mid": "Close 166.99 vs BB mid 177.33"
     },
     "flags_on": [
       "ema50_above_ema200",
@@ -660,5 +660,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-29T18:20:59.923267+00:00"
+  "updated_at": "2026-12-30T21:34:07.478054+00:00"
 }

@@ -3,40 +3,30 @@
   "name": "Kotak Mahindra Bank",
   "sector": "Banking",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 516.75,
-    "prev_close": 510.0,
-    "change_pct": 1.3235294117647058,
-    "ema20": 512.9463015490661,
-    "ema50": 491.99933567959727,
-    "ema200": 440.2882256975228,
-    "rsi14": 56.47556359901822,
-    "macd": 6.180805674167232,
-    "macd_signal": 9.070577402809702,
-    "atr14": 10.616690476051664,
-    "adx14": 46.58222274687927,
-    "adx_pos": 18.64032184420302,
-    "adx_neg": 12.159646593503453,
-    "bb_high": 527.4835121609236,
-    "bb_low": 508.2414878390763,
-    "bb_mid": 517.8625,
-    "vwap20": 517.6415114194072,
+    "date": "2026-12-30",
+    "close": 506.3,
+    "prev_close": 516.0,
+    "change_pct": -1.8798449612403079,
+    "ema20": 512.57645092792,
+    "ema50": 493.46441947953423,
+    "ema200": 441.5100077380172,
+    "rsi14": 47.84762781841035,
+    "macd": 4.587570401186213,
+    "macd_signal": 7.643984909953936,
+    "atr14": 11.067962706256761,
+    "adx14": 42.65788093852359,
+    "adx_pos": 17.125108009323892,
+    "adx_neg": 13.800213882329471,
+    "bb_high": 527.9292807647807,
+    "bb_low": 506.90071923521924,
+    "bb_mid": 517.415,
+    "vwap20": 517.7076248357012,
     "high_52w": 537.05,
     "low_52w": 345.5,
-    "volume": 7214503.0,
-    "avg_volume20": 14359826.75
+    "volume": 24344069.0,
+    "avg_volume20": 13550108.8
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 381.7,
-      "ema50": 390.83
-    },
-    {
-      "date": "2026-07-08",
-      "close": 370.1,
-      "ema50": 390.01
-    },
     {
       "date": "2026-07-09",
       "close": 377.15,
@@ -65,12 +55,12 @@
     {
       "date": "2026-07-16",
       "close": 377.15,
-      "ema50": 387.65
+      "ema50": 387.64
     },
     {
       "date": "2026-07-17",
       "close": 389.95,
-      "ema50": 387.74
+      "ema50": 387.73
     },
     {
       "date": "2026-07-20",
@@ -85,7 +75,7 @@
     {
       "date": "2026-07-22",
       "close": 381.15,
-      "ema50": 387.21
+      "ema50": 387.2
     },
     {
       "date": "2026-07-23",
@@ -626,42 +616,50 @@
       "date": "2026-12-28",
       "close": 516.75,
       "ema50": 492.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": 516.0,
+      "ema50": 492.94
+    },
+    {
+      "date": "2026-12-30",
+      "close": 506.3,
+      "ema50": 493.46
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": true,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 516.75 vs EMA20 512.95",
-      "ema20_above_ema50": "EMA20 512.95 vs EMA50 492.00",
-      "ema50_above_ema200": "EMA50 492.00 vs EMA200 440.29",
-      "rsi_above_50": "RSI(14) 56.48 vs 50",
-      "macd_bullish": "MACD 6.18 vs signal 9.07",
-      "adx_trending_up": "ADX(14) 46.58 vs 20, +DI 18.64 vs -DI 12.16",
-      "price_above_vwap20": "Close 516.75 vs 20d VWAP 517.64",
-      "price_above_bb_mid": "Close 516.75 vs BB mid 517.86"
+      "price_above_ema20": "Close 506.30 vs EMA20 512.58",
+      "ema20_above_ema50": "EMA20 512.58 vs EMA50 493.46",
+      "ema50_above_ema200": "EMA50 493.46 vs EMA200 441.51",
+      "rsi_above_50": "RSI(14) 47.85 vs 50",
+      "macd_bullish": "MACD 4.59 vs signal 7.64",
+      "adx_trending_up": "ADX(14) 42.66 vs 20, +DI 17.13 vs -DI 13.80",
+      "price_above_vwap20": "Close 506.30 vs 20d VWAP 517.71",
+      "price_above_bb_mid": "Close 506.30 vs BB mid 517.41"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
       "ema50_above_ema200",
-      "rsi_above_50",
       "adx_trending_up"
     ],
-    "flag_count": 5,
+    "flag_count": 3,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:23:39.943844+00:00"
+  "updated_at": "2026-12-30T21:45:32.799478+00:00"
 }

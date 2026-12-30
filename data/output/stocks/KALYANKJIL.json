@@ -3,40 +3,30 @@
   "name": "Kalyan Jewellers India",
   "sector": "Jewellery",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 713.9,
-    "prev_close": 717.3,
-    "change_pct": -0.47399972117663147,
-    "ema20": 694.3232792226411,
-    "ema50": 654.2261314134596,
-    "ema200": 555.8926112612464,
-    "rsi14": 58.44092226803171,
-    "macd": 19.280035452990546,
-    "macd_signal": 21.802950851505862,
-    "atr14": 26.24202714945138,
-    "adx14": 25.413940317816905,
-    "adx_pos": 27.96454832812439,
-    "adx_neg": 18.94919766477663,
-    "bb_high": 730.9466130891562,
-    "bb_low": 670.1183869108438,
-    "bb_mid": 700.5325,
-    "vwap20": 699.7545410372993,
+    "date": "2026-12-30",
+    "close": 715.0,
+    "prev_close": 726.0,
+    "change_pct": -1.5151515151515151,
+    "ema20": 699.0220040802119,
+    "ema50": 659.3137148103167,
+    "ema200": 559.2628289361369,
+    "rsi14": 57.50002260783515,
+    "macd": 18.66127066885042,
+    "macd_signal": 20.81414673111946,
+    "atr14": 25.167105041983614,
+    "adx14": 25.379864271328334,
+    "adx_pos": 29.10546296274415,
+    "adx_neg": 17.03670400369352,
+    "bb_high": 731.1437387731679,
+    "bb_low": 677.561261226832,
+    "bb_mid": 704.3525,
+    "vwap20": 703.7837909787378,
     "high_52w": 734.0,
     "low_52w": 327.05,
-    "volume": 3482764.0,
-    "avg_volume20": 9816482.35
+    "volume": 11906852.0,
+    "avg_volume20": 9449747.1
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 354.75,
-      "ema50": 377.42
-    },
-    {
-      "date": "2026-07-08",
-      "close": 374.15,
-      "ema50": 377.29
-    },
     {
       "date": "2026-07-09",
       "close": 443.0,
@@ -626,6 +616,16 @@
       "date": "2026-12-28",
       "close": 713.9,
       "ema50": 654.23
+    },
+    {
+      "date": "2026-12-29",
+      "close": 726.0,
+      "ema50": 657.04
+    },
+    {
+      "date": "2026-12-30",
+      "close": 715.0,
+      "ema50": 659.31
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": true
     },
     "flags_detail": {
-      "price_above_ema20": "Close 713.90 vs EMA20 694.32",
-      "ema20_above_ema50": "EMA20 694.32 vs EMA50 654.23",
-      "ema50_above_ema200": "EMA50 654.23 vs EMA200 555.89",
-      "rsi_above_50": "RSI(14) 58.44 vs 50",
-      "macd_bullish": "MACD 19.28 vs signal 21.80",
-      "adx_trending_up": "ADX(14) 25.41 vs 20, +DI 27.96 vs -DI 18.95",
-      "price_above_vwap20": "Close 713.90 vs 20d VWAP 699.75",
-      "price_above_bb_mid": "Close 713.90 vs BB mid 700.53"
+      "price_above_ema20": "Close 715.00 vs EMA20 699.02",
+      "ema20_above_ema50": "EMA20 699.02 vs EMA50 659.31",
+      "ema50_above_ema200": "EMA50 659.31 vs EMA200 559.26",
+      "rsi_above_50": "RSI(14) 57.50 vs 50",
+      "macd_bullish": "MACD 18.66 vs signal 20.81",
+      "adx_trending_up": "ADX(14) 25.38 vs 20, +DI 29.11 vs -DI 17.04",
+      "price_above_vwap20": "Close 715.00 vs 20d VWAP 703.78",
+      "price_above_bb_mid": "Close 715.00 vs BB mid 704.35"
     },
     "flags_on": [
       "price_above_ema20",
@@ -665,5 +665,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:21:48.667093+00:00"
+  "updated_at": "2026-12-30T21:43:42.445145+00:00"
 }

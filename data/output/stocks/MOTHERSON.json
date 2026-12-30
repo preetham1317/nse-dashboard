@@ -3,40 +3,30 @@
   "name": "Samvardhana Motherson International",
   "sector": "Auto Ancillary",
   "indicators": {
-    "date": "2026-12-28",
-    "close": 166.12,
-    "prev_close": 164.0,
-    "change_pct": 1.292682926829271,
-    "ema20": 165.94505319149133,
-    "ema50": 164.18236653647415,
-    "ema200": 150.34002013117606,
-    "rsi14": 50.816171609451516,
-    "macd": 0.3733814953865533,
-    "macd_signal": 0.8767784870532049,
-    "atr14": 4.907447552745604,
-    "adx14": 12.609358169994469,
-    "adx_pos": 22.118804170495395,
-    "adx_neg": 17.154670737891266,
-    "bb_high": 171.51261995822068,
-    "bb_low": 162.31138004177933,
-    "bb_mid": 166.912,
-    "vwap20": 167.90133425590247,
+    "date": "2026-12-30",
+    "close": 165.24,
+    "prev_close": 166.5,
+    "change_pct": -0.7567567567567512,
+    "ema20": 165.9257238143499,
+    "ema50": 164.3111551795052,
+    "ema200": 150.54802328508708,
+    "rsi14": 49.31673874868702,
+    "macd": 0.2860494397304194,
+    "macd_signal": 0.6796634290344641,
+    "atr14": 4.847748145006831,
+    "adx14": 13.338173019825339,
+    "adx_pos": 22.863993899406253,
+    "adx_neg": 16.844949587142395,
+    "bb_high": 170.26583228914637,
+    "bb_low": 162.8171677108536,
+    "bb_mid": 166.54149999999998,
+    "vwap20": 167.72844139647466,
     "high_52w": 174.98,
     "low_52w": 102.82,
-    "volume": 11294504.0,
-    "avg_volume20": 21547437.0
+    "volume": 8120111.0,
+    "avg_volume20": 20603124.3
   },
   "price_history": [
-    {
-      "date": "2026-07-07",
-      "close": 143.37,
-      "ema50": 138.93
-    },
-    {
-      "date": "2026-07-08",
-      "close": 140.65,
-      "ema50": 139.0
-    },
     {
       "date": "2026-07-09",
       "close": 142.8,
@@ -170,7 +160,7 @@
     {
       "date": "2026-08-14",
       "close": 168.3,
-      "ema50": 149.15
+      "ema50": 149.14
     },
     {
       "date": "2026-08-17",
@@ -626,41 +616,49 @@
       "date": "2026-12-28",
       "close": 166.12,
       "ema50": 164.18
+    },
+    {
+      "date": "2026-12-29",
+      "close": 166.5,
+      "ema50": 164.27
+    },
+    {
+      "date": "2026-12-30",
+      "close": 165.24,
+      "ema50": 164.31
     }
   ],
   "flags": {
     "flags": {
-      "price_above_ema20": true,
+      "price_above_ema20": false,
       "ema20_above_ema50": true,
       "ema50_above_ema200": true,
-      "rsi_above_50": true,
+      "rsi_above_50": false,
       "macd_bullish": false,
       "adx_trending_up": false,
       "price_above_vwap20": false,
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 166.12 vs EMA20 165.95",
-      "ema20_above_ema50": "EMA20 165.95 vs EMA50 164.18",
-      "ema50_above_ema200": "EMA50 164.18 vs EMA200 150.34",
-      "rsi_above_50": "RSI(14) 50.82 vs 50",
-      "macd_bullish": "MACD 0.37 vs signal 0.88",
-      "adx_trending_up": "ADX(14) 12.61 vs 20, +DI 22.12 vs -DI 17.15",
-      "price_above_vwap20": "Close 166.12 vs 20d VWAP 167.90",
-      "price_above_bb_mid": "Close 166.12 vs BB mid 166.91"
+      "price_above_ema20": "Close 165.24 vs EMA20 165.93",
+      "ema20_above_ema50": "EMA20 165.93 vs EMA50 164.31",
+      "ema50_above_ema200": "EMA50 164.31 vs EMA200 150.55",
+      "rsi_above_50": "RSI(14) 49.32 vs 50",
+      "macd_bullish": "MACD 0.29 vs signal 0.68",
+      "adx_trending_up": "ADX(14) 13.34 vs 20, +DI 22.86 vs -DI 16.84",
+      "price_above_vwap20": "Close 165.24 vs 20d VWAP 167.73",
+      "price_above_bb_mid": "Close 165.24 vs BB mid 166.54"
     },
     "flags_on": [
-      "price_above_ema20",
       "ema20_above_ema50",
-      "ema50_above_ema200",
-      "rsi_above_50"
+      "ema50_above_ema200"
     ],
-    "flag_count": 4,
+    "flag_count": 2,
     "flag_total": 8
   },
   "fundamentals": null,
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-28T21:29:13.653293+00:00"
+  "updated_at": "2026-12-30T21:51:04.029510+00:00"
 }
