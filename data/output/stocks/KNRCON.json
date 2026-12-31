@@ -3,35 +3,30 @@
   "name": "KNR Constructions",
   "sector": "Infrastructure",
   "indicators": {
-    "date": "2026-12-30",
-    "close": 94.42,
-    "prev_close": 94.7,
-    "change_pct": -0.2956705385427678,
-    "ema20": 97.73161380185459,
-    "ema50": 102.6799834008732,
-    "ema200": 121.03973552483643,
-    "rsi14": 36.962811017098836,
-    "macd": -2.508512027934188,
-    "macd_signal": -2.392648924696939,
-    "atr14": 2.9973680718645173,
-    "adx14": 27.580833707060123,
-    "adx_pos": 11.340845230529913,
-    "adx_neg": 20.07558164910084,
-    "bb_high": 102.75298981945295,
-    "bb_low": 93.00401018054706,
-    "bb_mid": 97.8785,
-    "vwap20": 98.051361350999,
+    "date": "2026-12-31",
+    "close": 93.53,
+    "prev_close": 94.42,
+    "change_pct": -0.942596907434866,
+    "ema20": 97.33146010643978,
+    "ema50": 102.32115339077369,
+    "ema200": 120.69875884977748,
+    "rsi14": 35.15515006322971,
+    "macd": -2.540136463053244,
+    "macd_signal": -2.4221464322528377,
+    "atr14": 2.9211274953323723,
+    "adx14": 27.720063952527862,
+    "adx_pos": 10.805635274006455,
+    "adx_neg": 19.861724093382325,
+    "bb_high": 102.54740808739092,
+    "bb_low": 92.48359191260909,
+    "bb_mid": 97.5155,
+    "vwap20": 97.77732845247932,
     "high_52w": 186.0,
     "low_52w": 92.66,
-    "volume": 488012.0,
-    "avg_volume20": 449961.35
+    "volume": 306712.0,
+    "avg_volume20": 447073.4
   },
   "price_history": [
-    {
-      "date": "2026-07-09",
-      "close": 127.33,
-      "ema50": 130.24
-    },
     {
       "date": "2026-07-10",
       "close": 129.05,
@@ -280,7 +275,7 @@
     {
       "date": "2026-09-18",
       "close": 124.8,
-      "ema50": 125.63
+      "ema50": 125.62
     },
     {
       "date": "2026-09-21",
@@ -626,6 +621,11 @@
       "date": "2026-12-30",
       "close": 94.42,
       "ema50": 102.68
+    },
+    {
+      "date": "2026-12-31",
+      "close": 93.53,
+      "ema50": 102.32
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 94.42 vs EMA20 97.73",
-      "ema20_above_ema50": "EMA20 97.73 vs EMA50 102.68",
-      "ema50_above_ema200": "EMA50 102.68 vs EMA200 121.04",
-      "rsi_above_50": "RSI(14) 36.96 vs 50",
-      "macd_bullish": "MACD -2.51 vs signal -2.39",
-      "adx_trending_up": "ADX(14) 27.58 vs 20, +DI 11.34 vs -DI 20.08",
-      "price_above_vwap20": "Close 94.42 vs 20d VWAP 98.05",
-      "price_above_bb_mid": "Close 94.42 vs BB mid 97.88"
+      "price_above_ema20": "Close 93.53 vs EMA20 97.33",
+      "ema20_above_ema50": "EMA20 97.33 vs EMA50 102.32",
+      "ema50_above_ema200": "EMA50 102.32 vs EMA200 120.70",
+      "rsi_above_50": "RSI(14) 35.16 vs 50",
+      "macd_bullish": "MACD -2.54 vs signal -2.42",
+      "adx_trending_up": "ADX(14) 27.72 vs 20, +DI 10.81 vs -DI 19.86",
+      "price_above_vwap20": "Close 93.53 vs 20d VWAP 97.78",
+      "price_above_bb_mid": "Close 93.53 vs BB mid 97.52"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-30T21:45:10.733610+00:00"
+  "updated_at": "2026-12-31T18:27:06.826903+00:00"
 }
