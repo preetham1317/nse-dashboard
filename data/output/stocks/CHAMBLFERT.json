@@ -3,35 +3,30 @@
   "name": "Chambal Fertilisers and Chemicals",
   "sector": "Agri & Fertilizers",
   "indicators": {
-    "date": "2026-12-31",
-    "close": 318.7,
-    "prev_close": 315.8,
-    "change_pct": 0.9183027232425512,
-    "ema20": 340.6162804225148,
-    "ema50": 359.67339767540494,
-    "ema200": 409.31446770823214,
-    "rsi14": 25.575771844120325,
-    "macd": -11.437078069829397,
-    "macd_signal": -9.982521740508597,
-    "atr14": 8.308797116812926,
-    "adx14": 32.1769435917812,
-    "adx_pos": 9.668463063524374,
-    "adx_neg": 33.95416056684202,
-    "bb_high": 364.1906725345437,
-    "bb_low": 319.03432746545633,
-    "bb_mid": 341.6125,
-    "vwap20": 342.0870751725933,
+    "date": "2027-01-01",
+    "close": 319.0,
+    "prev_close": 318.7,
+    "change_pct": 0.09413241292752161,
+    "ema20": 338.55758704894174,
+    "ema50": 358.07834589893235,
+    "ema200": 408.25953580999806,
+    "rsi14": 25.976834791702288,
+    "macd": -11.755948216174431,
+    "macd_signal": -10.337207035373703,
+    "atr14": 8.118883037135632,
+    "adx14": 33.85517997689101,
+    "adx_pos": 9.187865495155187,
+    "adx_neg": 32.26637555619571,
+    "bb_high": 363.40886341670836,
+    "bb_low": 316.1411365832916,
+    "bb_mid": 339.775,
+    "vwap20": 341.1446880566425,
     "high_52w": 497.8,
     "low_52w": 314.2,
-    "volume": 614880.0,
-    "avg_volume20": 557213.05
+    "volume": 259860.0,
+    "avg_volume20": 554655.45
   },
   "price_history": [
-    {
-      "date": "2026-07-10",
-      "close": 453.75,
-      "ema50": 463.69
-    },
     {
       "date": "2026-07-13",
       "close": 456.25,
@@ -265,7 +260,7 @@
     {
       "date": "2026-09-16",
       "close": 409.1,
-      "ema50": 434.06
+      "ema50": 434.05
     },
     {
       "date": "2026-09-17",
@@ -380,7 +375,7 @@
     {
       "date": "2026-10-21",
       "close": 380.5,
-      "ema50": 411.23
+      "ema50": 411.22
     },
     {
       "date": "2026-10-22",
@@ -475,7 +470,7 @@
     {
       "date": "2026-11-17",
       "close": 372.9,
-      "ema50": 393.23
+      "ema50": 393.22
     },
     {
       "date": "2026-11-18",
@@ -626,6 +621,11 @@
       "date": "2026-12-31",
       "close": 318.7,
       "ema50": 359.67
+    },
+    {
+      "date": "2027-01-01",
+      "close": 319.0,
+      "ema50": 358.08
     }
   ],
   "flags": {
@@ -640,14 +640,14 @@
       "price_above_bb_mid": false
     },
     "flags_detail": {
-      "price_above_ema20": "Close 318.70 vs EMA20 340.62",
-      "ema20_above_ema50": "EMA20 340.62 vs EMA50 359.67",
-      "ema50_above_ema200": "EMA50 359.67 vs EMA200 409.31",
-      "rsi_above_50": "RSI(14) 25.58 vs 50",
-      "macd_bullish": "MACD -11.44 vs signal -9.98",
-      "adx_trending_up": "ADX(14) 32.18 vs 20, +DI 9.67 vs -DI 33.95",
-      "price_above_vwap20": "Close 318.70 vs 20d VWAP 342.09",
-      "price_above_bb_mid": "Close 318.70 vs BB mid 341.61"
+      "price_above_ema20": "Close 319.00 vs EMA20 338.56",
+      "ema20_above_ema50": "EMA20 338.56 vs EMA50 358.08",
+      "ema50_above_ema200": "EMA50 358.08 vs EMA200 408.26",
+      "rsi_above_50": "RSI(14) 25.98 vs 50",
+      "macd_bullish": "MACD -11.76 vs signal -10.34",
+      "adx_trending_up": "ADX(14) 33.86 vs 20, +DI 9.19 vs -DI 32.27",
+      "price_above_vwap20": "Close 319.00 vs 20d VWAP 341.14",
+      "price_above_bb_mid": "Close 319.00 vs BB mid 339.77"
     },
     "flags_on": [],
     "flag_count": 0,
@@ -657,5 +657,5 @@
   "analyst": null,
   "events": null,
   "shareholding": null,
-  "updated_at": "2026-12-31T18:04:20.081995+00:00"
+  "updated_at": "2027-01-01T18:21:55.786847+00:00"
 }
